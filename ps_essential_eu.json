@@ -9,7 +9,7 @@
   "orderBy": "timestamp",
   "direction": "descending",
   "removeGames": "never",
-  "note": "Last update: 30/10/2026",
+  "note": "Last update: 03/12/2026",
   "url": "https://laulibrius.github.io/psnppgl/ps_essential_eu.json",
   "games": [
     {
@@ -769,11 +769,11 @@
     },
     {
       "id": "19276",
-      "scrapetime": 1790856518531,
+      "scrapetime": 1796137092042,
       "title": "Goat Simulator 3",
       "image": "https://img.psnprofiles.com/game/l/19276/82b14554-7b6b-4613-8161-9a1dcc406b14.png",
       "url": "https://psnprofiles.com/trophies/19276-goat-simulator-3",
-      "points": 1635,
+      "points": 2130,
       "platforms": {
         "ps5": true,
         "ps4": false,
@@ -784,13 +784,13 @@
       },
       "trophies": {
         "platinum": 1,
-        "gold": 3,
-        "silver": 11,
-        "bronze": 49
+        "gold": 7,
+        "silver": 14,
+        "bronze": 52
       },
-      "dlccount": 2,
-      "platinumpct": 18.21,
-      "completepct": 1.16,
+      "dlccount": 3,
+      "platinumpct": 17.79,
+      "completepct": 0.14,
       "timestamp": 1759795200000,
       "psplus": false,
       "tags": [],
@@ -27104,7 +27104,7 @@
     },
     {
       "id": "25883",
-      "scrapetime": 1788365178257,
+      "scrapetime": 1796137055563,
       "title": "Tomb Raider I-III Remastered",
       "image": "https://img.psnprofiles.com/game/l/25883/58fb296a-a527-4d6d-90a7-e3024c19bddb.png",
       "url": "https://psnprofiles.com/trophies/25883-tomb-raider-i-iii-remastered",
@@ -27125,7 +27125,7 @@
       },
       "region": "EU",
       "dlccount": 7,
-      "completepct": 0.79,
+      "completepct": 0.82,
       "timestamp": 1775516400000,
       "psplus": false,
       "tags": [],
@@ -28209,6 +28209,151 @@
       "psplus": false,
       "tags": [],
       "note": "2026.11.03 > 2026.12.01"
+    },
+    {
+      "id": "35018",
+      "scrapetime": 1796137616826,
+      "title": "Tony Hawk's Pro Skater 3 + 4",
+      "image": "https://img.psnprofiles.com/game/l/35018/8176a404-04f4-4187-99d8-bee34affd789.png",
+      "url": "https://psnprofiles.com/trophies/35018-tony-hawks-pro-skater-3-4",
+      "points": 1290,
+      "platforms": {
+        "ps5": true,
+        "ps4": false,
+        "ps3": false,
+        "psvita": false,
+        "psvr": false,
+        "pc": false
+      },
+      "trophies": {
+        "platinum": 1,
+        "gold": 4,
+        "silver": 14,
+        "bronze": 14
+      },
+      "dlccount": 0,
+      "platinumpct": 5.96,
+      "completepct": 5.96,
+      "timestamp": 1796083200000,
+      "psplus": false,
+      "tags": [],
+      "note": ""
+    },
+    {
+      "id": "27439",
+      "scrapetime": 1796137653763,
+      "title": "Dragon Ball Xenoverse 2",
+      "image": "https://img.psnprofiles.com/game/l/27439/84a2799c-8941-471c-8899-a90ab3ad012d.png",
+      "url": "https://psnprofiles.com/trophies/27439-dragon-ball-xenoverse-2",
+      "points": 1710,
+      "platforms": {
+        "ps5": true,
+        "ps4": false,
+        "ps3": false,
+        "psvita": false,
+        "psvr": false,
+        "pc": false
+      },
+      "trophies": {
+        "platinum": 1,
+        "gold": 4,
+        "silver": 14,
+        "bronze": 42
+      },
+      "dlccount": 4,
+      "platinumpct": 13.49,
+      "completepct": 2.42,
+      "timestamp": 1796083200000,
+      "psplus": false,
+      "tags": [],
+      "note": ""
+    },
+    {
+      "id": "5472",
+      "scrapetime": 1796137669482,
+      "title": "Dragon Ball Xenoverse 2",
+      "image": "https://img.psnprofiles.com/game/l/5472/a4349732-8999-4aba-9e1c-636e0659237d.png",
+      "url": "https://psnprofiles.com/trophies/5472-dragon-ball-xenoverse-2",
+      "points": 1710,
+      "platforms": {
+        "ps5": false,
+        "ps4": true,
+        "ps3": false,
+        "psvita": false,
+        "psvr": false,
+        "pc": false
+      },
+      "trophies": {
+        "platinum": 1,
+        "gold": 4,
+        "silver": 14,
+        "bronze": 42
+      },
+      "dlccount": 4,
+      "platinumpct": 5.64,
+      "completepct": 0.55,
+      "timestamp": 1796083200000,
+      "psplus": false,
+      "tags": [],
+      "note": ""
+    },
+    {
+      "id": "35040",
+      "scrapetime": 1796137692998,
+      "title": "Tony Hawk's Pro Skater 3 + 4",
+      "image": "https://img.psnprofiles.com/game/l/35040/b7aa48af-6d13-426d-9246-30620b63dd85.png",
+      "url": "https://psnprofiles.com/trophies/35040-tony-hawks-pro-skater-3-4",
+      "points": 1290,
+      "platforms": {
+        "ps5": false,
+        "ps4": true,
+        "ps3": false,
+        "psvita": false,
+        "psvr": false,
+        "pc": false
+      },
+      "trophies": {
+        "platinum": 1,
+        "gold": 4,
+        "silver": 14,
+        "bronze": 14
+      },
+      "dlccount": 0,
+      "platinumpct": 11.88,
+      "completepct": 11.88,
+      "timestamp": 1796083200000,
+      "psplus": false,
+      "tags": [],
+      "note": ""
+    },
+    {
+      "id": "22470",
+      "scrapetime": 1796137726090,
+      "title": "Amnesia: The Bunker",
+      "image": "https://img.psnprofiles.com/game/l/22470/15a64681-5b24-4beb-87bc-24f9f59b49e7.png",
+      "url": "https://psnprofiles.com/trophies/22470-amnesia-the-bunker",
+      "points": 1290,
+      "platforms": {
+        "ps5": false,
+        "ps4": true,
+        "ps3": false,
+        "psvita": false,
+        "psvr": false,
+        "pc": false
+      },
+      "trophies": {
+        "platinum": 1,
+        "gold": 3,
+        "silver": 8,
+        "bronze": 32
+      },
+      "dlccount": 1,
+      "platinumpct": 19.34,
+      "completepct": 9.63,
+      "timestamp": 1796083200000,
+      "psplus": false,
+      "tags": [],
+      "note": ""
     }
   ],
   "removeStartedGames": false,
