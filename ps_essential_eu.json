@@ -9,8 +9,8 @@
   "orderBy": "timestamp",
   "direction": "descending",
   "removeGames": "never",
-  "note": "Last update: 03/12/2026",
-  "url": "https://laulibrius.github.io/psnppgl/ps_essential_eu.json",
+  "note": "Last update: 04/12/2026",
+  "url": "https://psnppgl.laulibrius.workers.dev/ps_essential_eu.json",
   "games": [
     {
       "id": "29885",
@@ -28211,6 +28211,35 @@
       "note": "2026.11.03 > 2026.12.01"
     },
     {
+      "id": "35040",
+      "scrapetime": 1796137692998,
+      "title": "Tony Hawk's Pro Skater 3 + 4",
+      "image": "https://img.psnprofiles.com/game/l/35040/b7aa48af-6d13-426d-9246-30620b63dd85.png",
+      "url": "https://psnprofiles.com/trophies/35040-tony-hawks-pro-skater-3-4",
+      "points": 1290,
+      "platforms": {
+        "ps5": false,
+        "ps4": true,
+        "ps3": false,
+        "psvita": false,
+        "psvr": false,
+        "pc": false
+      },
+      "trophies": {
+        "platinum": 1,
+        "gold": 4,
+        "silver": 14,
+        "bronze": 14
+      },
+      "dlccount": 0,
+      "platinumpct": 11.88,
+      "completepct": 11.88,
+      "timestamp": 1796083200000,
+      "psplus": false,
+      "tags": [],
+      "note": "2026.12.01 > 2027.01.05"
+    },
+    {
       "id": "35018",
       "scrapetime": 1796137616826,
       "title": "Tony Hawk's Pro Skater 3 + 4",
@@ -28237,36 +28266,7 @@
       "timestamp": 1796083200000,
       "psplus": false,
       "tags": [],
-      "note": ""
-    },
-    {
-      "id": "27439",
-      "scrapetime": 1796137653763,
-      "title": "Dragon Ball Xenoverse 2",
-      "image": "https://img.psnprofiles.com/game/l/27439/84a2799c-8941-471c-8899-a90ab3ad012d.png",
-      "url": "https://psnprofiles.com/trophies/27439-dragon-ball-xenoverse-2",
-      "points": 1710,
-      "platforms": {
-        "ps5": true,
-        "ps4": false,
-        "ps3": false,
-        "psvita": false,
-        "psvr": false,
-        "pc": false
-      },
-      "trophies": {
-        "platinum": 1,
-        "gold": 4,
-        "silver": 14,
-        "bronze": 42
-      },
-      "dlccount": 4,
-      "platinumpct": 13.49,
-      "completepct": 2.42,
-      "timestamp": 1796083200000,
-      "psplus": false,
-      "tags": [],
-      "note": ""
+      "note": "2026.12.01 > 2027.01.05"
     },
     {
       "id": "5472",
@@ -28295,18 +28295,18 @@
       "timestamp": 1796083200000,
       "psplus": false,
       "tags": [],
-      "note": ""
+      "note": "2026.12.01 > 2027.01.05"
     },
     {
-      "id": "35040",
-      "scrapetime": 1796137692998,
-      "title": "Tony Hawk's Pro Skater 3 + 4",
-      "image": "https://img.psnprofiles.com/game/l/35040/b7aa48af-6d13-426d-9246-30620b63dd85.png",
-      "url": "https://psnprofiles.com/trophies/35040-tony-hawks-pro-skater-3-4",
-      "points": 1290,
+      "id": "27439",
+      "scrapetime": 1796137653763,
+      "title": "Dragon Ball Xenoverse 2",
+      "image": "https://img.psnprofiles.com/game/l/27439/84a2799c-8941-471c-8899-a90ab3ad012d.png",
+      "url": "https://psnprofiles.com/trophies/27439-dragon-ball-xenoverse-2",
+      "points": 1710,
       "platforms": {
-        "ps5": false,
-        "ps4": true,
+        "ps5": true,
+        "ps4": false,
         "ps3": false,
         "psvita": false,
         "psvr": false,
@@ -28316,15 +28316,15 @@
         "platinum": 1,
         "gold": 4,
         "silver": 14,
-        "bronze": 14
+        "bronze": 42
       },
-      "dlccount": 0,
-      "platinumpct": 11.88,
-      "completepct": 11.88,
+      "dlccount": 4,
+      "platinumpct": 13.49,
+      "completepct": 2.42,
       "timestamp": 1796083200000,
       "psplus": false,
       "tags": [],
-      "note": ""
+      "note": "2026.12.01 > 2027.01.05"
     },
     {
       "id": "22470",
@@ -28353,7 +28353,7 @@
       "timestamp": 1796083200000,
       "psplus": false,
       "tags": [],
-      "note": ""
+      "note": "2026.12.01 > 2027.01.05"
     }
   ],
   "removeStartedGames": false,

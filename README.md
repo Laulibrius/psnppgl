@@ -1,5 +1,5 @@
 # psnppgl
-Game lists for PSNP+ addon on [PSNProfiles](https://psnprofiles.com)
+Game lists for [PSNP+ addon](https://psnp-plus.huskycode.dev) on [PSNProfiles](https://psnprofiles.com)
 
 Forum topics:   
 - [PSNP+ Addon](https://forum.psnprofiles.com/topic/78709-psnp-v1112-improved-psnp-game-lists-and-more/)  
@@ -110,7 +110,7 @@ Games in PS+ Extra Catalog
 
 ### [PS+ Essential (EU)](ps_essential_eu.json)
 Monthly games & PS Collection  
-`Last Update: 03/12/2026`  
+`Last Update: 04/12/2026`  
 > :label: Collection, VR, Day one  
 
 <details>
