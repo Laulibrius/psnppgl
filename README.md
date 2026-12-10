@@ -1,4 +1,9 @@
 # psnppgl
+
+<div style="background-color: #f1c40f; color: #000000; padding: 15px; border-radius: 5px; font-size: 18px;">
+  Starting <b>January 1, 2027</b>, this page will no longer be accessible. Please visit <a href="https://psnppgl.laulibrius.workers.dev">psnppgl.laulibrius.workers.dev</a>
+</div>   
+
 Game lists for [PSNP+ addon](https://psnp-plus.huskycode.dev) on [PSNProfiles](https://psnprofiles.com)
 
 Forum topics:   
