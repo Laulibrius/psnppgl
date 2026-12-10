@@ -1,6 +1,13 @@
 {
+  "id": "d81c223c-2a70-4935-8e93-5eb595333718",
   "name": "PS+ Premium PS4/PS5 (EU)",
   "timestamp": 1772465605741,
+  "orderBy": "alphabetical",
+  "direction": "ascending",
+  "removeGames": "never",
+  "removeStartedGames": false,
+  "note": "Last update: 10/12/2026",
+  "url": "https://psnppgl.laulibrius.workers.dev/ps_premium_ps4ps5_eu.json",
   "tags": [
     "PS1",
     "PS2",
@@ -13,16 +20,12 @@
     "Streaming only",
     "Leaving soon"
   ],
-  "orderBy": "alphabetical",
-  "direction": "ascending",
-  "removeGames": "never",
-  "note": "Last update: 18/11/2026",
   "games": [
     {
       "id": "27405",
-      "scrapetime": 1772608148282,
+      "scrapetime": 1796856543739,
       "title": "2Xtreme",
-      "image": "https://i.psnprofiles.com/games/bf08ac/L51eb20.png",
+      "image": "https://img.psnprofiles.com/game/l/27405/8210dd96-20fb-4ad1-99a2-9fb875fa6723.png",
       "url": "https://psnprofiles.com/trophies/27405-2xtreme",
       "points": 1350,
       "platforms": {
@@ -40,8 +43,8 @@
         "bronze": 14
       },
       "dlccount": 0,
-      "platinumpct": 32,
-      "completepct": 32,
+      "platinumpct": 33.29,
+      "completepct": 33.29,
       "timestamp": 1716249600000,
       "psplus": false,
       "tags": [
@@ -52,9 +55,9 @@
     },
     {
       "id": "27403",
-      "scrapetime": 1772462786934,
+      "scrapetime": 1796856554735,
       "title": "2Xtreme",
-      "image": "https://i.psnprofiles.com/games/0b000a/L9cc07d.png",
+      "image": "https://img.psnprofiles.com/game/l/27403/3036c4b8-c6eb-4128-89a6-ff7bccd9777c.png",
       "url": "https://psnprofiles.com/trophies/27403-2xtreme",
       "points": 1350,
       "platforms": {
@@ -72,8 +75,8 @@
         "bronze": 14
       },
       "dlccount": 0,
-      "platinumpct": 52.71,
-      "completepct": 52.71,
+      "platinumpct": 53.46,
+      "completepct": 53.46,
       "timestamp": 1716249600000,
       "psplus": false,
       "tags": [
@@ -84,9 +87,9 @@
     },
     {
       "id": "33243",
-      "scrapetime": 1772472406466,
+      "scrapetime": 1796856565942,
       "title": "Alone in the Dark 2",
-      "image": "https://i.psnprofiles.com/games/c88b69/L4e6076.png",
+      "image": "https://img.psnprofiles.com/game/l/33243/0ac2535b-a260-4e4f-8141-1794c85e96c2.png",
       "url": "https://psnprofiles.com/trophies/33243-alone-in-the-dark-2",
       "points": 1350,
       "platforms": {
@@ -104,8 +107,8 @@
         "bronze": 10
       },
       "dlccount": 0,
-      "platinumpct": 46.77,
-      "completepct": 46.77,
+      "platinumpct": 47.76,
+      "completepct": 47.76,
       "timestamp": 1744675200000,
       "psplus": false,
       "tags": [
@@ -116,9 +119,9 @@
     },
     {
       "id": "33257",
-      "scrapetime": 1772472408287,
+      "scrapetime": 1796856875983,
       "title": "Alone in the Dark 2",
-      "image": "https://i.psnprofiles.com/games/f4447a/Lee2847.png",
+      "image": "https://img.psnprofiles.com/game/l/33257/cb3c8711-aad3-476e-afb6-cc56d3c5cfb7.png",
       "url": "https://psnprofiles.com/trophies/33257-alone-in-the-dark-2",
       "points": 1350,
       "platforms": {
@@ -136,8 +139,8 @@
         "bronze": 10
       },
       "dlccount": 0,
-      "platinumpct": 25.36,
-      "completepct": 25.36,
+      "platinumpct": 24.36,
+      "completepct": 24.36,
       "timestamp": 1744675200000,
       "psplus": false,
       "tags": [
@@ -148,9 +151,9 @@
     },
     {
       "id": "27720",
-      "scrapetime": 1772472419057,
+      "scrapetime": 1796856886632,
       "title": "Alone in the Dark: The New Nightmare",
-      "image": "https://i.psnprofiles.com/games/963c36/L0abd42.png",
+      "image": "https://img.psnprofiles.com/game/l/27720/01081b15-86c8-4185-9c8d-7f92854dd14a.png",
       "url": "https://psnprofiles.com/trophies/27720-alone-in-the-dark-the-new-nightmare",
       "points": 1350,
       "platforms": {
@@ -168,8 +171,8 @@
         "bronze": 26
       },
       "dlccount": 0,
-      "platinumpct": 27.26,
-      "completepct": 27.26,
+      "platinumpct": 26.29,
+      "completepct": 26.29,
       "timestamp": 1713225600000,
       "psplus": false,
       "tags": [
@@ -180,9 +183,9 @@
     },
     {
       "id": "27722",
-      "scrapetime": 1772472420147,
+      "scrapetime": 1796856897866,
       "title": "Alone in the Dark: The New Nightmare",
-      "image": "https://i.psnprofiles.com/games/c5a3ef/L599e4e.png",
+      "image": "https://img.psnprofiles.com/game/l/27722/860a2a3d-0d99-4149-bfd8-27ccfaf19b19.png",
       "url": "https://psnprofiles.com/trophies/27722-alone-in-the-dark-the-new-nightmare",
       "points": 1350,
       "platforms": {
@@ -200,8 +203,8 @@
         "bronze": 26
       },
       "dlccount": 0,
-      "platinumpct": 18.05,
-      "completepct": 18.05,
+      "platinumpct": 16.55,
+      "completepct": 16.55,
       "timestamp": 1713225600000,
       "psplus": false,
       "tags": [
@@ -212,9 +215,9 @@
     },
     {
       "id": "24181",
-      "scrapetime": 1772473450085,
+      "scrapetime": 1796856909415,
       "title": "Ape Escape Academy",
-      "image": "https://i.psnprofiles.com/games/12b290/L80686d.png",
+      "image": "https://img.psnprofiles.com/game/l/24181/bf470e98-4d71-4d84-bf07-1179aabcafa6.png",
       "url": "https://psnprofiles.com/trophies/24181-ape-escape-academy",
       "points": 1350,
       "platforms": {
@@ -232,8 +235,8 @@
         "bronze": 20
       },
       "dlccount": 0,
-      "platinumpct": 38.9,
-      "completepct": 38.9,
+      "platinumpct": 38.83,
+      "completepct": 38.83,
       "timestamp": 1697500800000,
       "psplus": false,
       "tags": [
@@ -244,9 +247,9 @@
     },
     {
       "id": "24184",
-      "scrapetime": 1772473452078,
+      "scrapetime": 1796856920846,
       "title": "Ape Escape Academy",
-      "image": "https://i.psnprofiles.com/games/375b46/L099e6d.png",
+      "image": "https://img.psnprofiles.com/game/l/24184/01577fd7-c964-48a3-b8f5-6e47cd7d2371.png",
       "url": "https://psnprofiles.com/trophies/24184-ape-escape-academy",
       "points": 1350,
       "platforms": {
@@ -264,8 +267,8 @@
         "bronze": 20
       },
       "dlccount": 0,
-      "platinumpct": 35.21,
-      "completepct": 35.21,
+      "platinumpct": 34.43,
+      "completepct": 34.43,
       "timestamp": 1697500800000,
       "psplus": false,
       "tags": [
@@ -276,9 +279,9 @@
     },
     {
       "id": "21495",
-      "scrapetime": 1772473453805,
+      "scrapetime": 1796856932039,
       "title": "Ape Academy 2",
-      "image": "https://i.psnprofiles.com/games/7b19a5/L9c7e83.png",
+      "image": "https://img.psnprofiles.com/game/l/21495/eb2527d3-741c-4f95-84ea-4bc903de6492.png",
       "url": "https://psnprofiles.com/trophies/21495-ape-academy-2",
       "points": 1350,
       "platforms": {
@@ -296,8 +299,8 @@
         "bronze": 6
       },
       "dlccount": 0,
-      "platinumpct": 39.69,
-      "completepct": 39.69,
+      "platinumpct": 39.87,
+      "completepct": 39.87,
       "timestamp": 1679356800000,
       "psplus": false,
       "tags": [
@@ -308,9 +311,9 @@
     },
     {
       "id": "21496",
-      "scrapetime": 1772473454897,
+      "scrapetime": 1796856943230,
       "title": "Ape Academy 2",
-      "image": "https://i.psnprofiles.com/games/61f1de/L1c3688.png",
+      "image": "https://img.psnprofiles.com/game/l/21496/5cc8aea1-01b4-4c8b-b992-4eb997526331.png",
       "url": "https://psnprofiles.com/trophies/21496-ape-academy-2",
       "points": 1350,
       "platforms": {
@@ -328,8 +331,8 @@
         "bronze": 6
       },
       "dlccount": 0,
-      "platinumpct": 33.35,
-      "completepct": 33.35,
+      "platinumpct": 33.17,
+      "completepct": 33.17,
       "timestamp": 1679356800000,
       "psplus": false,
       "tags": [
@@ -340,9 +343,9 @@
     },
     {
       "id": "16432",
-      "scrapetime": 1772476256945,
+      "scrapetime": 1796856954713,
       "title": "Ape Escape",
-      "image": "https://i.psnprofiles.com/games/642d7f/L4f9bce.png",
+      "image": "https://img.psnprofiles.com/game/l/16432/a72fff41-5873-4ccb-b47c-33f24abb9fd3.png",
       "url": "https://psnprofiles.com/trophies/16432-ape-escape",
       "points": 1350,
       "platforms": {
@@ -360,8 +363,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 28.58,
-      "completepct": 28.58,
+      "platinumpct": 27.87,
+      "completepct": 27.87,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -372,9 +375,9 @@
     },
     {
       "id": "16433",
-      "scrapetime": 1772476258331,
+      "scrapetime": 1796856965680,
       "title": "Ape Escape",
-      "image": "https://i.psnprofiles.com/games/ae7e82/Lc261bc.png",
+      "image": "https://img.psnprofiles.com/game/l/16433/cb17fff4-613c-445c-8593-3dfb970f58ac.png",
       "url": "https://psnprofiles.com/trophies/16433-ape-escape",
       "points": 1350,
       "platforms": {
@@ -392,8 +395,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 30.91,
-      "completepct": 30.91,
+      "platinumpct": 30.29,
+      "completepct": 30.29,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -404,9 +407,9 @@
     },
     {
       "id": "5141",
-      "scrapetime": 1772608327036,
+      "scrapetime": 1796856976412,
       "title": "Ape Escape 2",
-      "image": "https://i.psnprofiles.com/games/92364d/L53322c.png",
+      "image": "https://img.psnprofiles.com/game/l/5141/8b7afe11-a77b-4bed-a565-0a2b43a0914f.png",
       "url": "https://psnprofiles.com/trophies/5141-ape-escape-2",
       "points": 315,
       "platforms": {
@@ -424,7 +427,7 @@
         "bronze": 11
       },
       "dlccount": 0,
-      "completepct": 5.21,
+      "completepct": 5.15,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -435,9 +438,9 @@
     },
     {
       "id": "23285",
-      "scrapetime": 1772480265400,
+      "scrapetime": 1796856987670,
       "title": "Ape Escape: On the Loose",
-      "image": "https://i.psnprofiles.com/games/4bb5ed/La75448.png",
+      "image": "https://img.psnprofiles.com/game/l/23285/a2193762-4092-4f62-b438-591f6d606696.png",
       "url": "https://psnprofiles.com/trophies/23285-ape-escape-on-the-loose",
       "points": 1350,
       "platforms": {
@@ -455,8 +458,8 @@
         "bronze": 8
       },
       "dlccount": 0,
-      "platinumpct": 38.48,
-      "completepct": 38.48,
+      "platinumpct": 38.83,
+      "completepct": 38.83,
       "timestamp": 1692057600000,
       "psplus": false,
       "tags": [
@@ -467,9 +470,9 @@
     },
     {
       "id": "23286",
-      "scrapetime": 1772480282729,
+      "scrapetime": 1796856998652,
       "title": "Ape Escape: On the Loose",
-      "image": "https://i.psnprofiles.com/games/e49f76/L98f2b1.png",
+      "image": "https://img.psnprofiles.com/game/l/23286/7f7ce06a-f178-4b00-9896-fc38e7058882.png",
       "url": "https://psnprofiles.com/trophies/23286-ape-escape-on-the-loose",
       "points": 1350,
       "platforms": {
@@ -487,8 +490,8 @@
         "bronze": 8
       },
       "dlccount": 0,
-      "platinumpct": 32.17,
-      "completepct": 32.17,
+      "platinumpct": 31.17,
+      "completepct": 31.17,
       "timestamp": 1692057600000,
       "psplus": false,
       "tags": [
@@ -499,9 +502,9 @@
     },
     {
       "id": "4210",
-      "scrapetime": 1772480437843,
+      "scrapetime": 1796857009712,
       "title": "Arc the Lad: Twilight of the Spirits",
-      "image": "https://i.psnprofiles.com/games/530369/Lcdf180.png",
+      "image": "https://img.psnprofiles.com/game/l/4210/3a4da36e-7f98-417c-8183-6b87203bf967.png",
       "url": "https://psnprofiles.com/trophies/4210-arc-the-lad-twilight-of-the-spirits",
       "points": 1350,
       "platforms": {
@@ -519,8 +522,8 @@
         "bronze": 12
       },
       "dlccount": 0,
-      "platinumpct": 9.8,
-      "completepct": 9.8,
+      "platinumpct": 9.74,
+      "completepct": 9.74,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -531,9 +534,9 @@
     },
     {
       "id": "5372",
-      "scrapetime": 1772480566015,
+      "scrapetime": 1796857020743,
       "title": "Atari Flashback Classics Volume 1",
-      "image": "https://i.psnprofiles.com/games/389ef7/L4e7fec.png",
+      "image": "https://img.psnprofiles.com/game/l/5372/988a7011-e023-4525-af1c-264c855cb394.png",
       "url": "https://psnprofiles.com/trophies/5372-atari-flashback-classics-volume-1",
       "points": 1260,
       "platforms": {
@@ -551,8 +554,8 @@
         "bronze": 8
       },
       "dlccount": 0,
-      "platinumpct": 1.02,
-      "completepct": 1.02,
+      "platinumpct": 1.06,
+      "completepct": 1.06,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -562,9 +565,9 @@
     },
     {
       "id": "5373",
-      "scrapetime": 1772480568007,
+      "scrapetime": 1796857031912,
       "title": "Atari Flashback Classics Volume 2",
-      "image": "https://i.psnprofiles.com/games/ae7ec5/L89d6fb.png",
+      "image": "https://img.psnprofiles.com/game/l/5373/a30426ee-007c-48f0-a31e-f30cba6eff7b.png",
       "url": "https://psnprofiles.com/trophies/5373-atari-flashback-classics-volume-2",
       "points": 1260,
       "platforms": {
@@ -582,8 +585,8 @@
         "bronze": 8
       },
       "dlccount": 0,
-      "platinumpct": 0.93,
-      "completepct": 0.93,
+      "platinumpct": 0.94,
+      "completepct": 0.94,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -593,9 +596,9 @@
     },
     {
       "id": "33995",
-      "scrapetime": 1772480588763,
+      "scrapetime": 1796857042633,
       "title": "Battle Engine Aquila",
-      "image": "https://i.psnprofiles.com/games/a02955/L8a41bb.png",
+      "image": "https://img.psnprofiles.com/game/l/33995/030b5508-2074-40c8-b95f-91528f4b99a5.png",
       "url": "https://psnprofiles.com/trophies/33995-battle-engine-aquila",
       "points": 1350,
       "platforms": {
@@ -613,8 +616,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 3.68,
-      "completepct": 3.68,
+      "platinumpct": 5.13,
+      "completepct": 5.13,
       "timestamp": 1747699200000,
       "psplus": false,
       "tags": [
@@ -625,9 +628,9 @@
     },
     {
       "id": "33996",
-      "scrapetime": 1772480589824,
+      "scrapetime": 1796857053993,
       "title": "Battle Engine Aquila",
-      "image": "https://i.psnprofiles.com/games/0ab576/L7ccec5.png",
+      "image": "https://img.psnprofiles.com/game/l/33996/4649ab24-4b35-4867-b297-7de5f3426555.png",
       "url": "https://psnprofiles.com/trophies/33996-battle-engine-aquila",
       "points": 1350,
       "platforms": {
@@ -645,8 +648,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 3.03,
-      "completepct": 3.03,
+      "platinumpct": 3.06,
+      "completepct": 3.06,
       "timestamp": 1747699200000,
       "psplus": false,
       "tags": [
@@ -657,9 +660,9 @@
     },
     {
       "id": "2856",
-      "scrapetime": 1772480992572,
+      "scrapetime": 1796857065040,
       "title": "Beyond: Two Souls",
-      "image": "https://i.psnprofiles.com/games/c1ddcc/Lfd0311.png",
+      "image": "https://img.psnprofiles.com/game/l/2856/3177bd55-9afb-48f6-afac-b55b18bdfdb7.png",
       "url": "https://psnprofiles.com/trophies/2856-beyond-two-souls",
       "points": 1290,
       "platforms": {
@@ -677,8 +680,8 @@
         "bronze": 36
       },
       "dlccount": 0,
-      "platinumpct": 6.01,
-      "completepct": 6.01,
+      "platinumpct": 5.91,
+      "completepct": 5.91,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -689,9 +692,9 @@
     },
     {
       "id": "22211",
-      "scrapetime": 1772481233644,
+      "scrapetime": 1796857075793,
       "title": "Blade Dancer: Lineage of Light",
-      "image": "https://i.psnprofiles.com/games/7948d4/L46830c.png",
+      "image": "https://img.psnprofiles.com/game/l/22211/5390e0d8-12b9-42dd-b0ca-3697d98f5675.png",
       "url": "https://psnprofiles.com/trophies/22211-blade-dancer-lineage-of-light",
       "points": 1350,
       "platforms": {
@@ -709,8 +712,8 @@
         "bronze": 12
       },
       "dlccount": 0,
-      "platinumpct": 7.47,
-      "completepct": 7.47,
+      "platinumpct": 7.52,
+      "completepct": 7.52,
       "timestamp": 1684195200000,
       "psplus": false,
       "tags": [
@@ -721,9 +724,9 @@
     },
     {
       "id": "22214",
-      "scrapetime": 1772481237305,
+      "scrapetime": 1796857086706,
       "title": "Blade Dancer: Lineage of Light",
-      "image": "https://i.psnprofiles.com/games/321af9/L1d17a7.png",
+      "image": "https://img.psnprofiles.com/game/l/22214/1e3fb11a-00e2-4327-8480-d6cf30cc5c44.png",
       "url": "https://psnprofiles.com/trophies/22214-blade-dancer-lineage-of-light",
       "points": 1350,
       "platforms": {
@@ -741,8 +744,8 @@
         "bronze": 12
       },
       "dlccount": 0,
-      "platinumpct": 5.11,
-      "completepct": 5.11,
+      "platinumpct": 5.46,
+      "completepct": 5.46,
       "timestamp": 1684195200000,
       "psplus": false,
       "tags": [
@@ -753,10 +756,10 @@
     },
     {
       "id": "30646",
-      "scrapetime": 1772481425245,
-      "title": "Legacy of Kain: Blood Omen 2",
-      "image": "https://i.psnprofiles.com/games/21d3d0/L55da3c.png",
-      "url": "https://psnprofiles.com/trophies/30646-legacy-of-kain-blood-omen-2",
+      "scrapetime": 1796857098217,
+      "title": "Blood Omen 2: Legacy of Kain",
+      "image": "https://img.psnprofiles.com/game/l/30646/27fae16b-7392-47f1-bd5d-82847c8ca49e.png",
+      "url": "https://psnprofiles.com/trophies/30646-blood-omen-2-legacy-of-kain",
       "points": 1350,
       "platforms": {
         "ps5": true,
@@ -773,8 +776,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 25.89,
-      "completepct": 25.89,
+      "platinumpct": 25.69,
+      "completepct": 25.69,
       "timestamp": 1731974400000,
       "psplus": false,
       "tags": [
@@ -785,9 +788,9 @@
     },
     {
       "id": "30647",
-      "scrapetime": 1772481426378,
+      "scrapetime": 1796857109674,
       "title": "Blood Omen: Legacy of Kain",
-      "image": "https://i.psnprofiles.com/games/02624d/L7756f7.png",
+      "image": "https://img.psnprofiles.com/game/l/30647/a7662ef8-9ad2-47ab-ae63-da15ff942416.png",
       "url": "https://psnprofiles.com/trophies/30647-blood-omen-legacy-of-kain",
       "points": 1350,
       "platforms": {
@@ -805,8 +808,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 14.49,
-      "completepct": 14.49,
+      "platinumpct": 14.5,
+      "completepct": 14.5,
       "timestamp": 1731974400000,
       "psplus": false,
       "tags": [
@@ -817,10 +820,10 @@
     },
     {
       "id": "30641",
-      "scrapetime": 1772481427358,
-      "title": "Legacy of Kain: Blood Omen 2",
-      "image": "https://i.psnprofiles.com/games/9c5727/L14adac.png",
-      "url": "https://psnprofiles.com/trophies/30641-legacy-of-kain-blood-omen-2",
+      "scrapetime": 1796857120976,
+      "title": "Blood Omen 2: Legacy of Kain",
+      "image": "https://img.psnprofiles.com/game/l/30641/b04d2d6d-b37b-4e52-9552-5f5ba6939681.png",
+      "url": "https://psnprofiles.com/trophies/30641-blood-omen-2-legacy-of-kain",
       "points": 1350,
       "platforms": {
         "ps5": false,
@@ -837,8 +840,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 35.75,
-      "completepct": 35.75,
+      "platinumpct": 36.14,
+      "completepct": 36.14,
       "timestamp": 1731974400000,
       "psplus": false,
       "tags": [
@@ -849,9 +852,9 @@
     },
     {
       "id": "30640",
-      "scrapetime": 1772481428937,
+      "scrapetime": 1796857131676,
       "title": "Blood Omen: Legacy of Kain",
-      "image": "https://i.psnprofiles.com/games/710f7d/L123b00.png",
+      "image": "https://img.psnprofiles.com/game/l/30640/a506fbeb-1ccd-4ea1-b621-76938c5d71a4.png",
       "url": "https://psnprofiles.com/trophies/30640-blood-omen-legacy-of-kain",
       "points": 1350,
       "platforms": {
@@ -869,8 +872,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 23.86,
-      "completepct": 23.86,
+      "platinumpct": 25.08,
+      "completepct": 25.08,
       "timestamp": 1731974400000,
       "psplus": false,
       "tags": [
@@ -881,9 +884,9 @@
     },
     {
       "id": "26439",
-      "scrapetime": 1772481555286,
+      "scrapetime": 1796857142890,
       "title": "Cool Boarders",
-      "image": "https://i.psnprofiles.com/games/033ba0/L59d7be.png",
+      "image": "https://img.psnprofiles.com/game/l/26439/f264c960-e7d8-42cd-8ffe-bbae41f749b0.png",
       "url": "https://psnprofiles.com/trophies/26439-cool-boarders",
       "points": 1350,
       "platforms": {
@@ -901,8 +904,8 @@
         "bronze": 20
       },
       "dlccount": 0,
-      "platinumpct": 21.14,
-      "completepct": 21.14,
+      "platinumpct": 20.13,
+      "completepct": 20.13,
       "timestamp": 1710806400000,
       "psplus": false,
       "tags": [
@@ -913,9 +916,9 @@
     },
     {
       "id": "26440",
-      "scrapetime": 1772481559314,
+      "scrapetime": 1796857153889,
       "title": "Cool Boarders",
-      "image": "https://i.psnprofiles.com/games/6105b4/L0c4b02.png",
+      "image": "https://img.psnprofiles.com/game/l/26440/85db4173-fb4a-4a33-b453-0bdbdb27f7c4.png",
       "url": "https://psnprofiles.com/trophies/26440-cool-boarders",
       "points": 1350,
       "platforms": {
@@ -933,8 +936,8 @@
         "bronze": 20
       },
       "dlccount": 0,
-      "platinumpct": 8.35,
-      "completepct": 8.35,
+      "platinumpct": 8.03,
+      "completepct": 8.03,
       "timestamp": 1710806400000,
       "psplus": false,
       "tags": [
@@ -945,9 +948,9 @@
     },
     {
       "id": "11261",
-      "scrapetime": 1772482008007,
+      "scrapetime": 1796857164877,
       "title": "Crysis",
-      "image": "https://i.psnprofiles.com/games/c2e3bd/Lf1e5a2.png",
+      "image": "https://img.psnprofiles.com/game/l/11261/a78a40b9-3adb-4bc7-9373-711f6bc6f0d0.png",
       "url": "https://psnprofiles.com/trophies/11261-crysis",
       "points": 1275,
       "platforms": {
@@ -965,8 +968,8 @@
         "bronze": 27
       },
       "dlccount": 0,
-      "platinumpct": 17.68,
-      "completepct": 17.68,
+      "platinumpct": 17.29,
+      "completepct": 17.29,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -977,9 +980,9 @@
     },
     {
       "id": "4121",
-      "scrapetime": 1772556897145,
+      "scrapetime": 1796857175508,
       "title": "Dark Cloud",
-      "image": "https://i.psnprofiles.com/games/3a5cd4/L5aaef8.png",
+      "image": "https://img.psnprofiles.com/game/l/4121/c678a1ee-7749-434c-824c-d57a58f56308.png",
       "url": "https://psnprofiles.com/trophies/4121-dark-cloud",
       "points": 1290,
       "platforms": {
@@ -997,8 +1000,8 @@
         "bronze": 8
       },
       "dlccount": 0,
-      "platinumpct": 15.68,
-      "completepct": 15.68,
+      "platinumpct": 15.45,
+      "completepct": 15.45,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -1009,9 +1012,9 @@
     },
     {
       "id": "34627",
-      "scrapetime": 1772482412169,
+      "scrapetime": 1796857186729,
       "title": "Deus Ex: The Conspiracy",
-      "image": "https://i.psnprofiles.com/games/06a047/L55cca5.png",
+      "image": "https://img.psnprofiles.com/game/l/34627/d24f1c41-ef10-4a8e-bbbd-996c1e544ff6.png",
       "url": "https://psnprofiles.com/trophies/34627-deus-ex-the-conspiracy",
       "points": 1350,
       "platforms": {
@@ -1029,8 +1032,8 @@
         "bronze": 8
       },
       "dlccount": 0,
-      "platinumpct": 20.53,
-      "completepct": 20.53,
+      "platinumpct": 21.72,
+      "completepct": 21.72,
       "timestamp": 1750118400000,
       "psplus": false,
       "tags": [
@@ -1041,9 +1044,9 @@
     },
     {
       "id": "34619",
-      "scrapetime": 1772482417247,
+      "scrapetime": 1796857197858,
       "title": "Deus Ex: The Conspiracy",
-      "image": "https://i.psnprofiles.com/games/5828cb/La215ce.png",
+      "image": "https://img.psnprofiles.com/game/l/34619/7f7def38-cba9-4a3f-beb9-44e0d2a535c3.png",
       "url": "https://psnprofiles.com/trophies/34619-deus-ex-the-conspiracy",
       "points": 1350,
       "platforms": {
@@ -1061,8 +1064,8 @@
         "bronze": 8
       },
       "dlccount": 0,
-      "platinumpct": 12.33,
-      "completepct": 12.33,
+      "platinumpct": 11.85,
+      "completepct": 11.85,
       "timestamp": 1750118400000,
       "psplus": false,
       "tags": [
@@ -1073,7 +1076,7 @@
     },
     {
       "id": "3805",
-      "scrapetime": 1789740451752,
+      "scrapetime": 1796857209170,
       "title": "Dishonored",
       "image": "https://img.psnprofiles.com/game/l/3805/20cec60e-5a23-4dc3-a588-eeff01cbde5f.png",
       "url": "https://psnprofiles.com/trophies/3805-dishonored",
@@ -1093,7 +1096,7 @@
         "bronze": 64
       },
       "dlccount": 3,
-      "platinumpct": 11.49,
+      "platinumpct": 11.46,
       "completepct": 0.97,
       "timestamp": 1681776000000,
       "psplus": false,
@@ -1105,9 +1108,9 @@
     },
     {
       "id": "39877",
-      "scrapetime": 1772482930174,
+      "scrapetime": 1796857219843,
       "title": "WALL-E",
-      "image": "https://i.psnprofiles.com/games/3991b5/L8c5d40.png",
+      "image": "https://img.psnprofiles.com/game/l/39877/a8333d38-2719-48a6-9246-89a72b3846ee.png",
       "url": "https://psnprofiles.com/trophies/39877-wall-e",
       "points": 1350,
       "platforms": {
@@ -1125,8 +1128,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 15.91,
-      "completepct": 15.91,
+      "platinumpct": 29.33,
+      "completepct": 29.33,
       "timestamp": 1771286400000,
       "psplus": false,
       "tags": [
@@ -1137,9 +1140,9 @@
     },
     {
       "id": "39876",
-      "scrapetime": 1772482935192,
+      "scrapetime": 1796857230664,
       "title": "WALL-E",
-      "image": "https://i.psnprofiles.com/games/79c091/L37dfc1.png",
+      "image": "https://img.psnprofiles.com/game/l/39876/c744f056-263f-42ac-804d-102e7d46b9c9.png",
       "url": "https://psnprofiles.com/trophies/39876-wall-e",
       "points": 1350,
       "platforms": {
@@ -1157,8 +1160,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 15.52,
-      "completepct": 15.52,
+      "platinumpct": 19.1,
+      "completepct": 19.1,
       "timestamp": 1771286400000,
       "psplus": false,
       "tags": [
@@ -1169,9 +1172,9 @@
     },
     {
       "id": "9428",
-      "scrapetime": 1772483082218,
+      "scrapetime": 1796857242182,
       "title": "Doom",
-      "image": "https://i.psnprofiles.com/games/231337/Ld5e178.png",
+      "image": "https://img.psnprofiles.com/game/l/9428/95fd4137-b79c-471f-a976-5caaa23e7f7b.png",
       "url": "https://psnprofiles.com/trophies/9428-doom",
       "points": 1275,
       "platforms": {
@@ -1189,8 +1192,8 @@
         "bronze": 5
       },
       "dlccount": 0,
-      "platinumpct": 2.34,
-      "completepct": 2.34,
+      "platinumpct": 2.27,
+      "completepct": 2.27,
       "timestamp": 1681776000000,
       "psplus": false,
       "tags": [
@@ -1201,9 +1204,9 @@
     },
     {
       "id": "9429",
-      "scrapetime": 1772483084255,
+      "scrapetime": 1796857252431,
       "title": "Doom II",
-      "image": "https://i.psnprofiles.com/games/dea8c7/L99a9a6.png",
+      "image": "https://img.psnprofiles.com/game/l/9429/46fe43b6-aa2c-453c-9459-c545e8717146.png",
       "url": "https://psnprofiles.com/trophies/9429-doom-ii",
       "points": 1275,
       "platforms": {
@@ -1221,8 +1224,8 @@
         "bronze": 5
       },
       "dlccount": 0,
-      "platinumpct": 1.74,
-      "completepct": 1.74,
+      "platinumpct": 1.75,
+      "completepct": 1.75,
       "timestamp": 1681776000000,
       "psplus": false,
       "tags": [
@@ -1233,9 +1236,9 @@
     },
     {
       "id": "9430",
-      "scrapetime": 1772483128985,
+      "scrapetime": 1796857263750,
       "title": "Doom 3",
-      "image": "https://i.psnprofiles.com/games/8cfbe4/L569b99.png",
+      "image": "https://img.psnprofiles.com/game/l/9430/104cf94e-f9f0-4b53-88bb-acb567d2c9c2.png",
       "url": "https://psnprofiles.com/trophies/9430-doom-3",
       "points": 1350,
       "platforms": {
@@ -1253,8 +1256,8 @@
         "bronze": 30
       },
       "dlccount": 0,
-      "platinumpct": 4.11,
-      "completepct": 4.11,
+      "platinumpct": 4.16,
+      "completepct": 4.16,
       "timestamp": 1681776000000,
       "psplus": false,
       "tags": [
@@ -1264,9 +1267,9 @@
     },
     {
       "id": "10530",
-      "scrapetime": 1772483132287,
+      "scrapetime": 1796857274568,
       "title": "Doom 64",
-      "image": "https://i.psnprofiles.com/games/313a39/Lebf010.png",
+      "image": "https://img.psnprofiles.com/game/l/10530/e7b78a93-490b-4c86-a5c1-0041d2cf587a.png",
       "url": "https://psnprofiles.com/trophies/10530-doom-64",
       "points": 300,
       "platforms": {
@@ -1284,7 +1287,7 @@
         "bronze": 4
       },
       "dlccount": 0,
-      "completepct": 15.46,
+      "completepct": 15.32,
       "timestamp": 1681776000000,
       "psplus": false,
       "tags": [
@@ -1294,9 +1297,9 @@
     },
     {
       "id": "32089",
-      "scrapetime": 1772483212408,
+      "scrapetime": 1796857285680,
       "title": "Dropship: United Peace Force",
-      "image": "https://i.psnprofiles.com/games/7c965b/L61f836.png",
+      "image": "https://img.psnprofiles.com/game/l/32089/a7341e40-e7bb-48aa-bd08-f71d5f99c554.png",
       "url": "https://psnprofiles.com/trophies/32089-dropship-united-peace-force",
       "points": 1350,
       "platforms": {
@@ -1314,8 +1317,8 @@
         "bronze": 4
       },
       "dlccount": 0,
-      "platinumpct": 2.33,
-      "completepct": 2.33,
+      "platinumpct": 3.5,
+      "completepct": 3.5,
       "timestamp": 1739836800000,
       "psplus": false,
       "tags": [
@@ -1326,9 +1329,9 @@
     },
     {
       "id": "32099",
-      "scrapetime": 1772483218366,
+      "scrapetime": 1796857296653,
       "title": "Dropship: United Peace Force",
-      "image": "https://i.psnprofiles.com/games/2b3398/L1bd3e5.png",
+      "image": "https://img.psnprofiles.com/game/l/32099/da033fc3-4570-4bb5-8cea-cfd42abeded8.png",
       "url": "https://psnprofiles.com/trophies/32099-dropship-united-peace-force",
       "points": 1350,
       "platforms": {
@@ -1346,8 +1349,8 @@
         "bronze": 4
       },
       "dlccount": 0,
-      "platinumpct": 2.14,
-      "completepct": 2.14,
+      "platinumpct": 2.03,
+      "completepct": 2.03,
       "timestamp": 1739836800000,
       "psplus": false,
       "tags": [
@@ -1358,9 +1361,9 @@
     },
     {
       "id": "23406",
-      "scrapetime": 1772483326104,
+      "scrapetime": 1796857307650,
       "title": "Echochrome",
-      "image": "https://i.psnprofiles.com/games/92a213/Lb884a3.png",
+      "image": "https://img.psnprofiles.com/game/l/23406/12322442-f88b-4da8-8fd6-b64fc9116769.png",
       "url": "https://psnprofiles.com/trophies/23406-echochrome",
       "points": 810,
       "platforms": {
@@ -1378,7 +1381,7 @@
         "bronze": 0
       },
       "dlccount": 0,
-      "completepct": 5.65,
+      "completepct": 5.19,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -1389,9 +1392,9 @@
     },
     {
       "id": "23411",
-      "scrapetime": 1772483328106,
+      "scrapetime": 1796857318137,
       "title": "Echochrome",
-      "image": "https://i.psnprofiles.com/games/6cd4a7/L8c63ab.png",
+      "image": "https://img.psnprofiles.com/game/l/23411/b89adc2e-9b36-402c-b0d3-589a0d5efc61.png",
       "url": "https://psnprofiles.com/trophies/23411-echochrome",
       "points": 810,
       "platforms": {
@@ -1409,7 +1412,7 @@
         "bronze": 0
       },
       "dlccount": 0,
-      "completepct": 2.36,
+      "completepct": 2.04,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -1420,9 +1423,9 @@
     },
     {
       "id": "21751",
-      "scrapetime": 1772483375733,
+      "scrapetime": 1796857328698,
       "title": "Echoshift",
-      "image": "https://i.psnprofiles.com/games/6fe2bd/Lf5881e.png",
+      "image": "https://img.psnprofiles.com/game/l/21751/2844ab1c-f004-4015-a117-5ae8c8a218b3.png",
       "url": "https://psnprofiles.com/trophies/21751-echoshift",
       "points": 1350,
       "platforms": {
@@ -1440,8 +1443,8 @@
         "bronze": 8
       },
       "dlccount": 0,
-      "platinumpct": 9.27,
-      "completepct": 9.27,
+      "platinumpct": 8.62,
+      "completepct": 8.62,
       "timestamp": 1658188800000,
       "psplus": false,
       "tags": [
@@ -1452,9 +1455,9 @@
     },
     {
       "id": "21749",
-      "scrapetime": 1772483377310,
+      "scrapetime": 1796857340023,
       "title": "Echoshift",
-      "image": "https://i.psnprofiles.com/games/24bfce/L47cfab.png",
+      "image": "https://img.psnprofiles.com/game/l/21749/6eb6b8c3-9d3a-4152-a749-d189cb2b3d88.png",
       "url": "https://psnprofiles.com/trophies/21749-echoshift",
       "points": 1350,
       "platforms": {
@@ -1472,8 +1475,8 @@
         "bronze": 8
       },
       "dlccount": 0,
-      "platinumpct": 7.13,
-      "completepct": 7.13,
+      "platinumpct": 6.54,
+      "completepct": 6.54,
       "timestamp": 1658188800000,
       "psplus": false,
       "tags": [
@@ -1484,9 +1487,9 @@
     },
     {
       "id": "16435",
-      "scrapetime": 1772483535970,
+      "scrapetime": 1796857350628,
       "title": "Hot Shots Golf",
-      "image": "https://i.psnprofiles.com/games/65e165/Lf7599b.png",
+      "image": "https://img.psnprofiles.com/game/l/16435/561f407e-173f-4d71-b8fc-5a99c09243f9.png",
       "url": "https://psnprofiles.com/trophies/16435-hot-shots-golf",
       "points": 1350,
       "platforms": {
@@ -1504,8 +1507,8 @@
         "bronze": 0
       },
       "dlccount": 0,
-      "platinumpct": 23.58,
-      "completepct": 23.58,
+      "platinumpct": 22.6,
+      "completepct": 22.6,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -1516,9 +1519,9 @@
     },
     {
       "id": "16431",
-      "scrapetime": 1772483536760,
+      "scrapetime": 1796857361855,
       "title": "Hot Shots Golf",
-      "image": "https://i.psnprofiles.com/games/be8616/Lf33bca.png",
+      "image": "https://img.psnprofiles.com/game/l/16431/a4ad2d47-ea98-4ab3-9aa9-abcaad9d7701.png",
       "url": "https://psnprofiles.com/trophies/16431-hot-shots-golf",
       "points": 1350,
       "platforms": {
@@ -1536,8 +1539,8 @@
         "bronze": 0
       },
       "dlccount": 0,
-      "platinumpct": 19.5,
-      "completepct": 19.5,
+      "platinumpct": 19.03,
+      "completepct": 19.03,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -1548,9 +1551,9 @@
     },
     {
       "id": "20599",
-      "scrapetime": 1772483538721,
+      "scrapetime": 1796857372653,
       "title": "Hot Shots Golf 2",
-      "image": "https://i.psnprofiles.com/games/06d693/Lfbbaab.png",
+      "image": "https://img.psnprofiles.com/game/l/20599/ed30ea5a-a700-4d53-a68f-30be380c6856.png",
       "url": "https://psnprofiles.com/trophies/20599-hot-shots-golf-2",
       "points": 1350,
       "platforms": {
@@ -1568,8 +1571,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 22.09,
-      "completepct": 22.09,
+      "platinumpct": 20.47,
+      "completepct": 20.47,
       "timestamp": 1673913600000,
       "psplus": false,
       "tags": [
@@ -1580,9 +1583,9 @@
     },
     {
       "id": "20597",
-      "scrapetime": 1772483539771,
+      "scrapetime": 1796857383736,
       "title": "Hot Shots Golf 2",
-      "image": "https://i.psnprofiles.com/games/f52c63/Le57167.png",
+      "image": "https://img.psnprofiles.com/game/l/20597/9e739e76-584f-4377-ae68-bad1128c1925.png",
       "url": "https://psnprofiles.com/trophies/20597-hot-shots-golf-2",
       "points": 1350,
       "platforms": {
@@ -1600,8 +1603,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 20.68,
-      "completepct": 20.68,
+      "platinumpct": 19.36,
+      "completepct": 19.36,
       "timestamp": 1673913600000,
       "psplus": false,
       "tags": [
@@ -1612,9 +1615,9 @@
     },
     {
       "id": "5291",
-      "scrapetime": 1772483641376,
+      "scrapetime": 1796857394713,
       "title": "Hot Shots Tennis",
-      "image": "https://i.psnprofiles.com/games/82eeed/L815b64.png",
+      "image": "https://img.psnprofiles.com/game/l/5291/76d4d109-2df6-4c46-bad4-6cc71d35b803.png",
       "url": "https://psnprofiles.com/trophies/5291-hot-shots-tennis",
       "points": 315,
       "platforms": {
@@ -1632,7 +1635,7 @@
         "bronze": 9
       },
       "dlccount": 0,
-      "completepct": 0.99,
+      "completepct": 0.96,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -1643,9 +1646,9 @@
     },
     {
       "id": "4177",
-      "scrapetime": 1772483706182,
+      "scrapetime": 1796857405600,
       "title": "Fantavision",
-      "image": "https://i.psnprofiles.com/games/f830f8/La937e2.png",
+      "image": "https://img.psnprofiles.com/game/l/4177/7fd861c4-3a24-4fae-a483-ce96c3a20deb.png",
       "url": "https://psnprofiles.com/trophies/4177-fantavision",
       "points": 315,
       "platforms": {
@@ -1663,7 +1666,7 @@
         "bronze": 9
       },
       "dlccount": 0,
-      "completepct": 0.36,
+      "completepct": 0.39,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -1674,9 +1677,9 @@
     },
     {
       "id": "29996",
-      "scrapetime": 1772647924564,
+      "scrapetime": 1796857416721,
       "title": "Siren",
-      "image": "https://i.psnprofiles.com/games/8527d7/L5dd910.png",
+      "image": "https://img.psnprofiles.com/game/l/29996/c67cfc57-6aed-4855-965e-5c6443a03ef4.png",
       "url": "https://psnprofiles.com/trophies/29996-siren",
       "points": 1350,
       "platforms": {
@@ -1694,8 +1697,8 @@
         "bronze": 6
       },
       "dlccount": 0,
-      "platinumpct": 13.97,
-      "completepct": 13.97,
+      "platinumpct": 13.57,
+      "completepct": 13.57,
       "timestamp": 1728950400000,
       "psplus": false,
       "tags": [
@@ -1706,9 +1709,9 @@
     },
     {
       "id": "29993",
-      "scrapetime": 1772483881839,
+      "scrapetime": 1796857427674,
       "title": "Siren",
-      "image": "https://i.psnprofiles.com/games/78fb4e/L4bc2b5.png",
+      "image": "https://img.psnprofiles.com/game/l/29993/238972cf-dad3-4e10-8666-2abdfee915ab.png",
       "url": "https://psnprofiles.com/trophies/29993-siren",
       "points": 1350,
       "platforms": {
@@ -1726,8 +1729,8 @@
         "bronze": 6
       },
       "dlccount": 0,
-      "platinumpct": 6.9,
-      "completepct": 6.9,
+      "platinumpct": 6.42,
+      "completepct": 6.42,
       "timestamp": 1728950400000,
       "psplus": false,
       "tags": [
@@ -1738,9 +1741,9 @@
     },
     {
       "id": "27404",
-      "scrapetime": 1772483941290,
+      "scrapetime": 1796857438908,
       "title": "G-Police",
-      "image": "https://i.psnprofiles.com/games/117705/L0fb6af.png",
+      "image": "https://img.psnprofiles.com/game/l/27404/53acaecf-39a0-4fa0-9c40-961e8dd02487.png",
       "url": "https://psnprofiles.com/trophies/27404-g-police",
       "points": 1350,
       "platforms": {
@@ -1758,8 +1761,8 @@
         "bronze": 6
       },
       "dlccount": 0,
-      "platinumpct": 13.48,
-      "completepct": 13.48,
+      "platinumpct": 15.22,
+      "completepct": 15.22,
       "timestamp": 1716249600000,
       "psplus": false,
       "tags": [
@@ -1770,9 +1773,9 @@
     },
     {
       "id": "27406",
-      "scrapetime": 1772483947012,
+      "scrapetime": 1796857449700,
       "title": "G-Police",
-      "image": "https://i.psnprofiles.com/games/73ff54/L99ff35.png",
+      "image": "https://img.psnprofiles.com/game/l/27406/4661fe27-e78e-4280-a636-f2783c4c1f56.png",
       "url": "https://psnprofiles.com/trophies/27406-g-police",
       "points": 1350,
       "platforms": {
@@ -1790,8 +1793,8 @@
         "bronze": 6
       },
       "dlccount": 0,
-      "platinumpct": 8.89,
-      "completepct": 8.89,
+      "platinumpct": 8.95,
+      "completepct": 8.95,
       "timestamp": 1716249600000,
       "psplus": false,
       "tags": [
@@ -1802,9 +1805,9 @@
     },
     {
       "id": "5562",
-      "scrapetime": 1772484111507,
+      "scrapetime": 1796857460715,
       "title": "Garou: Mark of the Wolves",
-      "image": "https://i.psnprofiles.com/games/db4c43/L39b95f.png",
+      "image": "https://img.psnprofiles.com/game/l/5562/15ee8fa0-e341-497c-ab54-5f861793b524.png",
       "url": "https://psnprofiles.com/trophies/5562-garou-mark-of-the-wolves",
       "points": 315,
       "platforms": {
@@ -1822,7 +1825,7 @@
         "bronze": 17
       },
       "dlccount": 0,
-      "completepct": 4.48,
+      "completepct": 4.43,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -1832,9 +1835,9 @@
     },
     {
       "id": "27842",
-      "scrapetime": 1772484250278,
+      "scrapetime": 1796857472064,
       "title": "Ghosthunter",
-      "image": "https://i.psnprofiles.com/games/237e9a/L27910b.png",
+      "image": "https://img.psnprofiles.com/game/l/27842/65dcc728-6256-4f8d-ae0b-7553e598a03f.png",
       "url": "https://psnprofiles.com/trophies/27842-ghosthunter",
       "points": 1350,
       "platforms": {
@@ -1852,8 +1855,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 23.65,
-      "completepct": 23.65,
+      "platinumpct": 22.66,
+      "completepct": 22.66,
       "timestamp": 1718668800000,
       "psplus": false,
       "tags": [
@@ -1864,9 +1867,9 @@
     },
     {
       "id": "27843",
-      "scrapetime": 1772484256699,
+      "scrapetime": 1796857482667,
       "title": "Ghosthunter",
-      "image": "https://i.psnprofiles.com/games/ba4d80/L9121f3.png",
+      "image": "https://img.psnprofiles.com/game/l/27843/03ced900-9d47-44ef-9d8d-9eec8c0f82eb.png",
       "url": "https://psnprofiles.com/trophies/27843-ghosthunter",
       "points": 1350,
       "platforms": {
@@ -1884,8 +1887,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 18.29,
-      "completepct": 18.29,
+      "platinumpct": 18.3,
+      "completepct": 18.3,
       "timestamp": 1718668800000,
       "psplus": false,
       "tags": [
@@ -1896,7 +1899,7 @@
     },
     {
       "id": "3684",
-      "scrapetime": 1789139647403,
+      "scrapetime": 1796857493910,
       "title": "God of War III Remastered",
       "image": "https://img.psnprofiles.com/game/l/3684/ca5432c5-e098-46e5-8478-f3ab89542595.png",
       "url": "https://psnprofiles.com/trophies/3684-god-of-war-iii-remastered",
@@ -1916,8 +1919,8 @@
         "bronze": 18
       },
       "dlccount": 0,
-      "platinumpct": 14.97,
-      "completepct": 14.97,
+      "platinumpct": 14.94,
+      "completepct": 14.94,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -1928,9 +1931,9 @@
     },
     {
       "id": "22942",
-      "scrapetime": 1772485368663,
+      "scrapetime": 1796857504973,
       "title": "Gravity Crash Portable",
-      "image": "https://i.psnprofiles.com/games/9d945e/L54b96b.png",
+      "image": "https://img.psnprofiles.com/game/l/22942/56dedd8a-11ec-4cf8-9b3d-b80e987400bf.png",
       "url": "https://psnprofiles.com/trophies/22942-gravity-crash-portable",
       "points": 1350,
       "platforms": {
@@ -1948,8 +1951,8 @@
         "bronze": 4
       },
       "dlccount": 0,
-      "platinumpct": 24.56,
-      "completepct": 24.56,
+      "platinumpct": 23.69,
+      "completepct": 23.69,
       "timestamp": 1689638400000,
       "psplus": false,
       "tags": [
@@ -1960,9 +1963,9 @@
     },
     {
       "id": "22945",
-      "scrapetime": 1772485377208,
+      "scrapetime": 1796857515778,
       "title": "Gravity Crash Portable",
-      "image": "https://i.psnprofiles.com/games/526470/L0daf30.png",
+      "image": "https://img.psnprofiles.com/game/l/22945/4afc6720-54cc-435b-aa81-b8affebc3e82.png",
       "url": "https://psnprofiles.com/trophies/22945-gravity-crash-portable",
       "points": 1350,
       "platforms": {
@@ -1980,8 +1983,8 @@
         "bronze": 4
       },
       "dlccount": 0,
-      "platinumpct": 17.62,
-      "completepct": 17.62,
+      "platinumpct": 17.32,
+      "completepct": 17.32,
       "timestamp": 1689638400000,
       "psplus": false,
       "tags": [
@@ -1992,9 +1995,9 @@
     },
     {
       "id": "4144",
-      "scrapetime": 1772556044717,
+      "scrapetime": 1796857526925,
       "title": "Gravity Rush Remastered",
-      "image": "https://i.psnprofiles.com/games/f8d22e/Ld35fc2.png",
+      "image": "https://img.psnprofiles.com/game/l/4144/f05ed115-60dd-4033-b1c8-b72553c0d52c.png",
       "url": "https://psnprofiles.com/trophies/4144-gravity-rush-remastered",
       "points": 1830,
       "platforms": {
@@ -2012,8 +2015,8 @@
         "bronze": 40
       },
       "dlccount": 3,
-      "platinumpct": 23.51,
-      "completepct": 19.52,
+      "platinumpct": 23.3,
+      "completepct": 19.34,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -2024,9 +2027,9 @@
     },
     {
       "id": "4708",
-      "scrapetime": 1772555400624,
+      "scrapetime": 1796857537825,
       "title": "Guilty Gear Xrd: Revelator",
-      "image": "https://i.psnprofiles.com/games/3af570/Le85bc6.png",
+      "image": "https://img.psnprofiles.com/game/l/4708/f765c048-e464-489f-a4f6-11d490c03e37.png",
       "url": "https://psnprofiles.com/trophies/4708-guilty-gear-xrd-revelator",
       "points": 1350,
       "platforms": {
@@ -2044,8 +2047,8 @@
         "bronze": 26
       },
       "dlccount": 0,
-      "platinumpct": 1.22,
-      "completepct": 1.22,
+      "platinumpct": 1.21,
+      "completepct": 1.21,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [],
@@ -2053,9 +2056,9 @@
     },
     {
       "id": "4398",
-      "scrapetime": 1772555706862,
+      "scrapetime": 1796857549001,
       "title": "Heavy Rain",
-      "image": "https://i.psnprofiles.com/games/e2fd6a/Lad02dd.png",
+      "image": "https://img.psnprofiles.com/game/l/4398/0b415817-5fa0-4e29-b12a-86623945ed4c.png",
       "url": "https://psnprofiles.com/trophies/4398-heavy-rain",
       "points": 1350,
       "platforms": {
@@ -2073,8 +2076,8 @@
         "bronze": 50
       },
       "dlccount": 0,
-      "platinumpct": 8.83,
-      "completepct": 8.83,
+      "platinumpct": 8.73,
+      "completepct": 8.73,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -2085,9 +2088,9 @@
     },
     {
       "id": "28878",
-      "scrapetime": 1772555737689,
+      "scrapetime": 1796857559773,
       "title": "Herc's Adventures",
-      "image": "https://i.psnprofiles.com/games/3aa7b3/L23ebb6.png",
+      "image": "https://img.psnprofiles.com/game/l/28878/fd85a6ac-d1ce-4be7-bf1f-f50e6c7d6585.png",
       "url": "https://psnprofiles.com/trophies/28878-hercs-adventures",
       "points": 1350,
       "platforms": {
@@ -2105,8 +2108,8 @@
         "bronze": 16
       },
       "dlccount": 0,
-      "platinumpct": 25.04,
-      "completepct": 25.04,
+      "platinumpct": 25.27,
+      "completepct": 25.27,
       "timestamp": 1687219200000,
       "psplus": false,
       "tags": [
@@ -2117,9 +2120,9 @@
     },
     {
       "id": "28918",
-      "scrapetime": 1772555739241,
+      "scrapetime": 1796857570832,
       "title": "Herc's Adventures",
-      "image": "https://i.psnprofiles.com/games/2427cd/Lb92735.png",
+      "image": "https://img.psnprofiles.com/game/l/28918/1a669769-4c46-4500-a04f-a0b44db3adc9.png",
       "url": "https://psnprofiles.com/trophies/28918-hercs-adventures",
       "points": 1350,
       "platforms": {
@@ -2137,8 +2140,8 @@
         "bronze": 16
       },
       "dlccount": 0,
-      "platinumpct": 16.77,
-      "completepct": 16.77,
+      "platinumpct": 15.61,
+      "completepct": 15.61,
       "timestamp": 1687219200000,
       "psplus": false,
       "tags": [
@@ -2149,9 +2152,9 @@
     },
     {
       "id": "31633",
-      "scrapetime": 1772555771938,
+      "scrapetime": 1796857581791,
       "title": "Indiana Jones and the Staff of Kings",
-      "image": "https://i.psnprofiles.com/games/337a7d/L86b916.png",
+      "image": "https://img.psnprofiles.com/game/l/31633/e0fdbddc-f4f7-4263-bd4d-f9dbcdab6367.png",
       "url": "https://psnprofiles.com/trophies/31633-indiana-jones-and-the-staff-of-kings",
       "points": 1350,
       "platforms": {
@@ -2169,8 +2172,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 51.49,
-      "completepct": 51.49,
+      "platinumpct": 51.01,
+      "completepct": 51.01,
       "timestamp": 1737417600000,
       "psplus": false,
       "tags": [
@@ -2181,7 +2184,7 @@
     },
     {
       "id": "31632",
-      "scrapetime": 1789660048627,
+      "scrapetime": 1796857593358,
       "title": "Indiana Jones and the Staff of Kings",
       "image": "https://img.psnprofiles.com/game/l/31632/e35773cb-8e1e-4ee0-97f2-5376d791d97b.png",
       "url": "https://psnprofiles.com/trophies/31632-indiana-jones-and-the-staff-of-kings",
@@ -2201,8 +2204,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 36.46,
-      "completepct": 36.46,
+      "platinumpct": 36.27,
+      "completepct": 36.27,
       "timestamp": 1737417600000,
       "psplus": false,
       "tags": [
@@ -2213,9 +2216,9 @@
     },
     {
       "id": "31071",
-      "scrapetime": 1772555885860,
+      "scrapetime": 1796857604775,
       "title": "Jak and Daxter: The Precursor Legacy",
-      "image": "https://i.psnprofiles.com/games/ac678e/Lf50831.png",
+      "image": "https://img.psnprofiles.com/game/l/31071/799a231a-355d-4e30-ba36-5d70a69be566.png",
       "url": "https://psnprofiles.com/trophies/31071-jak-and-daxter-the-precursor-legacy",
       "points": 1350,
       "platforms": {
@@ -2233,8 +2236,8 @@
         "bronze": 8
       },
       "dlccount": 0,
-      "platinumpct": 56.38,
-      "completepct": 56.38,
+      "platinumpct": 55.45,
+      "completepct": 55.45,
       "timestamp": 1734393600000,
       "psplus": false,
       "tags": [
@@ -2245,7 +2248,7 @@
     },
     {
       "id": "31083",
-      "scrapetime": 1789659673190,
+      "scrapetime": 1796857615807,
       "title": "Jak and Daxter: The Precursor Legacy",
       "image": "https://img.psnprofiles.com/game/l/31083/d7c50bd6-4201-4611-a972-601772275e72.png",
       "url": "https://psnprofiles.com/trophies/31083-jak-and-daxter-the-precursor-legacy",
@@ -2265,8 +2268,8 @@
         "bronze": 8
       },
       "dlccount": 0,
-      "platinumpct": 41.56,
-      "completepct": 41.56,
+      "platinumpct": 41.29,
+      "completepct": 41.29,
       "timestamp": 1734393600000,
       "psplus": false,
       "tags": [
@@ -2277,9 +2280,9 @@
     },
     {
       "id": "6987",
-      "scrapetime": 1772555892098,
+      "scrapetime": 1796857626831,
       "title": "Jak II",
-      "image": "https://i.psnprofiles.com/games/2a54e0/L0bdd06.png",
+      "image": "https://img.psnprofiles.com/game/l/6987/fb22a230-6a79-498f-a5c9-6b3d34a7260b.png",
       "url": "https://psnprofiles.com/trophies/6987-jak-ii",
       "points": 1350,
       "platforms": {
@@ -2297,8 +2300,8 @@
         "bronze": 26
       },
       "dlccount": 0,
-      "platinumpct": 46.28,
-      "completepct": 46.28,
+      "platinumpct": 45.37,
+      "completepct": 45.37,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -2309,9 +2312,9 @@
     },
     {
       "id": "6988",
-      "scrapetime": 1772555923832,
+      "scrapetime": 1796857637590,
       "title": "Jak 3",
-      "image": "https://i.psnprofiles.com/games/acc265/Lc9bd71.png",
+      "image": "https://img.psnprofiles.com/game/l/6988/9c1ae989-6d7f-4f2d-a175-6185bd688432.png",
       "url": "https://psnprofiles.com/trophies/6988-jak-3",
       "points": 1350,
       "platforms": {
@@ -2329,8 +2332,8 @@
         "bronze": 34
       },
       "dlccount": 0,
-      "platinumpct": 30.67,
-      "completepct": 30.67,
+      "platinumpct": 30.15,
+      "completepct": 30.15,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -2341,9 +2344,9 @@
     },
     {
       "id": "6989",
-      "scrapetime": 1772555934494,
+      "scrapetime": 1796857648525,
       "title": "Jak X: Combat Racing",
-      "image": "https://i.psnprofiles.com/games/02d41e/L30f7bf.png",
+      "image": "https://img.psnprofiles.com/game/l/6989/dc52ef15-d693-4fe0-bcab-daab22bb42ad.png",
       "url": "https://psnprofiles.com/trophies/6989-jak-x-combat-racing",
       "points": 1290,
       "platforms": {
@@ -2361,8 +2364,8 @@
         "bronze": 8
       },
       "dlccount": 0,
-      "platinumpct": 20.09,
-      "completepct": 20.09,
+      "platinumpct": 20.05,
+      "completepct": 20.05,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -2373,9 +2376,9 @@
     },
     {
       "id": "26432",
-      "scrapetime": 1772555946234,
+      "scrapetime": 1796857659803,
       "title": "Jak and Daxter: The Lost Frontier",
-      "image": "https://i.psnprofiles.com/games/4d587e/L33b569.png",
+      "image": "https://img.psnprofiles.com/game/l/26432/4b1f41a7-26a7-481a-95e0-f244fd87bb5c.png",
       "url": "https://psnprofiles.com/trophies/26432-jak-and-daxter-the-lost-frontier",
       "points": 1350,
       "platforms": {
@@ -2393,8 +2396,8 @@
         "bronze": 26
       },
       "dlccount": 0,
-      "platinumpct": 40.91,
-      "completepct": 40.91,
+      "platinumpct": 41.69,
+      "completepct": 41.69,
       "timestamp": 1710806400000,
       "psplus": false,
       "tags": [
@@ -2405,9 +2408,9 @@
     },
     {
       "id": "26431",
-      "scrapetime": 1772555947361,
+      "scrapetime": 1796857670865,
       "title": "Jak and Daxter: The Lost Frontier",
-      "image": "https://i.psnprofiles.com/games/c6c556/L02d551.png",
+      "image": "https://img.psnprofiles.com/game/l/26431/2d67e47f-2a44-45a3-a2ec-9fa6529a3532.png",
       "url": "https://psnprofiles.com/trophies/26431-jak-and-daxter-the-lost-frontier",
       "points": 1350,
       "platforms": {
@@ -2425,8 +2428,8 @@
         "bronze": 26
       },
       "dlccount": 0,
-      "platinumpct": 28.98,
-      "completepct": 28.98,
+      "platinumpct": 28.68,
+      "completepct": 28.68,
       "timestamp": 1710806400000,
       "psplus": false,
       "tags": [
@@ -2437,9 +2440,9 @@
     },
     {
       "id": "28314",
-      "scrapetime": 1772556216553,
+      "scrapetime": 1796857681781,
       "title": "Jeanne d'Arc",
-      "image": "https://i.psnprofiles.com/games/fdd67f/L3e6537.png",
+      "image": "https://img.psnprofiles.com/game/l/28314/b035997f-1ee0-4537-a966-69f2fbdc9bdc.png",
       "url": "https://psnprofiles.com/trophies/28314-jeanne-darc",
       "points": 1350,
       "platforms": {
@@ -2457,8 +2460,8 @@
         "bronze": 26
       },
       "dlccount": 0,
-      "platinumpct": 19.76,
-      "completepct": 19.76,
+      "platinumpct": 19.9,
+      "completepct": 19.9,
       "timestamp": 1721088000000,
       "psplus": false,
       "tags": [
@@ -2469,9 +2472,9 @@
     },
     {
       "id": "28312",
-      "scrapetime": 1772556182635,
+      "scrapetime": 1796857692905,
       "title": "Jeanne d'Arc",
-      "image": "https://i.psnprofiles.com/games/c1816a/L671259.png",
+      "image": "https://img.psnprofiles.com/game/l/28312/04b220cf-b662-4a8d-b06f-c785b90fddc3.png",
       "url": "https://psnprofiles.com/trophies/28312-jeanne-darc",
       "points": 1350,
       "platforms": {
@@ -2489,8 +2492,8 @@
         "bronze": 26
       },
       "dlccount": 0,
-      "platinumpct": 11.25,
-      "completepct": 11.25,
+      "platinumpct": 11.29,
+      "completepct": 11.29,
       "timestamp": 1721088000000,
       "psplus": false,
       "tags": [
@@ -2501,9 +2504,9 @@
     },
     {
       "id": "24762",
-      "scrapetime": 1772556340559,
+      "scrapetime": 1796857703806,
       "title": "Jet Moto",
-      "image": "https://i.psnprofiles.com/games/04f15c/L2aef12.png",
+      "image": "https://img.psnprofiles.com/game/l/24762/75034ad1-3464-46a0-af47-49a4b44ee0ed.png",
       "url": "https://psnprofiles.com/trophies/24762-jet-moto",
       "points": 1350,
       "platforms": {
@@ -2521,8 +2524,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 48.53,
-      "completepct": 48.53,
+      "platinumpct": 46.51,
+      "completepct": 46.51,
       "timestamp": 1700524800000,
       "psplus": false,
       "tags": [
@@ -2533,9 +2536,9 @@
     },
     {
       "id": "24763",
-      "scrapetime": 1772556323979,
+      "scrapetime": 1796857714798,
       "title": "Jet Moto",
-      "image": "https://i.psnprofiles.com/games/e0a0bb/L332974.png",
+      "image": "https://img.psnprofiles.com/game/l/24763/0a8ca5c0-1988-4416-9389-1717f2132c15.png",
       "url": "https://psnprofiles.com/trophies/24763-jet-moto",
       "points": 1350,
       "platforms": {
@@ -2553,8 +2556,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 38.63,
-      "completepct": 38.63,
+      "platinumpct": 36.44,
+      "completepct": 36.44,
       "timestamp": 1700524800000,
       "psplus": false,
       "tags": [
@@ -2565,9 +2568,9 @@
     },
     {
       "id": "25978",
-      "scrapetime": 1772556345847,
+      "scrapetime": 1796857725732,
       "title": "Jet Moto 2",
-      "image": "https://i.psnprofiles.com/games/48219e/L6eba3e.png",
+      "image": "https://img.psnprofiles.com/game/l/25978/8099b3b0-6335-42ac-97e9-eb6489739496.png",
       "url": "https://psnprofiles.com/trophies/25978-jet-moto-2",
       "points": 1350,
       "platforms": {
@@ -2585,8 +2588,8 @@
         "bronze": 4
       },
       "dlccount": 0,
-      "platinumpct": 46.51,
-      "completepct": 46.51,
+      "platinumpct": 45.88,
+      "completepct": 45.88,
       "timestamp": 1708387200000,
       "psplus": false,
       "tags": [
@@ -2597,9 +2600,9 @@
     },
     {
       "id": "25979",
-      "scrapetime": 1772556328308,
+      "scrapetime": 1796857736657,
       "title": "Jet Moto 2",
-      "image": "https://i.psnprofiles.com/games/47b759/L764f8e.png",
+      "image": "https://img.psnprofiles.com/game/l/25979/1977f80a-5a70-40ee-b2bf-cf7eddcd8039.png",
       "url": "https://psnprofiles.com/trophies/25979-jet-moto-2",
       "points": 1350,
       "platforms": {
@@ -2617,8 +2620,8 @@
         "bronze": 4
       },
       "dlccount": 0,
-      "platinumpct": 18.52,
-      "completepct": 18.52,
+      "platinumpct": 18.05,
+      "completepct": 18.05,
       "timestamp": 1708387200000,
       "psplus": false,
       "tags": [
@@ -2629,9 +2632,9 @@
     },
     {
       "id": "20837",
-      "scrapetime": 1772556422454,
+      "scrapetime": 1796857747614,
       "title": "Jumping Flash!",
-      "image": "https://i.psnprofiles.com/games/1b6213/L511831.png",
+      "image": "https://img.psnprofiles.com/game/l/20837/c4d4f154-17e2-4c89-9928-b7f843dfc42d.png",
       "url": "https://psnprofiles.com/trophies/20837-jumping-flash",
       "points": 1320,
       "platforms": {
@@ -2649,8 +2652,8 @@
         "bronze": 0
       },
       "dlccount": 0,
-      "platinumpct": 29.43,
-      "completepct": 29.43,
+      "platinumpct": 29.89,
+      "completepct": 29.89,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -2661,9 +2664,9 @@
     },
     {
       "id": "20839",
-      "scrapetime": 1772556419481,
+      "scrapetime": 1796857758710,
       "title": "Jumping Flash!",
-      "image": "https://i.psnprofiles.com/games/9775de/Lf8c847.png",
+      "image": "https://img.psnprofiles.com/game/l/20839/7a9590e7-e675-47a6-be66-90d43e279750.png",
       "url": "https://psnprofiles.com/trophies/20839-jumping-flash",
       "points": 1320,
       "platforms": {
@@ -2681,8 +2684,8 @@
         "bronze": 0
       },
       "dlccount": 0,
-      "platinumpct": 33.14,
-      "completepct": 33.14,
+      "platinumpct": 34.01,
+      "completepct": 34.01,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -2693,9 +2696,9 @@
     },
     {
       "id": "23038",
-      "scrapetime": 1772556496598,
+      "scrapetime": 1796857769739,
       "title": "Kingdom of Paradise",
-      "image": "https://i.psnprofiles.com/games/926ac7/Ld03266.png",
+      "image": "https://img.psnprofiles.com/game/l/23038/2d4d335d-9e83-40d1-900d-a717370b7050.png",
       "url": "https://psnprofiles.com/trophies/23038-kingdom-of-paradise",
       "points": 1350,
       "platforms": {
@@ -2713,8 +2716,8 @@
         "bronze": 26
       },
       "dlccount": 0,
-      "platinumpct": 24.76,
-      "completepct": 24.76,
+      "platinumpct": 22.91,
+      "completepct": 22.91,
       "timestamp": 1750118400000,
       "psplus": false,
       "tags": [
@@ -2725,9 +2728,9 @@
     },
     {
       "id": "23040",
-      "scrapetime": 1772556492937,
+      "scrapetime": 1796857780754,
       "title": "Kingdom of Paradise",
-      "image": "https://i.psnprofiles.com/games/4a3737/L62a478.png",
+      "image": "https://img.psnprofiles.com/game/l/23040/a49323af-8941-4e56-9c11-44f007e74872.png",
       "url": "https://psnprofiles.com/trophies/23040-kingdom-of-paradise",
       "points": 1350,
       "platforms": {
@@ -2745,8 +2748,8 @@
         "bronze": 26
       },
       "dlccount": 0,
-      "platinumpct": 16.13,
-      "completepct": 16.13,
+      "platinumpct": 14.75,
+      "completepct": 14.75,
       "timestamp": 1750118400000,
       "psplus": false,
       "tags": [
@@ -2757,9 +2760,9 @@
     },
     {
       "id": "22629",
-      "scrapetime": 1772556550110,
+      "scrapetime": 1796857791797,
       "title": "Killzone: Liberation",
-      "image": "https://i.psnprofiles.com/games/73108f/L345c19.png",
+      "image": "https://img.psnprofiles.com/game/l/22629/f17fa0bd-d86e-4f2f-a7f1-1dc6adbd4a08.png",
       "url": "https://psnprofiles.com/trophies/22629-killzone-liberation",
       "points": 1350,
       "platforms": {
@@ -2777,8 +2780,8 @@
         "bronze": 10
       },
       "dlccount": 0,
-      "platinumpct": 33.58,
-      "completepct": 33.58,
+      "platinumpct": 33.3,
+      "completepct": 33.3,
       "timestamp": 1687219200000,
       "psplus": false,
       "tags": [
@@ -2789,9 +2792,9 @@
     },
     {
       "id": "22623",
-      "scrapetime": 1772556536214,
+      "scrapetime": 1796857803145,
       "title": "Killzone: Liberation",
-      "image": "https://i.psnprofiles.com/games/c226de/Lab7a0a.png",
+      "image": "https://img.psnprofiles.com/game/l/22623/bee37a91-202d-4dd2-a5c8-bf292e559a10.png",
       "url": "https://psnprofiles.com/trophies/22623-killzone-liberation",
       "points": 1350,
       "platforms": {
@@ -2809,8 +2812,8 @@
         "bronze": 10
       },
       "dlccount": 0,
-      "platinumpct": 31.32,
-      "completepct": 31.32,
+      "platinumpct": 31.01,
+      "completepct": 31.01,
       "timestamp": 1687219200000,
       "psplus": false,
       "tags": [
@@ -2821,9 +2824,9 @@
     },
     {
       "id": "4727",
-      "scrapetime": 1772556581880,
+      "scrapetime": 1796857813802,
       "title": "Kinetica",
-      "image": "https://i.psnprofiles.com/games/4e99af/L6563b9.png",
+      "image": "https://img.psnprofiles.com/game/l/4727/8babab0f-f6b4-419f-a3c0-f0dafab6c9a8.png",
       "url": "https://psnprofiles.com/trophies/4727-kinetica",
       "points": 315,
       "platforms": {
@@ -2852,9 +2855,9 @@
     },
     {
       "id": "16436",
-      "scrapetime": 1772556723150,
+      "scrapetime": 1796857824657,
       "title": "I.Q. Intelligent Qube",
-      "image": "https://i.psnprofiles.com/games/ead324/L8bb3e8.png",
+      "image": "https://img.psnprofiles.com/game/l/16436/9c2b0694-29de-427e-a3cf-e99f30503947.png",
       "url": "https://psnprofiles.com/trophies/16436-iq-intelligent-qube",
       "points": 1350,
       "platforms": {
@@ -2872,8 +2875,8 @@
         "bronze": 6
       },
       "dlccount": 0,
-      "platinumpct": 45.15,
-      "completepct": 45.15,
+      "platinumpct": 43.83,
+      "completepct": 43.83,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -2884,7 +2887,7 @@
     },
     {
       "id": "16430",
-      "scrapetime": 1789659883889,
+      "scrapetime": 1796857835637,
       "title": "I.Q. Intelligent Qube",
       "image": "https://img.psnprofiles.com/game/l/16430/5024f255-f557-405d-84d6-e25634f97ee6.png",
       "url": "https://psnprofiles.com/trophies/16430-iq-intelligent-qube",
@@ -2904,8 +2907,8 @@
         "bronze": 6
       },
       "dlccount": 0,
-      "platinumpct": 37.46,
-      "completepct": 37.46,
+      "platinumpct": 36.86,
+      "completepct": 36.86,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -2916,9 +2919,9 @@
     },
     {
       "id": "24182",
-      "scrapetime": 1772556726140,
+      "scrapetime": 1796857846662,
       "title": "Kurushi Final: Mental Blocks",
-      "image": "https://i.psnprofiles.com/games/0c25ac/L044934.png",
+      "image": "https://img.psnprofiles.com/game/l/24182/37246d4a-ec40-4e18-82fd-888f0c67f535.png",
       "url": "https://psnprofiles.com/trophies/24182-kurushi-final-mental-blocks",
       "points": 1350,
       "platforms": {
@@ -2936,8 +2939,8 @@
         "bronze": 4
       },
       "dlccount": 0,
-      "platinumpct": 17.21,
-      "completepct": 17.21,
+      "platinumpct": 17.35,
+      "completepct": 17.35,
       "timestamp": 1697500800000,
       "psplus": false,
       "tags": [
@@ -2948,9 +2951,9 @@
     },
     {
       "id": "24183",
-      "scrapetime": 1772556727290,
+      "scrapetime": 1796857858180,
       "title": "Kurushi Final: Mental Blocks",
-      "image": "https://i.psnprofiles.com/games/2fc012/Lce793b.png",
+      "image": "https://img.psnprofiles.com/game/l/24183/a491867b-ad96-4922-a551-7227d5ffae82.png",
       "url": "https://psnprofiles.com/trophies/24183-kurushi-final-mental-blocks",
       "points": 1350,
       "platforms": {
@@ -2968,8 +2971,8 @@
         "bronze": 4
       },
       "dlccount": 0,
-      "platinumpct": 11.89,
-      "completepct": 11.89,
+      "platinumpct": 11.9,
+      "completepct": 11.9,
       "timestamp": 1697500800000,
       "psplus": false,
       "tags": [
@@ -2980,9 +2983,9 @@
     },
     {
       "id": "4218",
-      "scrapetime": 1772556920641,
+      "scrapetime": 1796857868515,
       "title": "Dark Cloud 2",
-      "image": "https://i.psnprofiles.com/games/4f81fa/Leef6d4.png",
+      "image": "https://img.psnprofiles.com/game/l/4218/4cf44960-c89e-4043-8f55-31ff7d255e86.png",
       "url": "https://psnprofiles.com/trophies/4218-dark-cloud-2",
       "points": 1305,
       "platforms": {
@@ -3000,8 +3003,8 @@
         "bronze": 9
       },
       "dlccount": 0,
-      "platinumpct": 3.89,
-      "completepct": 3.89,
+      "platinumpct": 3.92,
+      "completepct": 3.92,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -3012,9 +3015,9 @@
     },
     {
       "id": "36590",
-      "scrapetime": 1772558145452,
+      "scrapetime": 1796857879950,
       "title": "Legacy of Kain: Defiance",
-      "image": "https://i.psnprofiles.com/games/53adbc/L9bf815.png",
+      "image": "https://img.psnprofiles.com/game/l/36590/1ab0cbff-cad4-487e-b804-6058ddaa5dd6.png",
       "url": "https://psnprofiles.com/trophies/36590-legacy-of-kain-defiance",
       "points": 1350,
       "platforms": {
@@ -3032,8 +3035,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 36.46,
-      "completepct": 36.46,
+      "platinumpct": 37.63,
+      "completepct": 37.63,
       "timestamp": 1757980800000,
       "psplus": false,
       "tags": [
@@ -3044,7 +3047,7 @@
     },
     {
       "id": "36591",
-      "scrapetime": 1789660209186,
+      "scrapetime": 1796857890687,
       "title": "Legacy of Kain: Defiance",
       "image": "https://img.psnprofiles.com/game/l/36591/48fa4a13-3c7f-426d-ad60-7c684ca321d8.png",
       "url": "https://psnprofiles.com/trophies/36591-legacy-of-kain-defiance",
@@ -3064,8 +3067,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 22.84,
-      "completepct": 22.84,
+      "platinumpct": 22.41,
+      "completepct": 22.41,
       "timestamp": 1757980800000,
       "psplus": false,
       "tags": [
@@ -3076,9 +3079,9 @@
     },
     {
       "id": "32413",
-      "scrapetime": 1772558262480,
+      "scrapetime": 1796857901887,
       "title": "LEGO Star Wars II: The Original Trilogy",
-      "image": "https://i.psnprofiles.com/games/45c648/L9d36af.png",
+      "image": "https://img.psnprofiles.com/game/l/32413/c7f8e601-bd34-4de7-8935-eda383e79ffa.png",
       "url": "https://psnprofiles.com/trophies/32413-lego-star-wars-ii-the-original-trilogy",
       "points": 1350,
       "platforms": {
@@ -3096,8 +3099,8 @@
         "bronze": 12
       },
       "dlccount": 0,
-      "platinumpct": 33.98,
-      "completepct": 33.98,
+      "platinumpct": 33.87,
+      "completepct": 33.87,
       "timestamp": 1718668800000,
       "psplus": false,
       "tags": [
@@ -3109,9 +3112,9 @@
     },
     {
       "id": "32414",
-      "scrapetime": 1772558263073,
+      "scrapetime": 1796857912949,
       "title": "LEGO Star Wars II: The Original Trilogy",
-      "image": "https://i.psnprofiles.com/games/623542/L0fa958.png",
+      "image": "https://img.psnprofiles.com/game/l/32414/0a3ee4cb-4465-4825-9639-1fb34f9400cb.png",
       "url": "https://psnprofiles.com/trophies/32414-lego-star-wars-ii-the-original-trilogy",
       "points": 1350,
       "platforms": {
@@ -3129,8 +3132,8 @@
         "bronze": 12
       },
       "dlccount": 0,
-      "platinumpct": 29.86,
-      "completepct": 29.86,
+      "platinumpct": 28.19,
+      "completepct": 28.19,
       "timestamp": 1718668800000,
       "psplus": false,
       "tags": [
@@ -3142,9 +3145,9 @@
     },
     {
       "id": "6202",
-      "scrapetime": 1772558405198,
+      "scrapetime": 1796857923595,
       "title": "Lock's Quest",
-      "image": "https://i.psnprofiles.com/games/80edc6/Lf1a901.png",
+      "image": "https://img.psnprofiles.com/game/l/6202/5078ac1e-89ec-4b89-8d65-ee0115e2572c.png",
       "url": "https://psnprofiles.com/trophies/6202-locks-quest",
       "points": 315,
       "platforms": {
@@ -3171,9 +3174,9 @@
     },
     {
       "id": "6132",
-      "scrapetime": 1772558518824,
+      "scrapetime": 1796857934747,
       "title": "LocoRoco",
-      "image": "https://i.psnprofiles.com/games/e62e65/Lf0535a.png",
+      "image": "https://img.psnprofiles.com/game/l/6132/2c4c4864-a261-4571-a90a-c365600b6735.png",
       "url": "https://psnprofiles.com/trophies/6132-locoroco",
       "points": 1305,
       "platforms": {
@@ -3191,8 +3194,8 @@
         "bronze": 11
       },
       "dlccount": 0,
-      "platinumpct": 1.95,
-      "completepct": 1.95,
+      "platinumpct": 1.94,
+      "completepct": 1.94,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -3203,9 +3206,9 @@
     },
     {
       "id": "7016",
-      "scrapetime": 1772558520528,
+      "scrapetime": 1796857945781,
       "title": "LocoRoco 2",
-      "image": "https://i.psnprofiles.com/games/0bd05b/L474a1b.png",
+      "image": "https://img.psnprofiles.com/game/l/7016/a663ee11-d9c9-452f-8625-c29d2b33c517.png",
       "url": "https://psnprofiles.com/trophies/7016-locoroco-2",
       "points": 1350,
       "platforms": {
@@ -3223,8 +3226,8 @@
         "bronze": 14
       },
       "dlccount": 0,
-      "platinumpct": 2.97,
-      "completepct": 2.97,
+      "platinumpct": 2.88,
+      "completepct": 2.88,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -3235,9 +3238,9 @@
     },
     {
       "id": "21879",
-      "scrapetime": 1772558522316,
+      "scrapetime": 1796857956571,
       "title": "LocoRoco Midnight Carnival",
-      "image": "https://i.psnprofiles.com/games/3fd088/L4aa521.png",
+      "image": "https://img.psnprofiles.com/game/l/21879/6c962357-b749-40dc-9b9a-0cb19abfa9fe.png",
       "url": "https://psnprofiles.com/trophies/21879-locoroco-midnight-carnival",
       "points": 1350,
       "platforms": {
@@ -3255,8 +3258,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 68.51,
-      "completepct": 68.51,
+      "platinumpct": 67.75,
+      "completepct": 67.75,
       "timestamp": 1658188800000,
       "psplus": false,
       "tags": [
@@ -3267,9 +3270,9 @@
     },
     {
       "id": "21876",
-      "scrapetime": 1772558522832,
+      "scrapetime": 1796857967686,
       "title": "LocoRoco Midnight Carnival",
-      "image": "https://i.psnprofiles.com/games/19cf89/Lece55f.png",
+      "image": "https://img.psnprofiles.com/game/l/21876/c1a07a92-95f6-4bc7-b0de-a5a79afccd65.png",
       "url": "https://psnprofiles.com/trophies/21876-locoroco-midnight-carnival",
       "points": 1350,
       "platforms": {
@@ -3287,8 +3290,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 56.65,
-      "completepct": 56.65,
+      "platinumpct": 54.02,
+      "completepct": 54.02,
       "timestamp": 1658188800000,
       "psplus": false,
       "tags": [
@@ -3299,9 +3302,9 @@
     },
     {
       "id": "7795",
-      "scrapetime": 1772558652207,
+      "scrapetime": 1796857978787,
       "title": "Lumines",
-      "image": "https://i.psnprofiles.com/games/ee4313/Ld0c691.png",
+      "image": "https://img.psnprofiles.com/game/l/7795/3efc318b-bcf6-4d6d-abd8-066a0093e3be.png",
       "url": "https://psnprofiles.com/trophies/7795-lumines",
       "points": 1335,
       "platforms": {
@@ -3320,8 +3323,8 @@
       },
       "region": "EU",
       "dlccount": 0,
-      "platinumpct": 1.72,
-      "completepct": 1.72,
+      "platinumpct": 1.69,
+      "completepct": 1.69,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -3332,9 +3335,9 @@
     },
     {
       "id": "26689",
-      "scrapetime": 1772558820326,
+      "scrapetime": 1796857989889,
       "title": "MediEvil",
-      "image": "https://i.psnprofiles.com/games/354c25/L027867.png",
+      "image": "https://img.psnprofiles.com/game/l/26689/7d502ca9-5318-4f8c-b45f-06d7646a0af2.png",
       "url": "https://psnprofiles.com/trophies/26689-medievil",
       "points": 1350,
       "platforms": {
@@ -3352,8 +3355,8 @@
         "bronze": 18
       },
       "dlccount": 0,
-      "platinumpct": 60.93,
-      "completepct": 60.93,
+      "platinumpct": 60,
+      "completepct": 60,
       "timestamp": 1713225600000,
       "psplus": false,
       "tags": [
@@ -3364,7 +3367,7 @@
     },
     {
       "id": "26858",
-      "scrapetime": 1789659766536,
+      "scrapetime": 1796858000906,
       "title": "MediEvil",
       "image": "https://img.psnprofiles.com/game/l/26858/14aeb752-146c-4499-87f3-a60b385823a8.png",
       "url": "https://psnprofiles.com/trophies/26858-medievil",
@@ -3384,8 +3387,8 @@
         "bronze": 18
       },
       "dlccount": 0,
-      "platinumpct": 40.9,
-      "completepct": 40.9,
+      "platinumpct": 40.4,
+      "completepct": 40.4,
       "timestamp": 1713225600000,
       "psplus": false,
       "tags": [
@@ -3396,9 +3399,9 @@
     },
     {
       "id": "23293",
-      "scrapetime": 1772558812884,
+      "scrapetime": 1796858011838,
       "title": "MediEvil: Resurrection",
-      "image": "https://i.psnprofiles.com/games/0243cb/La78341.png",
+      "image": "https://img.psnprofiles.com/game/l/23293/add4a504-7318-4e99-9608-560895edcefb.png",
       "url": "https://psnprofiles.com/trophies/23293-medievil-resurrection",
       "points": 1350,
       "platforms": {
@@ -3416,8 +3419,8 @@
         "bronze": 24
       },
       "dlccount": 0,
-      "platinumpct": 31.75,
-      "completepct": 31.75,
+      "platinumpct": 31.05,
+      "completepct": 31.05,
       "timestamp": 1692057600000,
       "psplus": false,
       "tags": [
@@ -3428,9 +3431,9 @@
     },
     {
       "id": "23294",
-      "scrapetime": 1772558829738,
+      "scrapetime": 1796858023098,
       "title": "MediEvil: Resurrection",
-      "image": "https://i.psnprofiles.com/games/983afb/Ld525f7.png",
+      "image": "https://img.psnprofiles.com/game/l/23294/fd2e393e-7933-4470-8dc9-5fd90b12d82c.png",
       "url": "https://psnprofiles.com/trophies/23294-medievil-resurrection",
       "points": 1350,
       "platforms": {
@@ -3448,8 +3451,8 @@
         "bronze": 24
       },
       "dlccount": 0,
-      "platinumpct": 38.25,
-      "completepct": 38.25,
+      "platinumpct": 37.52,
+      "completepct": 37.52,
       "timestamp": 1692057600000,
       "psplus": false,
       "tags": [
@@ -3460,9 +3463,9 @@
     },
     {
       "id": "31623",
-      "scrapetime": 1772558814994,
+      "scrapetime": 1796858034450,
       "title": "MediEvil II",
-      "image": "https://i.psnprofiles.com/games/81ecc7/L08a541.png",
+      "image": "https://img.psnprofiles.com/game/l/31623/2c31232f-cbff-4090-9956-e602a7d3d94e.png",
       "url": "https://psnprofiles.com/trophies/31623-medievil-ii",
       "points": 1350,
       "platforms": {
@@ -3480,8 +3483,8 @@
         "bronze": 24
       },
       "dlccount": 0,
-      "platinumpct": 35.47,
-      "completepct": 35.47,
+      "platinumpct": 34.75,
+      "completepct": 34.75,
       "timestamp": 1737417600000,
       "psplus": false,
       "tags": [
@@ -3492,9 +3495,9 @@
     },
     {
       "id": "31624",
-      "scrapetime": 1772558833630,
+      "scrapetime": 1796858045741,
       "title": "MediEvil II",
-      "image": "https://i.psnprofiles.com/games/682b61/Le40d27.png",
+      "image": "https://img.psnprofiles.com/game/l/31624/bd7c1e2e-1ea1-481a-9e82-68348e59e9c3.png",
       "url": "https://psnprofiles.com/trophies/31624-medievil-ii",
       "points": 1350,
       "platforms": {
@@ -3512,8 +3515,8 @@
         "bronze": 24
       },
       "dlccount": 0,
-      "platinumpct": 50.22,
-      "completepct": 50.22,
+      "platinumpct": 50.86,
+      "completepct": 50.86,
       "timestamp": 1737417600000,
       "psplus": false,
       "tags": [
@@ -3524,9 +3527,9 @@
     },
     {
       "id": "5265",
-      "scrapetime": 1772558910851,
+      "scrapetime": 1796858056958,
       "title": "Mount & Blade: Warband",
-      "image": "https://i.psnprofiles.com/games/e9f185/L9349c7.png",
+      "image": "https://img.psnprofiles.com/game/l/5265/6f7013ec-84b1-409d-bfeb-e453c8685623.png",
       "url": "https://psnprofiles.com/trophies/5265-mount-blade-warband",
       "points": 1350,
       "platforms": {
@@ -3544,8 +3547,8 @@
         "bronze": 50
       },
       "dlccount": 0,
-      "platinumpct": 0.93,
-      "completepct": 0.93,
+      "platinumpct": 0.92,
+      "completepct": 0.92,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -3555,9 +3558,9 @@
     },
     {
       "id": "29486",
-      "scrapetime": 1772559243402,
+      "scrapetime": 1796858068062,
       "title": "Mister Mosquito",
-      "image": "https://i.psnprofiles.com/games/336bf2/Lfe3174.png",
+      "image": "https://img.psnprofiles.com/game/l/29486/8975b2b7-e1cf-4883-8ca3-e30067d72481.png",
       "url": "https://psnprofiles.com/trophies/29486-mister-mosquito",
       "points": 1350,
       "platforms": {
@@ -3575,8 +3578,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 11.1,
-      "completepct": 11.1,
+      "platinumpct": 12.24,
+      "completepct": 12.24,
       "timestamp": 1726531200000,
       "psplus": false,
       "tags": [
@@ -3587,9 +3590,9 @@
     },
     {
       "id": "29484",
-      "scrapetime": 1772559239433,
+      "scrapetime": 1796858079377,
       "title": "Mister Mosquito",
-      "image": "https://i.psnprofiles.com/games/52fa18/L1dd423.png",
+      "image": "https://img.psnprofiles.com/game/l/29484/9290efd9-ed76-4203-900b-847ba14b2c38.png",
       "url": "https://psnprofiles.com/trophies/29484-mister-mosquito",
       "points": 1350,
       "platforms": {
@@ -3607,8 +3610,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 5.89,
-      "completepct": 5.89,
+      "platinumpct": 5.96,
+      "completepct": 5.96,
       "timestamp": 1726531200000,
       "psplus": false,
       "tags": [
@@ -3619,9 +3622,9 @@
     },
     {
       "id": "34374",
-      "scrapetime": 1772559451265,
+      "scrapetime": 1796858090768,
       "title": "Myst",
-      "image": "https://i.psnprofiles.com/games/022556/L02b095.png",
+      "image": "https://img.psnprofiles.com/game/l/34374/748923d7-8897-4383-b9fd-d0b46211b83b.png",
       "url": "https://psnprofiles.com/trophies/34374-myst",
       "points": 1350,
       "platforms": {
@@ -3639,8 +3642,8 @@
         "bronze": 6
       },
       "dlccount": 0,
-      "platinumpct": 40.68,
-      "completepct": 40.68,
+      "platinumpct": 41.4,
+      "completepct": 41.4,
       "timestamp": 1749081600000,
       "psplus": false,
       "tags": [
@@ -3651,9 +3654,9 @@
     },
     {
       "id": "34376",
-      "scrapetime": 1772559447517,
+      "scrapetime": 1796858101716,
       "title": "Myst",
-      "image": "https://i.psnprofiles.com/games/417b0b/L0a35e8.png",
+      "image": "https://img.psnprofiles.com/game/l/34376/031ace65-6075-4e75-b147-e0a67f11ee75.png",
       "url": "https://psnprofiles.com/trophies/34376-myst",
       "points": 1350,
       "platforms": {
@@ -3671,8 +3674,8 @@
         "bronze": 6
       },
       "dlccount": 0,
-      "platinumpct": 23.78,
-      "completepct": 23.78,
+      "platinumpct": 23.62,
+      "completepct": 23.62,
       "timestamp": 1749081600000,
       "psplus": false,
       "tags": [
@@ -3683,9 +3686,9 @@
     },
     {
       "id": "20792",
-      "scrapetime": 1772559546787,
+      "scrapetime": 1796858113049,
       "title": "No Heroes Allowed!",
-      "image": "https://i.psnprofiles.com/games/e95641/L4b3fb6.png",
+      "image": "https://img.psnprofiles.com/game/l/20792/65e8c20d-6aa5-4bab-881e-d56a36b00cf9.png",
       "url": "https://psnprofiles.com/trophies/20792-no-heroes-allowed",
       "points": 1350,
       "platforms": {
@@ -3703,8 +3706,8 @@
         "bronze": 14
       },
       "dlccount": 0,
-      "platinumpct": 11.06,
-      "completepct": 11.06,
+      "platinumpct": 10.95,
+      "completepct": 10.95,
       "timestamp": 1658188800000,
       "psplus": false,
       "tags": [
@@ -3715,9 +3718,9 @@
     },
     {
       "id": "20793",
-      "scrapetime": 1772559542959,
+      "scrapetime": 1796858123779,
       "title": "No Heroes Allowed!",
-      "image": "https://i.psnprofiles.com/games/6bb1f3/L92d678.png",
+      "image": "https://img.psnprofiles.com/game/l/20793/7fb09712-ff32-4033-9aed-cb2e4863d78c.png",
       "url": "https://psnprofiles.com/trophies/20793-no-heroes-allowed",
       "points": 1350,
       "platforms": {
@@ -3735,8 +3738,8 @@
         "bronze": 14
       },
       "dlccount": 0,
-      "platinumpct": 7.34,
-      "completepct": 7.34,
+      "platinumpct": 6.93,
+      "completepct": 6.93,
       "timestamp": 1658188800000,
       "psplus": false,
       "tags": [
@@ -3747,9 +3750,9 @@
     },
     {
       "id": "34937",
-      "scrapetime": 1772559847128,
+      "scrapetime": 1796858134766,
       "title": "Oddworld: Abe's Oddysee",
-      "image": "https://i.psnprofiles.com/games/2b00fe/Lb44aa7.png",
+      "image": "https://img.psnprofiles.com/game/l/34937/d7a88c36-3d98-4abc-bd53-7d71c211cacd.png",
       "url": "https://psnprofiles.com/trophies/34937-oddworld-abes-oddysee",
       "points": 1350,
       "platforms": {
@@ -3767,8 +3770,8 @@
         "bronze": 14
       },
       "dlccount": 0,
-      "platinumpct": 56.16,
-      "completepct": 56.16,
+      "platinumpct": 52.38,
+      "completepct": 52.38,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -3779,7 +3782,7 @@
     },
     {
       "id": "34936",
-      "scrapetime": 1789659708972,
+      "scrapetime": 1796858145776,
       "title": "Oddworld: Abe's Oddysee",
       "image": "https://img.psnprofiles.com/game/l/34936/b0fe547b-1f8a-4327-8a40-df0c8b27435b.png",
       "url": "https://psnprofiles.com/trophies/34936-oddworld-abes-oddysee",
@@ -3799,8 +3802,8 @@
         "bronze": 14
       },
       "dlccount": 0,
-      "platinumpct": 38.62,
-      "completepct": 38.62,
+      "platinumpct": 37,
+      "completepct": 37,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -3811,9 +3814,9 @@
     },
     {
       "id": "27723",
-      "scrapetime": 1772559850208,
+      "scrapetime": 1796858156784,
       "title": "Oddworld: Abe's Exoddus",
-      "image": "https://i.psnprofiles.com/games/7029db/Lffb7f8.png",
+      "image": "https://img.psnprofiles.com/game/l/27723/d33f1dd3-a1a2-4757-a165-6240babb7c6e.png",
       "url": "https://psnprofiles.com/trophies/27723-oddworld-abes-exoddus",
       "points": 1350,
       "platforms": {
@@ -3831,8 +3834,8 @@
         "bronze": 16
       },
       "dlccount": 0,
-      "platinumpct": 45.32,
-      "completepct": 45.32,
+      "platinumpct": 43.89,
+      "completepct": 43.89,
       "timestamp": 1671494400000,
       "psplus": false,
       "tags": [
@@ -3843,9 +3846,9 @@
     },
     {
       "id": "27957",
-      "scrapetime": 1772559895535,
+      "scrapetime": 1796858167793,
       "title": "Oddworld: Abe's Exoddus",
-      "image": "https://i.psnprofiles.com/games/4557b5/L28fd00.png",
+      "image": "https://img.psnprofiles.com/game/l/27957/57ef9de7-0661-4403-ba18-e74646de6311.png",
       "url": "https://psnprofiles.com/trophies/27957-oddworld-abes-exoddus",
       "points": 1350,
       "platforms": {
@@ -3863,8 +3866,8 @@
         "bronze": 16
       },
       "dlccount": 0,
-      "platinumpct": 40.24,
-      "completepct": 40.24,
+      "platinumpct": 38.7,
+      "completepct": 38.7,
       "timestamp": 1671494400000,
       "psplus": false,
       "tags": [
@@ -3875,9 +3878,9 @@
     },
     {
       "id": "4450",
-      "scrapetime": 1772559912629,
+      "scrapetime": 1796858179042,
       "title": "Okage: Shadow King",
-      "image": "https://i.psnprofiles.com/games/102f6e/La5e910.png",
+      "image": "https://img.psnprofiles.com/game/l/4450/a624348d-664d-4646-be8a-f4ec4dbc1548.png",
       "url": "https://psnprofiles.com/trophies/4450-okage-shadow-king",
       "points": 1260,
       "platforms": {
@@ -3895,8 +3898,8 @@
         "bronze": 10
       },
       "dlccount": 0,
-      "platinumpct": 6.33,
-      "completepct": 6.33,
+      "platinumpct": 6.23,
+      "completepct": 6.23,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -3907,9 +3910,9 @@
     },
     {
       "id": "6692",
-      "scrapetime": 1772559959424,
+      "scrapetime": 1796858189757,
       "title": "Outcast: Second Contact",
-      "image": "https://i.psnprofiles.com/games/82950e/L5c6556.png",
+      "image": "https://img.psnprofiles.com/game/l/6692/c2ccd6ea-0043-4b43-aa7d-a03984f89ded.png",
       "url": "https://psnprofiles.com/trophies/6692-outcast-second-contact",
       "points": 1350,
       "platforms": {
@@ -3927,8 +3930,8 @@
         "bronze": 24
       },
       "dlccount": 0,
-      "platinumpct": 13.35,
-      "completepct": 13.35,
+      "platinumpct": 12.99,
+      "completepct": 12.99,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -3938,9 +3941,9 @@
     },
     {
       "id": "4155",
-      "scrapetime": 1772560105748,
+      "scrapetime": 1796858200660,
       "title": "PaRappa the Rapper 2",
-      "image": "https://i.psnprofiles.com/games/c7615a/L330829.png",
+      "image": "https://img.psnprofiles.com/game/l/4155/2b88dd9f-311b-4114-b56a-e22e12851ead.png",
       "url": "https://psnprofiles.com/trophies/4155-parappa-the-rapper-2",
       "points": 315,
       "platforms": {
@@ -3958,7 +3961,7 @@
         "bronze": 13
       },
       "dlccount": 0,
-      "completepct": 2.09,
+      "completepct": 2.01,
       "timestamp": 1700524800000,
       "psplus": false,
       "tags": [
@@ -3969,9 +3972,9 @@
     },
     {
       "id": "6427",
-      "scrapetime": 1772560165736,
+      "scrapetime": 1796858211946,
       "title": "Patapon",
-      "image": "https://i.psnprofiles.com/games/85c07e/L6f6cf6.png",
+      "image": "https://img.psnprofiles.com/game/l/6427/8b176eb4-9a9a-45ef-adac-f30918ced41d.png",
       "url": "https://psnprofiles.com/trophies/6427-patapon",
       "points": 1335,
       "platforms": {
@@ -3989,8 +3992,8 @@
         "bronze": 13
       },
       "dlccount": 0,
-      "platinumpct": 7.85,
-      "completepct": 7.85,
+      "platinumpct": 7.63,
+      "completepct": 7.63,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -4002,9 +4005,9 @@
     },
     {
       "id": "10278",
-      "scrapetime": 1772560173795,
+      "scrapetime": 1796858222755,
       "title": "Patapon 2",
-      "image": "https://i.psnprofiles.com/games/c368b0/Le810fa.png",
+      "image": "https://img.psnprofiles.com/game/l/10278/61436170-716a-4918-b2cb-ce60f0c34dc5.png",
       "url": "https://psnprofiles.com/trophies/10278-patapon-2",
       "points": 1335,
       "platforms": {
@@ -4022,8 +4025,8 @@
         "bronze": 29
       },
       "dlccount": 0,
-      "platinumpct": 11.46,
-      "completepct": 11.46,
+      "platinumpct": 10.93,
+      "completepct": 10.93,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -4034,9 +4037,9 @@
     },
     {
       "id": "32090",
-      "scrapetime": 1772560178557,
+      "scrapetime": 1796858697851,
       "title": "Patapon 3",
-      "image": "https://i.psnprofiles.com/games/6ed3e9/Ld133b7.png",
+      "image": "https://img.psnprofiles.com/game/l/32090/c53150ab-8e8b-4e09-a81e-b52a6a61b156.png",
       "url": "https://psnprofiles.com/trophies/32090-patapon-3",
       "points": 1350,
       "platforms": {
@@ -4054,8 +4057,8 @@
         "bronze": 20
       },
       "dlccount": 0,
-      "platinumpct": 15.08,
-      "completepct": 15.08,
+      "platinumpct": 14.63,
+      "completepct": 14.63,
       "timestamp": 1739836800000,
       "psplus": false,
       "tags": [
@@ -4066,9 +4069,9 @@
     },
     {
       "id": "32092",
-      "scrapetime": 1772560160987,
+      "scrapetime": 1796858708726,
       "title": "Patapon 3",
-      "image": "https://i.psnprofiles.com/games/a69949/L0ff9ef.png",
+      "image": "https://img.psnprofiles.com/game/l/32092/8aa7d75f-5996-40b3-aa9b-d9df8addcbd9.png",
       "url": "https://psnprofiles.com/trophies/32092-patapon-3",
       "points": 1350,
       "platforms": {
@@ -4086,8 +4089,8 @@
         "bronze": 20
       },
       "dlccount": 0,
-      "platinumpct": 6.99,
-      "completepct": 6.99,
+      "platinumpct": 6.27,
+      "completepct": 6.27,
       "timestamp": 1739836800000,
       "psplus": false,
       "tags": [
@@ -4098,9 +4101,9 @@
     },
     {
       "id": "20243",
-      "scrapetime": 1772560317370,
+      "scrapetime": 1796858719574,
       "title": "Pinball Heroes",
-      "image": "https://i.psnprofiles.com/games/96cc9b/L71c01d.png",
+      "image": "https://img.psnprofiles.com/game/l/20243/69d902da-4c0b-48b5-a026-af5285e60df8.png",
       "url": "https://psnprofiles.com/trophies/20243-pinball-heroes",
       "points": 1350,
       "platforms": {
@@ -4118,8 +4121,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 75.01,
-      "completepct": 75.01,
+      "platinumpct": 73.92,
+      "completepct": 73.92,
       "timestamp": 1671494400000,
       "psplus": false,
       "tags": [
@@ -4130,9 +4133,9 @@
     },
     {
       "id": "20244",
-      "scrapetime": 1772560314244,
+      "scrapetime": 1796858730099,
       "title": "Pinball Heroes",
-      "image": "https://i.psnprofiles.com/games/0eae6e/L2f2715.png",
+      "image": "https://img.psnprofiles.com/game/l/20244/ca431256-690d-4335-ae8d-1869229cb42d.png",
       "url": "https://psnprofiles.com/trophies/20244-pinball-heroes",
       "points": 1350,
       "platforms": {
@@ -4150,8 +4153,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 72.85,
-      "completepct": 72.85,
+      "platinumpct": 71.47,
+      "completepct": 71.47,
       "timestamp": 1671494400000,
       "psplus": false,
       "tags": [
@@ -4162,9 +4165,9 @@
     },
     {
       "id": "4837",
-      "scrapetime": 1772560355720,
+      "scrapetime": 1796858741789,
       "title": "Primal",
-      "image": "https://i.psnprofiles.com/games/71617a/Ld72225.png",
+      "image": "https://img.psnprofiles.com/game/l/4837/069ba0ee-51fe-4674-abb6-5ed1cd342db4.png",
       "url": "https://psnprofiles.com/trophies/4837-primal",
       "points": 315,
       "platforms": {
@@ -4182,7 +4185,7 @@
         "bronze": 9
       },
       "dlccount": 0,
-      "completepct": 9.63,
+      "completepct": 9.4,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -4193,9 +4196,9 @@
     },
     {
       "id": "22215",
-      "scrapetime": 1772562551212,
+      "scrapetime": 1796858752445,
       "title": "Pursuit Force",
-      "image": "https://i.psnprofiles.com/games/c66281/L52076f.png",
+      "image": "https://img.psnprofiles.com/game/l/22215/8b2d4bed-fdc2-4ed7-9939-f3aeafc02328.png",
       "url": "https://psnprofiles.com/trophies/22215-pursuit-force",
       "points": 1350,
       "platforms": {
@@ -4213,8 +4216,8 @@
         "bronze": 14
       },
       "dlccount": 0,
-      "platinumpct": 33.46,
-      "completepct": 33.46,
+      "platinumpct": 33.17,
+      "completepct": 33.17,
       "timestamp": 1684195200000,
       "psplus": false,
       "tags": [
@@ -4225,9 +4228,9 @@
     },
     {
       "id": "22212",
-      "scrapetime": 1772562540137,
+      "scrapetime": 1796858764237,
       "title": "Pursuit Force",
-      "image": "https://i.psnprofiles.com/games/199c7b/Laafdac.png",
+      "image": "https://img.psnprofiles.com/game/l/22212/1d7a5caa-3029-46c7-9e9c-23650fb55e91.png",
       "url": "https://psnprofiles.com/trophies/22212-pursuit-force",
       "points": 1350,
       "platforms": {
@@ -4245,8 +4248,8 @@
         "bronze": 14
       },
       "dlccount": 0,
-      "platinumpct": 30.72,
-      "completepct": 30.72,
+      "platinumpct": 30.96,
+      "completepct": 30.96,
       "timestamp": 1684195200000,
       "psplus": false,
       "tags": [
@@ -4257,9 +4260,9 @@
     },
     {
       "id": "23295",
-      "scrapetime": 1772562554269,
+      "scrapetime": 1796858775753,
       "title": "Pursuit Force: Extreme Justice",
-      "image": "https://i.psnprofiles.com/games/f70223/L0710fa.png",
+      "image": "https://img.psnprofiles.com/game/l/23295/afabb9b8-1bd7-406b-8763-84a2ba600d09.png",
       "url": "https://psnprofiles.com/trophies/23295-pursuit-force-extreme-justice",
       "points": 1350,
       "platforms": {
@@ -4277,8 +4280,8 @@
         "bronze": 14
       },
       "dlccount": 0,
-      "platinumpct": 47.44,
-      "completepct": 47.44,
+      "platinumpct": 47.14,
+      "completepct": 47.14,
       "timestamp": 1692057600000,
       "psplus": false,
       "tags": [
@@ -4289,9 +4292,9 @@
     },
     {
       "id": "23291",
-      "scrapetime": 1772562542975,
+      "scrapetime": 1796858786723,
       "title": "Pursuit Force: Extreme Justice",
-      "image": "https://i.psnprofiles.com/games/828d60/L8d4fe7.png",
+      "image": "https://img.psnprofiles.com/game/l/23291/80a7f58c-5c9d-46cc-aab3-09de3108b80f.png",
       "url": "https://psnprofiles.com/trophies/23291-pursuit-force-extreme-justice",
       "points": 1350,
       "platforms": {
@@ -4309,8 +4312,8 @@
         "bronze": 14
       },
       "dlccount": 0,
-      "platinumpct": 47.24,
-      "completepct": 47.24,
+      "platinumpct": 46.95,
+      "completepct": 46.95,
       "timestamp": 1692057600000,
       "psplus": false,
       "tags": [
@@ -4321,9 +4324,9 @@
     },
     {
       "id": "8605",
-      "scrapetime": 1772562607558,
+      "scrapetime": 1796858797634,
       "title": "R-Type Dimensions EX",
-      "image": "https://i.psnprofiles.com/games/2df7c4/L8f1e82.png",
+      "image": "https://img.psnprofiles.com/game/l/8605/470781ae-ca50-481f-b55c-525ffd840e3f.png",
       "url": "https://psnprofiles.com/trophies/8605-r-type-dimensions-ex",
       "points": 315,
       "platforms": {
@@ -4341,7 +4344,7 @@
         "bronze": 7
       },
       "dlccount": 0,
-      "completepct": 2.55,
+      "completepct": 2.36,
       "timestamp": 1728950400000,
       "psplus": false,
       "tags": [
@@ -4351,9 +4354,9 @@
     },
     {
       "id": "1525",
-      "scrapetime": 1772562968333,
+      "scrapetime": 1796858809038,
       "title": "Rainbow Moon",
-      "image": "https://i.psnprofiles.com/games/948397/L98c0ba.png",
+      "image": "https://img.psnprofiles.com/game/l/1525/88b23fdf-0e14-4641-b56c-0163cf873a96.png",
       "url": "https://psnprofiles.com/trophies/1525-rainbow-moon",
       "points": 1350,
       "platforms": {
@@ -4384,9 +4387,9 @@
     },
     {
       "id": "25408",
-      "scrapetime": 1772563305450,
+      "scrapetime": 1796858819873,
       "title": "Rally Cross",
-      "image": "https://i.psnprofiles.com/games/a69ebf/L331d72.png",
+      "image": "https://img.psnprofiles.com/game/l/25408/8fc86c29-ebb1-4cbf-ac52-30b6d7140092.png",
       "url": "https://psnprofiles.com/trophies/25408-rally-cross",
       "points": 1350,
       "platforms": {
@@ -4404,8 +4407,8 @@
         "bronze": 14
       },
       "dlccount": 0,
-      "platinumpct": 30.92,
-      "completepct": 30.92,
+      "platinumpct": 30.58,
+      "completepct": 30.58,
       "timestamp": 1705363200000,
       "psplus": false,
       "tags": [
@@ -4416,9 +4419,9 @@
     },
     {
       "id": "25409",
-      "scrapetime": 1772563302696,
+      "scrapetime": 1796858830807,
       "title": "Rally Cross",
-      "image": "https://i.psnprofiles.com/games/ff2a60/L0445b5.png",
+      "image": "https://img.psnprofiles.com/game/l/25409/98a7eebb-ea4f-4059-b240-6474b8a66b23.png",
       "url": "https://psnprofiles.com/trophies/25409-rally-cross",
       "points": 1350,
       "platforms": {
@@ -4436,8 +4439,8 @@
         "bronze": 14
       },
       "dlccount": 0,
-      "platinumpct": 19.1,
-      "completepct": 19.1,
+      "platinumpct": 18.35,
+      "completepct": 18.35,
       "timestamp": 1705363200000,
       "psplus": false,
       "tags": [
@@ -4447,9 +4450,9 @@
     },
     {
       "id": "28315",
-      "scrapetime": 1772563357823,
+      "scrapetime": 1796858841815,
       "title": "Ratchet & Clank: Size Matters",
-      "image": "https://i.psnprofiles.com/games/222952/L183875.png",
+      "image": "https://img.psnprofiles.com/game/l/28315/35498f76-0a92-4e27-9eba-453e26a9633c.png",
       "url": "https://psnprofiles.com/trophies/28315-ratchet-clank-size-matters",
       "points": 1350,
       "platforms": {
@@ -4467,8 +4470,8 @@
         "bronze": 18
       },
       "dlccount": 0,
-      "platinumpct": 45.39,
-      "completepct": 45.39,
+      "platinumpct": 44.77,
+      "completepct": 44.77,
       "timestamp": 1721088000000,
       "psplus": false,
       "tags": [
@@ -4479,9 +4482,9 @@
     },
     {
       "id": "28313",
-      "scrapetime": 1772563354870,
+      "scrapetime": 1796858853412,
       "title": "Ratchet & Clank: Size Matters",
-      "image": "https://i.psnprofiles.com/games/b8dbe1/Lb4bd5b.png",
+      "image": "https://img.psnprofiles.com/game/l/28313/7dac06d9-daff-475e-b87a-2559335948c1.png",
       "url": "https://psnprofiles.com/trophies/28313-ratchet-clank-size-matters",
       "points": 1350,
       "platforms": {
@@ -4499,8 +4502,8 @@
         "bronze": 18
       },
       "dlccount": 0,
-      "platinumpct": 34.63,
-      "completepct": 34.63,
+      "platinumpct": 33.93,
+      "completepct": 33.93,
       "timestamp": 1721088000000,
       "psplus": false,
       "tags": [
@@ -4511,9 +4514,9 @@
     },
     {
       "id": "25976",
-      "scrapetime": 1772563629554,
+      "scrapetime": 1796858866520,
       "title": "Resistance: Retribution",
-      "image": "https://i.psnprofiles.com/games/b17b1e/Le97930.png",
+      "image": "https://img.psnprofiles.com/game/l/25976/636d700e-c9e4-4d67-8cb0-cbc6d3c7f6c5.png",
       "url": "https://psnprofiles.com/trophies/25976-resistance-retribution",
       "points": 1395,
       "platforms": {
@@ -4531,8 +4534,8 @@
         "bronze": 15
       },
       "dlccount": 1,
-      "platinumpct": 45.52,
-      "completepct": 15.59,
+      "platinumpct": 44.84,
+      "completepct": 16.1,
       "timestamp": 1708387200000,
       "psplus": false,
       "tags": [
@@ -4543,9 +4546,9 @@
     },
     {
       "id": "25982",
-      "scrapetime": 1772563631006,
+      "scrapetime": 1796858878094,
       "title": "Resistance: Retribution",
-      "image": "https://i.psnprofiles.com/games/01dd27/Lced4d8.png",
+      "image": "https://img.psnprofiles.com/game/l/25982/9affd6ec-6635-4119-b29d-e6dc1831e22b.png",
       "url": "https://psnprofiles.com/trophies/25982-resistance-retribution",
       "points": 1395,
       "platforms": {
@@ -4563,8 +4566,8 @@
         "bronze": 15
       },
       "dlccount": 1,
-      "platinumpct": 31.96,
-      "completepct": 7.83,
+      "platinumpct": 31.12,
+      "completepct": 7.78,
       "timestamp": 1708387200000,
       "psplus": false,
       "tags": [
@@ -4575,9 +4578,9 @@
     },
     {
       "id": "4408",
-      "scrapetime": 1772563683801,
+      "scrapetime": 1796858888775,
       "title": "Rise of the Kasai",
-      "image": "https://i.psnprofiles.com/games/4dee69/Lf73d53.png",
+      "image": "https://img.psnprofiles.com/game/l/4408/d76239fc-a319-49d6-b0a9-a607389424d2.png",
       "url": "https://psnprofiles.com/trophies/4408-rise-of-the-kasai",
       "points": 1275,
       "platforms": {
@@ -4595,8 +4598,8 @@
         "bronze": 9
       },
       "dlccount": 0,
-      "platinumpct": 10.69,
-      "completepct": 10.69,
+      "platinumpct": 10.36,
+      "completepct": 10.36,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -4608,9 +4611,9 @@
     },
     {
       "id": "34375",
-      "scrapetime": 1772563721492,
+      "scrapetime": 1796858900419,
       "title": "Riven",
-      "image": "https://i.psnprofiles.com/games/bc93b4/Lc1e20b.png",
+      "image": "https://img.psnprofiles.com/game/l/34375/fa0c4bbc-9c9c-45ba-85f3-b43321d99bfe.png",
       "url": "https://psnprofiles.com/trophies/34375-riven",
       "points": 1350,
       "platforms": {
@@ -4628,8 +4631,8 @@
         "bronze": 8
       },
       "dlccount": 0,
-      "platinumpct": 34.16,
-      "completepct": 34.16,
+      "platinumpct": 41.83,
+      "completepct": 41.83,
       "timestamp": 1749081600000,
       "psplus": false,
       "tags": [
@@ -4640,7 +4643,7 @@
     },
     {
       "id": "34377",
-      "scrapetime": 1789660153581,
+      "scrapetime": 1796858911905,
       "title": "Riven",
       "image": "https://img.psnprofiles.com/game/l/34377/b9364b1f-9656-4a3b-ad34-a98b3726eece.png",
       "url": "https://psnprofiles.com/trophies/34377-riven",
@@ -4660,8 +4663,8 @@
         "bronze": 8
       },
       "dlccount": 0,
-      "platinumpct": 28.98,
-      "completepct": 28.98,
+      "platinumpct": 28.48,
+      "completepct": 28.48,
       "timestamp": 1749081600000,
       "psplus": false,
       "tags": [
@@ -4672,9 +4675,9 @@
     },
     {
       "id": "4127",
-      "scrapetime": 1772647166928,
+      "scrapetime": 1796858922777,
       "title": "Rogue Galaxy",
-      "image": "https://i.psnprofiles.com/games/503a54/Lc697be.png",
+      "image": "https://img.psnprofiles.com/game/l/4127/0763ae9e-d3f2-4152-8585-4c314d1b06e9.png",
       "url": "https://psnprofiles.com/trophies/4127-rogue-galaxy",
       "points": 1335,
       "platforms": {
@@ -4692,8 +4695,8 @@
         "bronze": 19
       },
       "dlccount": 0,
-      "platinumpct": 5.5,
-      "completepct": 5.5,
+      "platinumpct": 5.48,
+      "completepct": 5.48,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -4704,9 +4707,9 @@
     },
     {
       "id": "29487",
-      "scrapetime": 1772563826796,
+      "scrapetime": 1796858934095,
       "title": "Secret Agent Clank",
-      "image": "https://i.psnprofiles.com/games/86147f/Lcfd226.png",
+      "image": "https://img.psnprofiles.com/game/l/29487/55abca34-e17c-458d-adf2-10e2efe5a282.png",
       "url": "https://psnprofiles.com/trophies/29487-secret-agent-clank",
       "points": 1350,
       "platforms": {
@@ -4724,8 +4727,8 @@
         "bronze": 18
       },
       "dlccount": 0,
-      "platinumpct": 44.22,
-      "completepct": 44.22,
+      "platinumpct": 45.49,
+      "completepct": 45.49,
       "timestamp": 1726531200000,
       "psplus": false,
       "tags": [
@@ -4736,9 +4739,9 @@
     },
     {
       "id": "29488",
-      "scrapetime": 1772563823864,
+      "scrapetime": 1796858944875,
       "title": "Secret Agent Clank",
-      "image": "https://i.psnprofiles.com/games/dac08d/Lfd299d.png",
+      "image": "https://img.psnprofiles.com/game/l/29488/5003837d-0fa4-4bdc-9cc6-141fd2e97636.png",
       "url": "https://psnprofiles.com/trophies/29488-secret-agent-clank",
       "points": 1350,
       "platforms": {
@@ -4756,8 +4759,8 @@
         "bronze": 18
       },
       "dlccount": 0,
-      "platinumpct": 33.55,
-      "completepct": 33.55,
+      "platinumpct": 33.42,
+      "completepct": 33.42,
       "timestamp": 1726531200000,
       "psplus": false,
       "tags": [
@@ -4768,9 +4771,9 @@
     },
     {
       "id": "11841",
-      "scrapetime": 1772564321760,
+      "scrapetime": 1796858955704,
       "title": "Serious Sam Collection",
-      "image": "https://i.psnprofiles.com/games/31753b/L636217.png",
+      "image": "https://img.psnprofiles.com/game/l/11841/92bb72b4-eec3-4ad0-b90a-93a97526ebd1.png",
       "url": "https://psnprofiles.com/trophies/11841-serious-sam-collection",
       "points": 1290,
       "platforms": {
@@ -4788,8 +4791,8 @@
         "bronze": 44
       },
       "dlccount": 0,
-      "platinumpct": 3.34,
-      "completepct": 3.34,
+      "platinumpct": 3.2,
+      "completepct": 3.2,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -4799,9 +4802,9 @@
     },
     {
       "id": "29482",
-      "scrapetime": 1772564489359,
+      "scrapetime": 1796858966655,
       "title": "SkyGunner",
-      "image": "https://i.psnprofiles.com/games/b98bb3/L82526a.png",
+      "image": "https://img.psnprofiles.com/game/l/29482/ad434266-bed9-4bf9-8a05-c0a2d57618de.png",
       "url": "https://psnprofiles.com/trophies/29482-skygunner",
       "points": 1350,
       "platforms": {
@@ -4819,8 +4822,8 @@
         "bronze": 6
       },
       "dlccount": 0,
-      "platinumpct": 3.3,
-      "completepct": 3.3,
+      "platinumpct": 3.34,
+      "completepct": 3.34,
       "timestamp": 1726531200000,
       "psplus": false,
       "tags": [
@@ -4831,9 +4834,9 @@
     },
     {
       "id": "29483",
-      "scrapetime": 1772564486578,
+      "scrapetime": 1796858978294,
       "title": "SkyGunner",
-      "image": "https://i.psnprofiles.com/games/c7e9e9/Lee1535.png",
+      "image": "https://img.psnprofiles.com/game/l/29483/0bbd6a7a-7b70-4106-b0cd-91808b2ae867.png",
       "url": "https://psnprofiles.com/trophies/29483-skygunner",
       "points": 1350,
       "platforms": {
@@ -4851,8 +4854,8 @@
         "bronze": 6
       },
       "dlccount": 0,
-      "platinumpct": 2.13,
-      "completepct": 2.13,
+      "platinumpct": 2.32,
+      "completepct": 2.32,
       "timestamp": 1726531200000,
       "psplus": false,
       "tags": [
@@ -4863,9 +4866,9 @@
     },
     {
       "id": "27716",
-      "scrapetime": 1772564581269,
+      "scrapetime": 1796858989911,
       "title": "Sly Cooper and the Thievius Raccoonus",
-      "image": "https://i.psnprofiles.com/games/ad6204/Lc3b6f6.png",
+      "image": "https://img.psnprofiles.com/game/l/27716/1fc47ed8-5e67-498d-acb1-0f6e8a22f71f.png",
       "url": "https://psnprofiles.com/trophies/27716-sly-cooper-and-the-thievius-raccoonus",
       "points": 1350,
       "platforms": {
@@ -4883,8 +4886,8 @@
         "bronze": 22
       },
       "dlccount": 0,
-      "platinumpct": 46.26,
-      "completepct": 46.26,
+      "platinumpct": 45.79,
+      "completepct": 45.79,
       "timestamp": 1718064000000,
       "psplus": false,
       "tags": [
@@ -4895,7 +4898,7 @@
     },
     {
       "id": "27717",
-      "scrapetime": 1789659907271,
+      "scrapetime": 1796859001138,
       "title": "Sly Cooper and the Thievius Raccoonus",
       "image": "https://img.psnprofiles.com/game/l/27717/d71eac0e-8da4-4b4f-9b8a-ff429f1de2e0.png",
       "url": "https://psnprofiles.com/trophies/27717-sly-cooper-and-the-thievius-raccoonus",
@@ -4915,8 +4918,8 @@
         "bronze": 22
       },
       "dlccount": 0,
-      "platinumpct": 33.81,
-      "completepct": 33.81,
+      "platinumpct": 33.67,
+      "completepct": 33.67,
       "timestamp": 1718064000000,
       "psplus": false,
       "tags": [
@@ -4927,9 +4930,9 @@
     },
     {
       "id": "31072",
-      "scrapetime": 1772564583690,
+      "scrapetime": 1796859011816,
       "title": "Sly 2: Band of Thieves",
-      "image": "https://i.psnprofiles.com/games/96aaf3/Lee9b21.png",
+      "image": "https://img.psnprofiles.com/game/l/31072/e5ca3b3b-5143-41e6-a475-d4fa9a2fd3dc.png",
       "url": "https://psnprofiles.com/trophies/31072-sly-2-band-of-thieves",
       "points": 1350,
       "platforms": {
@@ -4947,8 +4950,8 @@
         "bronze": 14
       },
       "dlccount": 0,
-      "platinumpct": 53.48,
-      "completepct": 53.48,
+      "platinumpct": 53.63,
+      "completepct": 53.63,
       "timestamp": 1734393600000,
       "psplus": false,
       "tags": [
@@ -4959,9 +4962,9 @@
     },
     {
       "id": "31073",
-      "scrapetime": 1772564569663,
+      "scrapetime": 1796859022800,
       "title": "Sly 2: Band of Thieves",
-      "image": "https://i.psnprofiles.com/games/fbaa5f/L9131b9.png",
+      "image": "https://img.psnprofiles.com/game/l/31073/f812cc82-1326-4295-b18e-4e5c2f219c4a.png",
       "url": "https://psnprofiles.com/trophies/31073-sly-2-band-of-thieves",
       "points": 1350,
       "platforms": {
@@ -4979,8 +4982,8 @@
         "bronze": 14
       },
       "dlccount": 0,
-      "platinumpct": 40.79,
-      "completepct": 40.79,
+      "platinumpct": 40.58,
+      "completepct": 40.58,
       "timestamp": 1734393600000,
       "psplus": false,
       "tags": [
@@ -4991,9 +4994,9 @@
     },
     {
       "id": "31084",
-      "scrapetime": 1772564585880,
+      "scrapetime": 1796859033806,
       "title": "Sly 3: Honor Among Thieves",
-      "image": "https://i.psnprofiles.com/games/9471bb/Lb5e5e8.png",
+      "image": "https://img.psnprofiles.com/game/l/31084/fb914d4e-89a2-497d-aae8-b01d2f5406f6.png",
       "url": "https://psnprofiles.com/trophies/31084-sly-3-honor-among-thieves",
       "points": 1350,
       "platforms": {
@@ -5011,8 +5014,8 @@
         "bronze": 18
       },
       "dlccount": 0,
-      "platinumpct": 54.3,
-      "completepct": 54.3,
+      "platinumpct": 53.39,
+      "completepct": 53.39,
       "timestamp": 1734393600000,
       "psplus": false,
       "tags": [
@@ -5023,7 +5026,7 @@
     },
     {
       "id": "31085",
-      "scrapetime": 1789659815499,
+      "scrapetime": 1796859045226,
       "title": "Sly 3: Honor Among Thieves",
       "image": "https://img.psnprofiles.com/game/l/31085/648f0349-4487-4131-83f5-4fdb6ef586e4.png",
       "url": "https://psnprofiles.com/trophies/31085-sly-3-honor-among-thieves",
@@ -5043,8 +5046,8 @@
         "bronze": 18
       },
       "dlccount": 0,
-      "platinumpct": 41.04,
-      "completepct": 41.04,
+      "platinumpct": 41.14,
+      "completepct": 41.14,
       "timestamp": 1734393600000,
       "psplus": false,
       "tags": [
@@ -5055,9 +5058,9 @@
     },
     {
       "id": "32006",
-      "scrapetime": 1772564659394,
+      "scrapetime": 1796859056786,
       "title": "Star Wars: Demolition",
-      "image": "https://i.psnprofiles.com/games/924685/L983eab.png",
+      "image": "https://img.psnprofiles.com/game/l/32006/f887cd06-b142-4c20-bcb7-be0828d07a0b.png",
       "url": "https://psnprofiles.com/trophies/32006-star-wars-demolition",
       "points": 1350,
       "platforms": {
@@ -5075,8 +5078,8 @@
         "bronze": 14
       },
       "dlccount": 0,
-      "platinumpct": 60.47,
-      "completepct": 60.47,
+      "platinumpct": 63.36,
+      "completepct": 63.36,
       "timestamp": 1673913600000,
       "psplus": false,
       "tags": [
@@ -5087,7 +5090,7 @@
     },
     {
       "id": "32009",
-      "scrapetime": 1789659478401,
+      "scrapetime": 1796859067826,
       "title": "Star Wars: Demolition",
       "image": "https://img.psnprofiles.com/game/l/32009/cf0c2064-7263-4d53-8586-deb04b1b93d1.png",
       "url": "https://psnprofiles.com/trophies/32009-star-wars-demolition",
@@ -5107,8 +5110,8 @@
         "bronze": 14
       },
       "dlccount": 0,
-      "platinumpct": 50.58,
-      "completepct": 50.58,
+      "platinumpct": 49.65,
+      "completepct": 49.65,
       "timestamp": 1673913600000,
       "psplus": false,
       "tags": [
@@ -5119,9 +5122,9 @@
     },
     {
       "id": "4050",
-      "scrapetime": 1772564738897,
+      "scrapetime": 1796859078598,
       "title": "Star Wars: Racer Revenge",
-      "image": "https://i.psnprofiles.com/games/3b4b93/L573364.png",
+      "image": "https://img.psnprofiles.com/game/l/4050/0ba09bd5-80d6-409f-b9b5-8060720ddec2.png",
       "url": "https://psnprofiles.com/trophies/4050-star-wars-racer-revenge",
       "points": 315,
       "platforms": {
@@ -5139,7 +5142,7 @@
         "bronze": 9
       },
       "dlccount": 0,
-      "completepct": 1.94,
+      "completepct": 1.97,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -5150,9 +5153,9 @@
     },
     {
       "id": "4048",
-      "scrapetime": 1772564743550,
+      "scrapetime": 1796859089621,
       "title": "Star Wars: Jedi Starfighter",
-      "image": "https://i.psnprofiles.com/games/698d32/Lcde8f0.png",
+      "image": "https://img.psnprofiles.com/game/l/4048/ba559fc2-764a-4a55-96bb-269cdf9bdb00.png",
       "url": "https://psnprofiles.com/trophies/4048-star-wars-jedi-starfighter",
       "points": 315,
       "platforms": {
@@ -5170,7 +5173,7 @@
         "bronze": 9
       },
       "dlccount": 0,
-      "completepct": 0.41,
+      "completepct": 0.39,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -5181,9 +5184,9 @@
     },
     {
       "id": "27725",
-      "scrapetime": 1772564758760,
+      "scrapetime": 1796859100791,
       "title": "Star Wars: The Clone Wars",
-      "image": "https://i.psnprofiles.com/games/396d60/L30e18e.png",
+      "image": "https://img.psnprofiles.com/game/l/27725/42579e39-3268-4388-b7dd-80da13c22285.png",
       "url": "https://psnprofiles.com/trophies/27725-star-wars-the-clone-wars",
       "points": 1350,
       "platforms": {
@@ -5201,8 +5204,8 @@
         "bronze": 10
       },
       "dlccount": 0,
-      "platinumpct": 45.42,
-      "completepct": 45.42,
+      "platinumpct": 45.17,
+      "completepct": 45.17,
       "timestamp": 1718064000000,
       "psplus": false,
       "tags": [
@@ -5213,9 +5216,9 @@
     },
     {
       "id": "27714",
-      "scrapetime": 1772564759304,
+      "scrapetime": 1796859111615,
       "title": "Star Wars: The Clone Wars",
-      "image": "https://i.psnprofiles.com/games/22490b/L17721b.png",
+      "image": "https://img.psnprofiles.com/game/l/27714/20204586-0871-40b1-896d-84bc939d2b8d.png",
       "url": "https://psnprofiles.com/trophies/27714-star-wars-the-clone-wars",
       "points": 1350,
       "platforms": {
@@ -5233,8 +5236,8 @@
         "bronze": 10
       },
       "dlccount": 0,
-      "platinumpct": 36.06,
-      "completepct": 36.06,
+      "platinumpct": 35.11,
+      "completepct": 35.11,
       "timestamp": 1718064000000,
       "psplus": false,
       "tags": [
@@ -5245,9 +5248,9 @@
     },
     {
       "id": "2437",
-      "scrapetime": 1772564979311,
+      "scrapetime": 1796859122795,
       "title": "Strider",
-      "image": "https://i.psnprofiles.com/games/394c01/L4e71e9.png",
+      "image": "https://img.psnprofiles.com/game/l/2437/5788ea6f-53fc-4910-a09b-c6320558fa97.png",
       "url": "https://psnprofiles.com/trophies/2437-strider",
       "points": 1275,
       "platforms": {
@@ -5265,8 +5268,8 @@
         "bronze": 7
       },
       "dlccount": 0,
-      "platinumpct": 5.46,
-      "completepct": 5.46,
+      "platinumpct": 5.44,
+      "completepct": 5.44,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -5276,9 +5279,9 @@
     },
     {
       "id": "28326",
-      "scrapetime": 1772565094692,
+      "scrapetime": 1796859133730,
       "title": "Summoner",
-      "image": "https://i.psnprofiles.com/games/50e8f2/L672810.png",
+      "image": "https://img.psnprofiles.com/game/l/28326/c5151c60-5c69-4477-b127-12625debca14.png",
       "url": "https://psnprofiles.com/trophies/28326-summoner",
       "points": 1350,
       "platforms": {
@@ -5296,8 +5299,8 @@
         "bronze": 6
       },
       "dlccount": 0,
-      "platinumpct": 6.38,
-      "completepct": 6.38,
+      "platinumpct": 5.82,
+      "completepct": 5.82,
       "timestamp": 1721088000000,
       "psplus": false,
       "tags": [
@@ -5308,9 +5311,9 @@
     },
     {
       "id": "28328",
-      "scrapetime": 1772565091429,
+      "scrapetime": 1796859144718,
       "title": "Summoner",
-      "image": "https://i.psnprofiles.com/games/793436/Lf9d158.png",
+      "image": "https://img.psnprofiles.com/game/l/28328/e2fa2d4c-14b0-4005-9c1a-9d8e6045702d.png",
       "url": "https://psnprofiles.com/trophies/28328-summoner",
       "points": 1350,
       "platforms": {
@@ -5328,8 +5331,8 @@
         "bronze": 6
       },
       "dlccount": 0,
-      "platinumpct": 3.98,
-      "completepct": 3.98,
+      "platinumpct": 4,
+      "completepct": 4,
       "timestamp": 1721088000000,
       "psplus": false,
       "tags": [
@@ -5340,9 +5343,9 @@
     },
     {
       "id": "20746",
-      "scrapetime": 1772565134554,
+      "scrapetime": 1796859155679,
       "title": "Super Stardust Portable",
-      "image": "https://i.psnprofiles.com/games/840641/Ld90e8d.png",
+      "image": "https://img.psnprofiles.com/game/l/20746/37e44329-dde6-4fe2-9370-64d2f9082305.png",
       "url": "https://psnprofiles.com/trophies/20746-super-stardust-portable",
       "points": 1350,
       "platforms": {
@@ -5360,8 +5363,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 61.5,
-      "completepct": 61.5,
+      "platinumpct": 61.02,
+      "completepct": 61.02,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -5372,9 +5375,9 @@
     },
     {
       "id": "20745",
-      "scrapetime": 1772565131504,
+      "scrapetime": 1796859166737,
       "title": "Super Stardust Portable",
-      "image": "https://i.psnprofiles.com/games/59c264/L66f3e1.png",
+      "image": "https://img.psnprofiles.com/game/l/20745/6fa5bee7-0d19-4c8d-a2d0-e232ce4b934d.png",
       "url": "https://psnprofiles.com/trophies/20745-super-stardust-portable",
       "points": 1350,
       "platforms": {
@@ -5392,8 +5395,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 50.88,
-      "completepct": 50.88,
+      "platinumpct": 49.13,
+      "completepct": 49.13,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -5404,9 +5407,9 @@
     },
     {
       "id": "16434",
-      "scrapetime": 1772565201798,
+      "scrapetime": 1796859177743,
       "title": "Syphon Filter",
-      "image": "https://i.psnprofiles.com/games/046898/L121734.png",
+      "image": "https://img.psnprofiles.com/game/l/16434/a5d398cf-a98a-48c9-9817-b189532dd7c4.png",
       "url": "https://psnprofiles.com/trophies/16434-syphon-filter",
       "points": 1350,
       "platforms": {
@@ -5424,8 +5427,8 @@
         "bronze": 0
       },
       "dlccount": 0,
-      "platinumpct": 32.78,
-      "completepct": 32.78,
+      "platinumpct": 31.99,
+      "completepct": 31.99,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -5436,9 +5439,9 @@
     },
     {
       "id": "16428",
-      "scrapetime": 1772565182698,
+      "scrapetime": 1796859188753,
       "title": "Syphon Filter",
-      "image": "https://i.psnprofiles.com/games/c3df93/Lc0198a.png",
+      "image": "https://img.psnprofiles.com/game/l/16428/9786a139-f516-4084-ae6d-396ade1a5ca3.png",
       "url": "https://psnprofiles.com/trophies/16428-syphon-filter",
       "points": 1350,
       "platforms": {
@@ -5456,8 +5459,8 @@
         "bronze": 0
       },
       "dlccount": 0,
-      "platinumpct": 24.75,
-      "completepct": 24.75,
+      "platinumpct": 24.14,
+      "completepct": 24.14,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -5468,9 +5471,9 @@
     },
     {
       "id": "18218",
-      "scrapetime": 1772565206798,
+      "scrapetime": 1796859199848,
       "title": "Syphon Filter 2",
-      "image": "https://i.psnprofiles.com/games/d2e7c2/L5d0d27.png",
+      "image": "https://img.psnprofiles.com/game/l/18218/7a74c7ff-0758-4363-9485-03e3fcd58a12.png",
       "url": "https://psnprofiles.com/trophies/18218-syphon-filter-2",
       "points": 1350,
       "platforms": {
@@ -5488,8 +5491,8 @@
         "bronze": 0
       },
       "dlccount": 0,
-      "platinumpct": 48.26,
-      "completepct": 48.26,
+      "platinumpct": 47.24,
+      "completepct": 47.24,
       "timestamp": 1663632000000,
       "psplus": false,
       "tags": [
@@ -5500,9 +5503,9 @@
     },
     {
       "id": "18217",
-      "scrapetime": 1772565185384,
+      "scrapetime": 1796859210638,
       "title": "Syphon Filter 2",
-      "image": "https://i.psnprofiles.com/games/d49945/L4e74a4.png",
+      "image": "https://img.psnprofiles.com/game/l/18217/2ef0f953-42ab-4b5b-9590-a903e28cb0c9.png",
       "url": "https://psnprofiles.com/trophies/18217-syphon-filter-2",
       "points": 1350,
       "platforms": {
@@ -5520,8 +5523,8 @@
         "bronze": 0
       },
       "dlccount": 0,
-      "platinumpct": 49.38,
-      "completepct": 49.38,
+      "platinumpct": 49.49,
+      "completepct": 49.49,
       "timestamp": 1663632000000,
       "psplus": false,
       "tags": [
@@ -5532,9 +5535,9 @@
     },
     {
       "id": "20602",
-      "scrapetime": 1772565207726,
+      "scrapetime": 1796859221632,
       "title": "Syphon Filter 3",
-      "image": "https://i.psnprofiles.com/games/d63718/L1c8d67.png",
+      "image": "https://img.psnprofiles.com/game/l/20602/02eb03a6-f918-46a5-8a45-fa6f5b1aab8f.png",
       "url": "https://psnprofiles.com/trophies/20602-syphon-filter-3",
       "points": 1350,
       "platforms": {
@@ -5552,8 +5555,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 66.66,
-      "completepct": 66.66,
+      "platinumpct": 65.21,
+      "completepct": 65.21,
       "timestamp": 1673913600000,
       "psplus": false,
       "tags": [
@@ -5564,9 +5567,9 @@
     },
     {
       "id": "20600",
-      "scrapetime": 1772565188490,
+      "scrapetime": 1796859233083,
       "title": "Syphon Filter 3",
-      "image": "https://i.psnprofiles.com/games/8f9b69/L1c34d4.png",
+      "image": "https://img.psnprofiles.com/game/l/20600/792ea9e5-fb69-467f-a112-fce25e6c8d32.png",
       "url": "https://psnprofiles.com/trophies/20600-syphon-filter-3",
       "points": 1350,
       "platforms": {
@@ -5584,8 +5587,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 61.53,
-      "completepct": 61.53,
+      "platinumpct": 60.13,
+      "completepct": 60.13,
       "timestamp": 1673913600000,
       "psplus": false,
       "tags": [
@@ -5596,9 +5599,9 @@
     },
     {
       "id": "21500",
-      "scrapetime": 1772565210647,
+      "scrapetime": 1796859243969,
       "title": "Syphon Filter: Dark Mirror",
-      "image": "https://i.psnprofiles.com/games/0726b5/L0e5a45.png",
+      "image": "https://img.psnprofiles.com/game/l/21500/20f06173-200e-4403-be37-dbaa9410aa2f.png",
       "url": "https://psnprofiles.com/trophies/21500-syphon-filter-dark-mirror",
       "points": 1350,
       "platforms": {
@@ -5616,8 +5619,8 @@
         "bronze": 6
       },
       "dlccount": 0,
-      "platinumpct": 53.76,
-      "completepct": 53.76,
+      "platinumpct": 53.21,
+      "completepct": 53.21,
       "timestamp": 1679356800000,
       "psplus": false,
       "tags": [
@@ -5628,9 +5631,9 @@
     },
     {
       "id": "21501",
-      "scrapetime": 1772565191535,
+      "scrapetime": 1796859254655,
       "title": "Syphon Filter: Dark Mirror",
-      "image": "https://i.psnprofiles.com/games/d07c2e/L4e0501.png",
+      "image": "https://img.psnprofiles.com/game/l/21501/dc21216d-6de8-4c85-acd5-9d1772e9c248.png",
       "url": "https://psnprofiles.com/trophies/21501-syphon-filter-dark-mirror",
       "points": 1350,
       "platforms": {
@@ -5648,8 +5651,8 @@
         "bronze": 6
       },
       "dlccount": 0,
-      "platinumpct": 46.52,
-      "completepct": 46.52,
+      "platinumpct": 46.57,
+      "completepct": 46.57,
       "timestamp": 1679356800000,
       "psplus": false,
       "tags": [
@@ -5660,9 +5663,9 @@
     },
     {
       "id": "22218",
-      "scrapetime": 1772565211327,
+      "scrapetime": 1796859265710,
       "title": "Syphon Filter: Logan's Shadow",
-      "image": "https://i.psnprofiles.com/games/4aba0a/Le95d48.png",
+      "image": "https://img.psnprofiles.com/game/l/22218/97f52505-d173-4c89-b4bf-d40809679aad.png",
       "url": "https://psnprofiles.com/trophies/22218-syphon-filter-logans-shadow",
       "points": 1350,
       "platforms": {
@@ -5680,8 +5683,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 54.75,
-      "completepct": 54.75,
+      "platinumpct": 53.74,
+      "completepct": 53.74,
       "timestamp": 1684195200000,
       "psplus": false,
       "tags": [
@@ -5692,7 +5695,7 @@
     },
     {
       "id": "22220",
-      "scrapetime": 1789659524580,
+      "scrapetime": 1796859276695,
       "title": "Syphon Filter: Logan's Shadow",
       "image": "https://img.psnprofiles.com/game/l/22220/53d915f9-7048-4bd1-89da-2d2e78b6e763.png",
       "url": "https://psnprofiles.com/trophies/22220-syphon-filter-logans-shadow",
@@ -5712,8 +5715,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 49.11,
-      "completepct": 49.11,
+      "platinumpct": 48.75,
+      "completepct": 48.75,
       "timestamp": 1684195200000,
       "psplus": false,
       "tags": [
@@ -5724,7 +5727,7 @@
     },
     {
       "id": "2752",
-      "scrapetime": 1789743496044,
+      "scrapetime": 1796859287680,
       "title": "The Last of Us Remastered",
       "image": "https://img.psnprofiles.com/game/l/2752/90044d08-bc2b-46c7-a738-3592c4f76ff4.png",
       "url": "https://psnprofiles.com/trophies/2752-the-last-of-us-remastered",
@@ -5744,8 +5747,8 @@
         "bronze": 22
       },
       "dlccount": 4,
-      "platinumpct": 4.65,
-      "completepct": 2.7,
+      "platinumpct": 4.61,
+      "completepct": 2.67,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -5756,9 +5759,9 @@
     },
     {
       "id": "21126",
-      "scrapetime": 1772565425115,
+      "scrapetime": 1796859298754,
       "title": "The Legend of Dragoon",
-      "image": "https://i.psnprofiles.com/games/6eb8c3/Lb029b7.png",
+      "image": "https://img.psnprofiles.com/game/l/21126/698b0bc9-1ea7-4c41-88a3-b9520eafe042.png",
       "url": "https://psnprofiles.com/trophies/21126-the-legend-of-dragoon",
       "points": 1350,
       "platforms": {
@@ -5776,8 +5779,8 @@
         "bronze": 38
       },
       "dlccount": 0,
-      "platinumpct": 20.33,
-      "completepct": 20.33,
+      "platinumpct": 20.14,
+      "completepct": 20.14,
       "timestamp": 1676937600000,
       "psplus": false,
       "tags": [
@@ -5788,9 +5791,9 @@
     },
     {
       "id": "21124",
-      "scrapetime": 1772565422118,
+      "scrapetime": 1796859309845,
       "title": "The Legend of Dragoon",
-      "image": "https://i.psnprofiles.com/games/6fd500/L613a64.png",
+      "image": "https://img.psnprofiles.com/game/l/21124/23e71ac9-c6b9-4ecd-a391-dc2466daa3cf.png",
       "url": "https://psnprofiles.com/trophies/21124-the-legend-of-dragoon",
       "points": 1335,
       "platforms": {
@@ -5808,8 +5811,8 @@
         "bronze": 39
       },
       "dlccount": 0,
-      "platinumpct": 18.2,
-      "completepct": 18.2,
+      "platinumpct": 18.34,
+      "completepct": 18.34,
       "timestamp": 1676937600000,
       "psplus": false,
       "tags": [
@@ -5820,9 +5823,9 @@
     },
     {
       "id": "4122",
-      "scrapetime": 1772565458240,
+      "scrapetime": 1796859320712,
       "title": "The Mark of Kri",
-      "image": "https://i.psnprofiles.com/games/8444f3/L066140.png",
+      "image": "https://img.psnprofiles.com/game/l/4122/bb9a8843-7498-431e-bcb4-b3459352f6e7.png",
       "url": "https://psnprofiles.com/trophies/4122-the-mark-of-kri",
       "points": 1320,
       "platforms": {
@@ -5840,8 +5843,8 @@
         "bronze": 10
       },
       "dlccount": 0,
-      "platinumpct": 14.75,
-      "completepct": 14.75,
+      "platinumpct": 14.37,
+      "completepct": 14.37,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -5852,9 +5855,9 @@
     },
     {
       "id": "7293",
-      "scrapetime": 1772565535962,
+      "scrapetime": 1796859331740,
       "title": "The Raven: Legacy of a Master Thief",
-      "image": "https://i.psnprofiles.com/games/538079/L4c4e98.png",
+      "image": "https://img.psnprofiles.com/game/l/7293/c89f8720-4814-4211-945b-dcd88770dafb.png",
       "url": "https://psnprofiles.com/trophies/7293-the-raven-legacy-of-a-master-thief",
       "points": 1320,
       "platforms": {
@@ -5872,8 +5875,8 @@
         "bronze": 20
       },
       "dlccount": 0,
-      "platinumpct": 33.16,
-      "completepct": 33.16,
+      "platinumpct": 32.44,
+      "completepct": 32.44,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -5884,9 +5887,9 @@
     },
     {
       "id": "28543",
-      "scrapetime": 1772565670284,
+      "scrapetime": 1796859342759,
       "title": "Thrillville",
-      "image": "https://i.psnprofiles.com/games/8ff1ea/L599248.png",
+      "image": "https://img.psnprofiles.com/game/l/28543/3eff3bd3-edb4-462a-91b3-60bfa8777390.png",
       "url": "https://psnprofiles.com/trophies/28543-thrillville",
       "points": 1350,
       "platforms": {
@@ -5904,8 +5907,8 @@
         "bronze": 24
       },
       "dlccount": 0,
-      "platinumpct": 39.49,
-      "completepct": 39.49,
+      "platinumpct": 39.71,
+      "completepct": 39.71,
       "timestamp": 1702944000000,
       "psplus": false,
       "tags": [
@@ -5917,9 +5920,9 @@
     },
     {
       "id": "28544",
-      "scrapetime": 1772565659728,
+      "scrapetime": 1796859353815,
       "title": "Thrillville",
-      "image": "https://i.psnprofiles.com/games/485911/L6741f6.png",
+      "image": "https://img.psnprofiles.com/game/l/28544/2b7601ec-c8a8-4ae3-9ede-8ccc03013d71.png",
       "url": "https://psnprofiles.com/trophies/28544-thrillville",
       "points": 1350,
       "platforms": {
@@ -5937,8 +5940,8 @@
         "bronze": 24
       },
       "dlccount": 0,
-      "platinumpct": 37.25,
-      "completepct": 37.25,
+      "platinumpct": 35.44,
+      "completepct": 35.44,
       "timestamp": 1702944000000,
       "psplus": false,
       "tags": [
@@ -5950,9 +5953,9 @@
     },
     {
       "id": "39393",
-      "scrapetime": 1772565660768,
+      "scrapetime": 1796859364758,
       "title": "Thrillville: Off the Rails",
-      "image": "https://i.psnprofiles.com/games/ced3db/L21deff.png",
+      "image": "https://img.psnprofiles.com/game/l/39393/3df71b03-e216-40fa-bbdd-da6ae589def9.png",
       "url": "https://psnprofiles.com/trophies/39393-thrillville-off-the-rails",
       "points": 1350,
       "platforms": {
@@ -5983,9 +5986,9 @@
     },
     {
       "id": "39392",
-      "scrapetime": 1772565661685,
+      "scrapetime": 1796859376292,
       "title": "Thrillville: Off the Rails",
-      "image": "https://i.psnprofiles.com/games/987b4e/Lfc221d.png",
+      "image": "https://img.psnprofiles.com/game/l/39392/4513ee10-4cf0-400d-a437-3d57e3f317c6.png",
       "url": "https://psnprofiles.com/trophies/39392-thrillville-off-the-rails",
       "points": 1350,
       "platforms": {
@@ -6003,8 +6006,8 @@
         "bronze": 12
       },
       "dlccount": 0,
-      "platinumpct": 27.67,
-      "completepct": 27.67,
+      "platinumpct": 24.51,
+      "completepct": 24.51,
       "timestamp": 1702944000000,
       "psplus": false,
       "tags": [
@@ -6016,9 +6019,9 @@
     },
     {
       "id": "29456",
-      "scrapetime": 1772607208306,
+      "scrapetime": 1796859387682,
       "title": "TimeSplitters",
-      "image": "https://i.psnprofiles.com/games/e6b87a/Lbef036.png",
+      "image": "https://img.psnprofiles.com/game/l/29456/bc64b47a-b052-4075-a9dc-b892466ba11d.png",
       "url": "https://psnprofiles.com/trophies/29456-timesplitters",
       "points": 1350,
       "platforms": {
@@ -6036,8 +6039,8 @@
         "bronze": 10
       },
       "dlccount": 0,
-      "platinumpct": 35.34,
-      "completepct": 35.34,
+      "platinumpct": 35.57,
+      "completepct": 35.57,
       "timestamp": 1724112000000,
       "psplus": false,
       "tags": [
@@ -6048,9 +6051,9 @@
     },
     {
       "id": "29457",
-      "scrapetime": 1772607209388,
+      "scrapetime": 1796859399133,
       "title": "TimeSplitters",
-      "image": "https://i.psnprofiles.com/games/04b8c2/L8af9d6.png",
+      "image": "https://img.psnprofiles.com/game/l/29457/5c3c0405-1f1b-48ba-a84b-cd76b013440e.png",
       "url": "https://psnprofiles.com/trophies/29457-timesplitters",
       "points": 1350,
       "platforms": {
@@ -6068,8 +6071,8 @@
         "bronze": 10
       },
       "dlccount": 0,
-      "platinumpct": 25.73,
-      "completepct": 25.73,
+      "platinumpct": 25.54,
+      "completepct": 25.54,
       "timestamp": 1724112000000,
       "psplus": false,
       "tags": [
@@ -6080,9 +6083,9 @@
     },
     {
       "id": "38261",
-      "scrapetime": 1772607268838,
+      "scrapetime": 1796859409690,
       "title": "Tomb Raider: Anniversary",
-      "image": "https://i.psnprofiles.com/games/ded175/Lf7898f.png",
+      "image": "https://img.psnprofiles.com/game/l/38261/09678ec1-57fe-4b04-b5dc-e680f92ed58b.png",
       "url": "https://psnprofiles.com/trophies/38261-tomb-raider-anniversary",
       "points": 1350,
       "platforms": {
@@ -6100,8 +6103,8 @@
         "bronze": 12
       },
       "dlccount": 0,
-      "platinumpct": 39.04,
-      "completepct": 39.04,
+      "platinumpct": 37.32,
+      "completepct": 37.32,
       "timestamp": 1763424000000,
       "psplus": false,
       "tags": [
@@ -6112,9 +6115,9 @@
     },
     {
       "id": "38260",
-      "scrapetime": 1772607271410,
+      "scrapetime": 1796859420654,
       "title": "Tomb Raider: Anniversary",
-      "image": "https://i.psnprofiles.com/games/345207/L5afec4.png",
+      "image": "https://img.psnprofiles.com/game/l/38260/6548cc17-aa3f-479c-b333-536bd7a0f776.png",
       "url": "https://psnprofiles.com/trophies/38260-tomb-raider-anniversary",
       "points": 1350,
       "platforms": {
@@ -6132,8 +6135,8 @@
         "bronze": 12
       },
       "dlccount": 0,
-      "platinumpct": 23.55,
-      "completepct": 23.55,
+      "platinumpct": 21.82,
+      "completepct": 21.82,
       "timestamp": 1763424000000,
       "psplus": false,
       "tags": [
@@ -6144,9 +6147,9 @@
     },
     {
       "id": "27705",
-      "scrapetime": 1780766787167,
+      "scrapetime": 1796859431855,
       "title": "Tomb Raider: Legend",
-      "image": "https://i.psnprofiles.com/games/5854de/La31d81.png",
+      "image": "https://img.psnprofiles.com/game/l/27705/28dcaaa8-d72e-4dc8-8ef9-cd4935edb77e.png",
       "url": "https://psnprofiles.com/trophies/27705-tomb-raider-legend",
       "points": 1350,
       "platforms": {
@@ -6164,8 +6167,8 @@
         "bronze": 24
       },
       "dlccount": 0,
-      "platinumpct": 25.21,
-      "completepct": 25.21,
+      "platinumpct": 24.36,
+      "completepct": 24.36,
       "timestamp": 1718064000000,
       "psplus": false,
       "tags": [
@@ -6176,9 +6179,9 @@
     },
     {
       "id": "27706",
-      "scrapetime": 1772607285936,
+      "scrapetime": 1796859442605,
       "title": "Tomb Raider: Legend",
-      "image": "https://i.psnprofiles.com/games/272a1e/Lad37c7.png",
+      "image": "https://img.psnprofiles.com/game/l/27706/a79034ec-2b3f-4927-9209-3366cb5863f7.png",
       "url": "https://psnprofiles.com/trophies/27706-tomb-raider-legend",
       "points": 1350,
       "platforms": {
@@ -6196,8 +6199,8 @@
         "bronze": 24
       },
       "dlccount": 0,
-      "platinumpct": 12.51,
-      "completepct": 12.51,
+      "platinumpct": 12.27,
+      "completepct": 12.27,
       "timestamp": 1718064000000,
       "psplus": false,
       "tags": [
@@ -6208,9 +6211,9 @@
     },
     {
       "id": "22943",
-      "scrapetime": 1772607314094,
+      "scrapetime": 1796859453815,
       "title": "Twisted Metal",
-      "image": "https://i.psnprofiles.com/games/a8c2c2/L2ea333.png",
+      "image": "https://img.psnprofiles.com/game/l/22943/2fa4ac99-754f-4f34-91e3-1e6a3be01aa7.png",
       "url": "https://psnprofiles.com/trophies/22943-twisted-metal",
       "points": 1350,
       "platforms": {
@@ -6228,8 +6231,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 37.26,
-      "completepct": 37.26,
+      "platinumpct": 36.3,
+      "completepct": 36.3,
       "timestamp": 1689638400000,
       "psplus": false,
       "tags": [
@@ -6240,9 +6243,9 @@
     },
     {
       "id": "22938",
-      "scrapetime": 1772607315044,
+      "scrapetime": 1796859464789,
       "title": "Twisted Metal",
-      "image": "https://i.psnprofiles.com/games/496f43/L69db6c.png",
+      "image": "https://img.psnprofiles.com/game/l/22938/7bb82796-8786-4c22-bb03-09d027b7c0f1.png",
       "url": "https://psnprofiles.com/trophies/22938-twisted-metal",
       "points": 1350,
       "platforms": {
@@ -6260,8 +6263,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 30.64,
-      "completepct": 30.64,
+      "platinumpct": 29.48,
+      "completepct": 29.48,
       "timestamp": 1689638400000,
       "psplus": false,
       "tags": [
@@ -6272,9 +6275,9 @@
     },
     {
       "id": "22944",
-      "scrapetime": 1772607458332,
+      "scrapetime": 1796859475838,
       "title": "Twisted Metal 2",
-      "image": "https://i.psnprofiles.com/games/490371/La4c9ca.png",
+      "image": "https://img.psnprofiles.com/game/l/22944/562cecae-9206-4a1b-80b0-234ec24f16ef.png",
       "url": "https://psnprofiles.com/trophies/22944-twisted-metal-2",
       "points": 1350,
       "platforms": {
@@ -6292,8 +6295,8 @@
         "bronze": 4
       },
       "dlccount": 0,
-      "platinumpct": 35.71,
-      "completepct": 35.71,
+      "platinumpct": 34.42,
+      "completepct": 34.42,
       "timestamp": 1689638400000,
       "psplus": false,
       "tags": [
@@ -6304,9 +6307,9 @@
     },
     {
       "id": "22939",
-      "scrapetime": 1772607459825,
+      "scrapetime": 1796859486782,
       "title": "Twisted Metal 2",
-      "image": "https://i.psnprofiles.com/games/c2d162/L921650.png",
+      "image": "https://img.psnprofiles.com/game/l/22939/c5df00d6-b7e4-4add-ad0f-4388e4200c1f.png",
       "url": "https://psnprofiles.com/trophies/22939-twisted-metal-2",
       "points": 1350,
       "platforms": {
@@ -6324,8 +6327,8 @@
         "bronze": 4
       },
       "dlccount": 0,
-      "platinumpct": 27.61,
-      "completepct": 27.61,
+      "platinumpct": 26.63,
+      "completepct": 26.63,
       "timestamp": 1689638400000,
       "psplus": false,
       "tags": [
@@ -6336,9 +6339,9 @@
     },
     {
       "id": "35199",
-      "scrapetime": 1772607461778,
+      "scrapetime": 1796859497721,
       "title": "Twisted Metal III",
-      "image": "https://i.psnprofiles.com/games/30e6c2/Lf8edce.png",
+      "image": "https://img.psnprofiles.com/game/l/35199/e774ad52-54cf-4aae-8357-3a27fe467cfb.png",
       "url": "https://psnprofiles.com/trophies/35199-twisted-metal-iii",
       "points": 1350,
       "platforms": {
@@ -6356,8 +6359,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 74.79,
-      "completepct": 74.79,
+      "platinumpct": 73.49,
+      "completepct": 73.49,
       "timestamp": 1752537600000,
       "psplus": false,
       "tags": [
@@ -6368,9 +6371,9 @@
     },
     {
       "id": "35185",
-      "scrapetime": 1772607462894,
+      "scrapetime": 1796859508716,
       "title": "Twisted Metal III",
-      "image": "https://i.psnprofiles.com/games/b23550/L78ec26.png",
+      "image": "https://img.psnprofiles.com/game/l/35185/6198f5b9-3815-4fc0-a9fa-343fe7cb5e59.png",
       "url": "https://psnprofiles.com/trophies/35185-twisted-metal-iii",
       "points": 1350,
       "platforms": {
@@ -6388,8 +6391,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 58.06,
-      "completepct": 58.06,
+      "platinumpct": 54.56,
+      "completepct": 54.56,
       "timestamp": 1752537600000,
       "psplus": false,
       "tags": [
@@ -6400,9 +6403,9 @@
     },
     {
       "id": "35186",
-      "scrapetime": 1772607466608,
+      "scrapetime": 1796859520308,
       "title": "Twisted Metal 4",
-      "image": "https://i.psnprofiles.com/games/1c9d9c/L03f2c0.png",
+      "image": "https://img.psnprofiles.com/game/l/35186/667d48dc-5c64-4a48-8c98-9afc46571b61.png",
       "url": "https://psnprofiles.com/trophies/35186-twisted-metal-4",
       "points": 1350,
       "platforms": {
@@ -6420,8 +6423,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 61.27,
-      "completepct": 61.27,
+      "platinumpct": 57.93,
+      "completepct": 57.93,
       "timestamp": 1752537600000,
       "psplus": false,
       "tags": [
@@ -6432,9 +6435,9 @@
     },
     {
       "id": "35200",
-      "scrapetime": 1772607467636,
+      "scrapetime": 1796859531780,
       "title": "Twisted Metal 4",
-      "image": "https://i.psnprofiles.com/games/197fef/L4c0453.png",
+      "image": "https://img.psnprofiles.com/game/l/35200/cb5a775c-2ee6-450e-8905-3219fc0bbc08.png",
       "url": "https://psnprofiles.com/trophies/35200-twisted-metal-4",
       "points": 1350,
       "platforms": {
@@ -6452,8 +6455,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 40.67,
-      "completepct": 40.67,
+      "platinumpct": 34.74,
+      "completepct": 34.74,
       "timestamp": 1752537600000,
       "psplus": false,
       "tags": [
@@ -6464,7 +6467,7 @@
     },
     {
       "id": "3938",
-      "scrapetime": 1789404426215,
+      "scrapetime": 1796859543067,
       "title": "Uncharted: Drake's Fortune Remastered",
       "image": "https://img.psnprofiles.com/game/l/3938/0b4ceb78-e366-483c-a503-ff73d82c9a07.png",
       "url": "https://psnprofiles.com/trophies/3938-uncharted-drakes-fortune-remastered",
@@ -6484,8 +6487,8 @@
         "bronze": 41
       },
       "dlccount": 1,
-      "platinumpct": 14.27,
-      "completepct": 2.86,
+      "platinumpct": 14.23,
+      "completepct": 2.85,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -6496,7 +6499,7 @@
     },
     {
       "id": "3937",
-      "scrapetime": 1789149876625,
+      "scrapetime": 1796859554015,
       "title": "Uncharted 2: Among Thieves Remastered",
       "image": "https://img.psnprofiles.com/game/l/3937/76749033-21df-4aa2-9854-e51f1783c0df.png",
       "url": "https://psnprofiles.com/trophies/3937-uncharted-2-among-thieves-remastered",
@@ -6516,8 +6519,8 @@
         "bronze": 38
       },
       "dlccount": 1,
-      "platinumpct": 17.83,
-      "completepct": 2.95,
+      "platinumpct": 17.79,
+      "completepct": 2.94,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -6528,7 +6531,7 @@
     },
     {
       "id": "3939",
-      "scrapetime": 1789149884525,
+      "scrapetime": 1796859565104,
       "title": "Uncharted 3: Drake's Deception Remastered",
       "image": "https://img.psnprofiles.com/game/l/3939/bd84e7b2-dc79-4fd5-8999-fe82e34624cc.png",
       "url": "https://psnprofiles.com/trophies/3939-uncharted-3-drakes-deception-remastered",
@@ -6548,7 +6551,7 @@
         "bronze": 49
       },
       "dlccount": 1,
-      "platinumpct": 17.36,
+      "platinumpct": 17.32,
       "completepct": 3.12,
       "timestamp": 1655942400000,
       "psplus": false,
@@ -6560,9 +6563,9 @@
     },
     {
       "id": "33226",
-      "scrapetime": 1772607673224,
+      "scrapetime": 1796859575498,
       "title": "War of the Monsters",
-      "image": "https://i.psnprofiles.com/games/200dce/Lc8bb5c.png",
+      "image": "https://img.psnprofiles.com/game/l/33226/12fd65cb-31e0-42a8-b638-09a03af1670d.png",
       "url": "https://psnprofiles.com/trophies/33226-war-of-the-monsters",
       "points": 1350,
       "platforms": {
@@ -6580,8 +6583,8 @@
         "bronze": 6
       },
       "dlccount": 0,
-      "platinumpct": 53.16,
-      "completepct": 53.16,
+      "platinumpct": 51.94,
+      "completepct": 51.94,
       "timestamp": 1744675200000,
       "psplus": false,
       "tags": [
@@ -6592,9 +6595,9 @@
     },
     {
       "id": "33225",
-      "scrapetime": 1772607674252,
+      "scrapetime": 1796859586495,
       "title": "War of the Monsters",
-      "image": "https://i.psnprofiles.com/games/362efb/Lf5fbf8.png",
+      "image": "https://img.psnprofiles.com/game/l/33225/90dab752-3f42-47aa-abea-ae996e36a55a.png",
       "url": "https://psnprofiles.com/trophies/33225-war-of-the-monsters",
       "points": 1350,
       "platforms": {
@@ -6612,8 +6615,8 @@
         "bronze": 6
       },
       "dlccount": 0,
-      "platinumpct": 34.98,
-      "completepct": 34.98,
+      "platinumpct": 32.75,
+      "completepct": 32.75,
       "timestamp": 1744675200000,
       "psplus": false,
       "tags": [
@@ -6624,9 +6627,9 @@
     },
     {
       "id": "16437",
-      "scrapetime": 1772607695982,
+      "scrapetime": 1796859597761,
       "title": "Wild Arms",
-      "image": "https://i.psnprofiles.com/games/41c5ca/L4bb01d.png",
+      "image": "https://img.psnprofiles.com/game/l/16437/d0e94b0b-cc26-4b64-8144-9ae6f4bd4b46.png",
       "url": "https://psnprofiles.com/trophies/16437-wild-arms",
       "points": 1350,
       "platforms": {
@@ -6644,8 +6647,8 @@
         "bronze": 20
       },
       "dlccount": 0,
-      "platinumpct": 20.94,
-      "completepct": 20.94,
+      "platinumpct": 20.79,
+      "completepct": 20.79,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -6656,9 +6659,9 @@
     },
     {
       "id": "16429",
-      "scrapetime": 1772607697925,
+      "scrapetime": 1796859609228,
       "title": "Wild Arms",
-      "image": "https://i.psnprofiles.com/games/f27e7d/Ld3683b.png",
+      "image": "https://img.psnprofiles.com/game/l/16429/a344ccce-114f-4f34-bf82-ae65eb007c03.png",
       "url": "https://psnprofiles.com/trophies/16429-wild-arms",
       "points": 1350,
       "platforms": {
@@ -6676,8 +6679,8 @@
         "bronze": 20
       },
       "dlccount": 0,
-      "platinumpct": 16.45,
-      "completepct": 16.45,
+      "platinumpct": 16.84,
+      "completepct": 16.84,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -6688,9 +6691,9 @@
     },
     {
       "id": "21125",
-      "scrapetime": 1772607700023,
+      "scrapetime": 1796859620732,
       "title": "Wild Arms 2",
-      "image": "https://i.psnprofiles.com/games/7a35c7/Lfa400b.png",
+      "image": "https://img.psnprofiles.com/game/l/21125/027d39b6-0355-4bb8-a19f-e102dcf4dc44.png",
       "url": "https://psnprofiles.com/trophies/21125-wild-arms-2",
       "points": 1350,
       "platforms": {
@@ -6708,8 +6711,8 @@
         "bronze": 14
       },
       "dlccount": 0,
-      "platinumpct": 20.36,
-      "completepct": 20.36,
+      "platinumpct": 20.61,
+      "completepct": 20.61,
       "timestamp": 1676937600000,
       "psplus": false,
       "tags": [
@@ -6720,9 +6723,9 @@
     },
     {
       "id": "21127",
-      "scrapetime": 1772607701428,
+      "scrapetime": 1796859631756,
       "title": "Wild Arms 2",
-      "image": "https://i.psnprofiles.com/games/6be18f/L7d076e.png",
+      "image": "https://img.psnprofiles.com/game/l/21127/f81510dd-9584-4f46-96aa-7f03a4d415ff.png",
       "url": "https://psnprofiles.com/trophies/21127-wild-arms-2",
       "points": 1350,
       "platforms": {
@@ -6740,8 +6743,8 @@
         "bronze": 14
       },
       "dlccount": 0,
-      "platinumpct": 18.11,
-      "completepct": 18.11,
+      "platinumpct": 18.57,
+      "completepct": 18.57,
       "timestamp": 1676937600000,
       "psplus": false,
       "tags": [
@@ -6752,9 +6755,9 @@
     },
     {
       "id": "4723",
-      "scrapetime": 1772607703485,
+      "scrapetime": 1796859642778,
       "title": "Wild Arms 3",
-      "image": "https://i.psnprofiles.com/games/ddf313/Le3fda3.png",
+      "image": "https://img.psnprofiles.com/game/l/4723/1e59ddd2-cc0f-4863-8498-3b92246987b3.png",
       "url": "https://psnprofiles.com/trophies/4723-wild-arms-3",
       "points": 1275,
       "platforms": {
@@ -6772,8 +6775,8 @@
         "bronze": 9
       },
       "dlccount": 0,
-      "platinumpct": 7.05,
-      "completepct": 7.05,
+      "platinumpct": 7.24,
+      "completepct": 7.24,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -6784,9 +6787,9 @@
     },
     {
       "id": "6222",
-      "scrapetime": 1772607714209,
+      "scrapetime": 1796859653849,
       "title": "WipEout Omega Collection",
-      "image": "https://i.psnprofiles.com/games/3955c4/L2b6a3c.png",
+      "image": "https://img.psnprofiles.com/game/l/6222/64037ea3-1a50-4f1f-bf0b-9649c4d55c46.png",
       "url": "https://psnprofiles.com/trophies/6222-wipeout-omega-collection",
       "points": 1350,
       "platforms": {
@@ -6804,8 +6807,8 @@
         "bronze": 22
       },
       "dlccount": 0,
-      "platinumpct": 1.1,
-      "completepct": 1.1,
+      "platinumpct": 1.08,
+      "completepct": 1.08,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -6818,9 +6821,9 @@
     },
     {
       "id": "29455",
-      "scrapetime": 1772609357429,
+      "scrapetime": 1796860069793,
       "title": "TimeSplitters 2",
-      "image": "https://i.psnprofiles.com/games/7f3794/L509246.png",
+      "image": "https://img.psnprofiles.com/game/l/29455/440703e0-8ffe-4537-90bb-be0f599768b5.png",
       "url": "https://psnprofiles.com/trophies/29455-timesplitters-2",
       "points": 1350,
       "platforms": {
@@ -6838,8 +6841,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 34.02,
-      "completepct": 34.02,
+      "platinumpct": 34.03,
+      "completepct": 34.03,
       "timestamp": 1724112000000,
       "psplus": false,
       "tags": [
@@ -6850,9 +6853,9 @@
     },
     {
       "id": "29458",
-      "scrapetime": 1772609359049,
+      "scrapetime": 1796860080579,
       "title": "TimeSplitters 2",
-      "image": "https://i.psnprofiles.com/games/94793d/Ld4a7b2.png",
+      "image": "https://img.psnprofiles.com/game/l/29458/f01e8f40-efe8-4d6d-b6c3-3d65e22855ce.png",
       "url": "https://psnprofiles.com/trophies/29458-timesplitters-2",
       "points": 1350,
       "platforms": {
@@ -6870,8 +6873,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 28.72,
-      "completepct": 28.72,
+      "platinumpct": 27.16,
+      "completepct": 27.16,
       "timestamp": 1724112000000,
       "psplus": false,
       "tags": [
@@ -6882,9 +6885,9 @@
     },
     {
       "id": "29454",
-      "scrapetime": 1772609361828,
+      "scrapetime": 1796860091206,
       "title": "TimeSplitters: Future Perfect",
-      "image": "https://i.psnprofiles.com/games/18b2ae/Lb919c2.png",
+      "image": "https://img.psnprofiles.com/game/l/29454/4f11e332-5733-4d55-9d8f-e0c2a38b877e.png",
       "url": "https://psnprofiles.com/trophies/29454-timesplitters-future-perfect",
       "points": 1350,
       "platforms": {
@@ -6902,8 +6905,8 @@
         "bronze": 8
       },
       "dlccount": 0,
-      "platinumpct": 28.25,
-      "completepct": 28.25,
+      "platinumpct": 28.04,
+      "completepct": 28.04,
       "timestamp": 1724112000000,
       "psplus": false,
       "tags": [
@@ -6914,9 +6917,9 @@
     },
     {
       "id": "29460",
-      "scrapetime": 1772609363575,
+      "scrapetime": 1796860101774,
       "title": "TimeSplitters: Future Perfect",
-      "image": "https://i.psnprofiles.com/games/35f1fc/L8ce068.png",
+      "image": "https://img.psnprofiles.com/game/l/29460/9c5297f9-42f4-45ca-96fc-251b5cf30273.png",
       "url": "https://psnprofiles.com/trophies/29460-timesplitters-future-perfect",
       "points": 1350,
       "platforms": {
@@ -6934,8 +6937,8 @@
         "bronze": 8
       },
       "dlccount": 0,
-      "platinumpct": 24.14,
-      "completepct": 24.14,
+      "platinumpct": 23.26,
+      "completepct": 23.26,
       "timestamp": 1724112000000,
       "psplus": false,
       "tags": [
@@ -6946,9 +6949,9 @@
     },
     {
       "id": "33848",
-      "scrapetime": 1772610042852,
+      "scrapetime": 1796860112313,
       "title": "Up",
-      "image": "https://i.psnprofiles.com/games/f1a540/Lfda8a7.png",
+      "image": "https://img.psnprofiles.com/game/l/33848/8c0ef05e-4039-4988-a172-88ebd7e8a09e.png",
       "url": "https://psnprofiles.com/trophies/33848-up",
       "points": 1350,
       "platforms": {
@@ -6966,8 +6969,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 47.66,
-      "completepct": 47.66,
+      "platinumpct": 46.09,
+      "completepct": 46.09,
       "timestamp": 1700524800000,
       "psplus": false,
       "tags": [
@@ -6978,9 +6981,9 @@
     },
     {
       "id": "33847",
-      "scrapetime": 1772610044473,
+      "scrapetime": 1796860122962,
       "title": "Up",
-      "image": "https://i.psnprofiles.com/games/3dd4f5/L5f5ab7.png",
+      "image": "https://img.psnprofiles.com/game/l/33847/21d96802-bcdd-4637-9e3f-be6441b0e3f5.png",
       "url": "https://psnprofiles.com/trophies/33847-up",
       "points": 1350,
       "platforms": {
@@ -6998,8 +7001,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 31.86,
-      "completepct": 31.86,
+      "platinumpct": 29.74,
+      "completepct": 29.74,
       "timestamp": 1700524800000,
       "psplus": false,
       "tags": [
@@ -7010,9 +7013,9 @@
     },
     {
       "id": "4049",
-      "scrapetime": 1772617445543,
+      "scrapetime": 1796860133349,
       "title": "Super Star Wars",
-      "image": "https://i.psnprofiles.com/games/8d3522/L82b963.png",
+      "image": "https://img.psnprofiles.com/game/l/4049/b08d1d93-9c68-47c9-b937-3e46e56664cc.png",
       "url": "https://psnprofiles.com/trophies/4049-super-star-wars",
       "points": 315,
       "platforms": {
@@ -7030,7 +7033,7 @@
         "bronze": 7
       },
       "dlccount": 0,
-      "completepct": 2.21,
+      "completepct": 2.22,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -7040,9 +7043,9 @@
     },
     {
       "id": "4047",
-      "scrapetime": 1772618713476,
+      "scrapetime": 1796860143764,
       "title": "Star Wars: Bounty Hunter",
-      "image": "https://i.psnprofiles.com/games/e9c217/Lcffac0.png",
+      "image": "https://img.psnprofiles.com/game/l/4047/5df031f9-88c6-4a80-890c-bcd918d6b051.png",
       "url": "https://psnprofiles.com/trophies/4047-star-wars-bounty-hunter",
       "points": 315,
       "platforms": {
@@ -7060,7 +7063,7 @@
         "bronze": 9
       },
       "dlccount": 0,
-      "completepct": 0.84,
+      "completepct": 0.85,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -7072,9 +7075,9 @@
     },
     {
       "id": "1627",
-      "scrapetime": 1772661711090,
+      "scrapetime": 1796860154152,
       "title": "Air Conflicts: Pacific Carriers",
-      "image": "https://i.psnprofiles.com/games/a045a7/L58d5db.png",
+      "image": "https://img.psnprofiles.com/game/l/1627/932f27b4-2ff3-4e36-b563-2aa46ad5403b.png",
       "url": "https://psnprofiles.com/trophies/1627-air-conflicts-pacific-carriers",
       "points": 1320,
       "platforms": {
@@ -7092,8 +7095,8 @@
         "bronze": 0
       },
       "dlccount": 0,
-      "platinumpct": 2.42,
-      "completepct": 2.42,
+      "platinumpct": 2.23,
+      "completepct": 2.23,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -7105,9 +7108,9 @@
     },
     {
       "id": "11121",
-      "scrapetime": 1772646457397,
+      "scrapetime": 1796860164650,
       "title": "Rock of Ages 3: Make & Break",
-      "image": "https://i.psnprofiles.com/games/51cc92/Ldab257.png",
+      "image": "https://img.psnprofiles.com/game/l/11121/a2c536f3-7e2d-4219-847c-32f6fb8a824d.png",
       "url": "https://psnprofiles.com/trophies/11121-rock-of-ages-3-make-break",
       "points": 1305,
       "platforms": {
@@ -7125,8 +7128,8 @@
         "bronze": 7
       },
       "dlccount": 0,
-      "platinumpct": 2.47,
-      "completepct": 2.47,
+      "platinumpct": 2.52,
+      "completepct": 2.52,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -7136,9 +7139,9 @@
     },
     {
       "id": "6429",
-      "scrapetime": 1772647293233,
+      "scrapetime": 1796860175577,
       "title": "Shadow Tactics: Blades of the Shogun",
-      "image": "https://i.psnprofiles.com/games/abbff4/Lb5658e.png",
+      "image": "https://img.psnprofiles.com/game/l/6429/5ee6209e-4e82-4031-9383-73bced41f4ed.png",
       "url": "https://psnprofiles.com/trophies/6429-shadow-tactics-blades-of-the-shogun",
       "points": 1260,
       "platforms": {
@@ -7156,8 +7159,8 @@
         "bronze": 32
       },
       "dlccount": 0,
-      "platinumpct": 5.88,
-      "completepct": 5.88,
+      "platinumpct": 5.7,
+      "completepct": 5.7,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -7167,9 +7170,9 @@
     },
     {
       "id": "2799",
-      "scrapetime": 1772659465011,
+      "scrapetime": 1796860186551,
       "title": "Surgeon Simulator",
-      "image": "https://i.psnprofiles.com/games/3fffb8/Lee25ad.png",
+      "image": "https://img.psnprofiles.com/game/l/2799/a408e415-b6e2-415d-b0bc-2040da5400fd.png",
       "url": "https://psnprofiles.com/trophies/2799-surgeon-simulator",
       "points": 1350,
       "platforms": {
@@ -7187,8 +7190,8 @@
         "bronze": 48
       },
       "dlccount": 0,
-      "platinumpct": 0.62,
-      "completepct": 0.62,
+      "platinumpct": 0.61,
+      "completepct": 0.61,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -7198,9 +7201,9 @@
     },
     {
       "id": "9647",
-      "scrapetime": 1772659924372,
+      "scrapetime": 1796860196932,
       "title": "The Fisherman: Fishing Planet",
-      "image": "https://i.psnprofiles.com/games/c116de/Le8f731.png",
+      "image": "https://img.psnprofiles.com/game/l/9647/ccd19fde-42a6-487b-90ea-a832b7d17197.png",
       "url": "https://psnprofiles.com/trophies/9647-the-fisherman-fishing-planet",
       "points": 1305,
       "platforms": {
@@ -7227,9 +7230,9 @@
     },
     {
       "id": "10426",
-      "scrapetime": 1772660528770,
+      "scrapetime": 1796860208386,
       "title": "Totally Reliable Delivery Service",
-      "image": "https://i.psnprofiles.com/games/774711/L8192b1.png",
+      "image": "https://img.psnprofiles.com/game/l/10426/d7714a1f-a1f7-487c-9454-09aada3660f8.png",
       "url": "https://psnprofiles.com/trophies/10426-totally-reliable-delivery-service",
       "points": 1335,
       "platforms": {
@@ -7248,8 +7251,8 @@
       },
       "region": "EU",
       "dlccount": 1,
-      "platinumpct": 7.79,
-      "completepct": 2.35,
+      "platinumpct": 7.33,
+      "completepct": 2.28,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -7259,9 +7262,9 @@
     },
     {
       "id": "41146",
-      "scrapetime": 1777399263441,
+      "scrapetime": 1796860220253,
       "title": "Wild Arms 4",
-      "image": "https://i.psnprofiles.com/games/d82e0d/Ld31c89.png",
+      "image": "https://img.psnprofiles.com/game/l/41146/7fa39c20-c00f-44e7-bbaf-5a4f22e591e1.png",
       "url": "https://psnprofiles.com/trophies/41146-wild-arms-4",
       "points": 1350,
       "platforms": {
@@ -7279,8 +7282,8 @@
         "bronze": 8
       },
       "dlccount": 0,
-      "platinumpct": 6.06,
-      "completepct": 6.06,
+      "platinumpct": 15.63,
+      "completepct": 15.63,
       "timestamp": 1776729600000,
       "psplus": false,
       "tags": [
@@ -7291,9 +7294,9 @@
     },
     {
       "id": "41147",
-      "scrapetime": 1777399271152,
+      "scrapetime": 1796860231918,
       "title": "Wild Arms 4",
-      "image": "https://i.psnprofiles.com/games/702dc3/L3f3903.png",
+      "image": "https://img.psnprofiles.com/game/l/41147/8a7fff70-48bd-4c67-9956-d0692002d51f.png",
       "url": "https://psnprofiles.com/trophies/41147-wild-arms-4",
       "points": 1350,
       "platforms": {
@@ -7311,8 +7314,8 @@
         "bronze": 8
       },
       "dlccount": 0,
-      "platinumpct": 2.37,
-      "completepct": 2.37,
+      "platinumpct": 10.23,
+      "completepct": 10.23,
       "timestamp": 1776729600000,
       "psplus": false,
       "tags": [
@@ -7323,9 +7326,9 @@
     },
     {
       "id": "42097",
-      "scrapetime": 1781638188420,
+      "scrapetime": 1796860242665,
       "title": "Gitaroo-Man",
-      "image": "https://i.psnprofiles.com/games/a7a432/Ld93c11.png",
+      "image": "https://img.psnprofiles.com/game/l/42097/11e46560-964e-4d46-abb8-21a011939df5.png",
       "url": "https://psnprofiles.com/trophies/42097-gitaroo-man",
       "points": 1350,
       "platforms": {
@@ -7343,6 +7346,8 @@
         "bronze": 2
       },
       "dlccount": 0,
+      "platinumpct": 25.82,
+      "completepct": 25.82,
       "timestamp": 1781568000000,
       "psplus": false,
       "tags": [
@@ -7353,9 +7358,9 @@
     },
     {
       "id": "42098",
-      "scrapetime": 1781638360542,
+      "scrapetime": 1796860253662,
       "title": "Gitaroo-Man",
-      "image": "https://i.psnprofiles.com/games/e25908/L8442a7.png",
+      "image": "https://img.psnprofiles.com/game/l/42098/7f857a4f-aa8a-432e-a034-eada63c33fde.png",
       "url": "https://psnprofiles.com/trophies/42098-gitaroo-man",
       "points": 1350,
       "platforms": {
@@ -7373,6 +7378,8 @@
         "bronze": 2
       },
       "dlccount": 0,
+      "platinumpct": 13.38,
+      "completepct": 13.38,
       "timestamp": 1781568000000,
       "psplus": false,
       "tags": [
@@ -7383,9 +7390,9 @@
     },
     {
       "id": "5131",
-      "scrapetime": 1784646897093,
+      "scrapetime": 1796860264793,
       "title": "Indigo Prophecy",
-      "image": "https://i.psnprofiles.com/games/9ab350/L247929.png",
+      "image": "https://img.psnprofiles.com/game/l/5131/9bc34090-78f3-4519-877d-74a9f5fb9a2f.png",
       "url": "https://psnprofiles.com/trophies/5131-indigo-prophecy",
       "points": 1260,
       "platforms": {
@@ -7403,8 +7410,8 @@
         "bronze": 40
       },
       "dlccount": 0,
-      "platinumpct": 11.05,
-      "completepct": 11.05,
+      "platinumpct": 10.64,
+      "completepct": 10.64,
       "timestamp": 1784620800000,
       "psplus": false,
       "tags": [
@@ -7416,9 +7423,9 @@
     },
     {
       "id": "42392",
-      "scrapetime": 1784646950174,
+      "scrapetime": 1796860275727,
       "title": "Psi-Ops: The Mindgate Conspiracy",
-      "image": "https://i.psnprofiles.com/games/4704a3/L230be9.png",
+      "image": "https://img.psnprofiles.com/game/l/42392/cede834f-9d61-485c-b59f-3aa359d51c43.png",
       "url": "https://psnprofiles.com/trophies/42392-psi-ops-the-mindgate-conspiracy",
       "points": 1350,
       "platforms": {
@@ -7436,6 +7443,8 @@
         "bronze": 0
       },
       "dlccount": 0,
+      "platinumpct": 12.37,
+      "completepct": 12.37,
       "timestamp": 1784620800000,
       "psplus": false,
       "tags": [
@@ -7446,9 +7455,9 @@
     },
     {
       "id": "42397",
-      "scrapetime": 1784646952179,
+      "scrapetime": 1796860286735,
       "title": "Psi-Ops: The Mindgate Conspiracy",
-      "image": "https://i.psnprofiles.com/games/d63eec/Lb8f155.png",
+      "image": "https://img.psnprofiles.com/game/l/42397/213aa478-3212-4ae4-b3e0-0037a9909f37.png",
       "url": "https://psnprofiles.com/trophies/42397-psi-ops-the-mindgate-conspiracy",
       "points": 1350,
       "platforms": {
@@ -7466,6 +7475,8 @@
         "bronze": 0
       },
       "dlccount": 0,
+      "platinumpct": 6.01,
+      "completepct": 6.01,
       "timestamp": 1784620800000,
       "psplus": false,
       "tags": [
@@ -7476,10 +7487,10 @@
     },
     {
       "id": "42596",
-      "scrapetime": 1787057949800,
-      "title": "Disney's Atlantis: The Lost Empire",
+      "scrapetime": 1796860298008,
+      "title": "Atlantis: The Lost Empire",
       "image": "https://img.psnprofiles.com/game/l/42596/5f69b749-7871-4f2b-9a6a-4d305d3e84d7.png",
-      "url": "https://psnprofiles.com/trophies/42596-disneys-atlantis-the-lost-empire",
+      "url": "https://psnprofiles.com/trophies/42596-atlantis-the-lost-empire",
       "points": 1350,
       "platforms": {
         "ps5": false,
@@ -7496,6 +7507,8 @@
         "bronze": 2
       },
       "dlccount": 0,
+      "platinumpct": 51.38,
+      "completepct": 51.38,
       "timestamp": 1787007600000,
       "psplus": false,
       "tags": [
@@ -7506,10 +7519,10 @@
     },
     {
       "id": "42595",
-      "scrapetime": 1787057951822,
-      "title": "Disney's Atlantis: The Lost Empire",
+      "scrapetime": 1796860309006,
+      "title": "Atlantis: The Lost Empire",
       "image": "https://img.psnprofiles.com/game/l/42595/32e035a5-907c-42ee-ac0c-be66da46e595.png",
-      "url": "https://psnprofiles.com/trophies/42595-disneys-atlantis-the-lost-empire",
+      "url": "https://psnprofiles.com/trophies/42595-atlantis-the-lost-empire",
       "points": 1350,
       "platforms": {
         "ps5": true,
@@ -7526,6 +7539,8 @@
         "bronze": 2
       },
       "dlccount": 0,
+      "platinumpct": 37.49,
+      "completepct": 37.49,
       "timestamp": 1787007600000,
       "psplus": false,
       "tags": [
@@ -7536,7 +7551,7 @@
     },
     {
       "id": "2824",
-      "scrapetime": 1789477176274,
+      "scrapetime": 1796860319950,
       "title": "Metro 2033 Redux",
       "image": "https://img.psnprofiles.com/game/l/2824/0654e5db-9086-48c9-b5b5-7ec063a660ab.png",
       "url": "https://psnprofiles.com/trophies/2824-metro-2033-redux",
@@ -7556,8 +7571,8 @@
         "bronze": 40
       },
       "dlccount": 0,
-      "platinumpct": 12.81,
-      "completepct": 12.81,
+      "platinumpct": 12.82,
+      "completepct": 12.82,
       "timestamp": 1789430400000,
       "psplus": false,
       "tags": [
@@ -7567,7 +7582,7 @@
     },
     {
       "id": "2825",
-      "scrapetime": 1789477193026,
+      "scrapetime": 1796860331074,
       "title": "Metro: Last Light Redux",
       "image": "https://img.psnprofiles.com/game/l/2825/562668eb-583d-4696-98f1-c215bf8ef5bf.png",
       "url": "https://psnprofiles.com/trophies/2825-metro-last-light-redux",
@@ -7587,8 +7602,8 @@
         "bronze": 40
       },
       "dlccount": 0,
-      "platinumpct": 15.67,
-      "completepct": 15.67,
+      "platinumpct": 15.74,
+      "completepct": 15.74,
       "timestamp": 1789430400000,
       "psplus": false,
       "tags": [
@@ -7599,7 +7614,7 @@
     },
     {
       "id": "34272",
-      "scrapetime": 1792506449719,
+      "scrapetime": 1796860341870,
       "title": "Rollercoaster Tycoon 3",
       "image": "https://img.psnprofiles.com/game/l/34272/082000da-2f41-4b57-95d7-e1047667d398.png",
       "url": "https://psnprofiles.com/trophies/34272-rollercoaster-tycoon-3",
@@ -7619,8 +7634,8 @@
         "bronze": 13
       },
       "dlccount": 0,
-      "platinumpct": 29.41,
-      "completepct": 29.41,
+      "platinumpct": 10.08,
+      "completepct": 10.08,
       "timestamp": 1792454400000,
       "psplus": false,
       "tags": [
@@ -7630,7 +7645,7 @@
     },
     {
       "id": "32618",
-      "scrapetime": 1792506456796,
+      "scrapetime": 1796860352926,
       "title": "RollerCoaster Tycoon 3",
       "image": "https://img.psnprofiles.com/game/l/32618/47017461-86a9-450a-9a39-b533d4191121.png",
       "url": "https://psnprofiles.com/trophies/32618-rollercoaster-tycoon-3",
@@ -7650,8 +7665,8 @@
         "bronze": 13
       },
       "dlccount": 0,
-      "platinumpct": 14.17,
-      "completepct": 14.17,
+      "platinumpct": 6.55,
+      "completepct": 6.55,
       "timestamp": 1792454400000,
       "psplus": false,
       "tags": [
@@ -7661,7 +7676,7 @@
     },
     {
       "id": "43507",
-      "scrapetime": 1795019609068,
+      "scrapetime": 1796860363633,
       "title": "Legacy of Kain: Soul Reaver 2",
       "image": "https://img.psnprofiles.com/game/l/43507/54a30865-c736-4f69-8f88-ae14cba0b680.png",
       "url": "https://psnprofiles.com/trophies/43507-legacy-of-kain-soul-reaver-2",
@@ -7681,8 +7696,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 20,
-      "completepct": 20,
+      "platinumpct": 21.35,
+      "completepct": 21.35,
       "timestamp": 1794877200000,
       "psplus": false,
       "tags": [
@@ -7693,7 +7708,7 @@
     },
     {
       "id": "43506",
-      "scrapetime": 1795019610729,
+      "scrapetime": 1796860374615,
       "title": "Legacy of Kain: Soul Reaver 2",
       "image": "https://img.psnprofiles.com/game/l/43506/f1762442-37b6-409e-94df-dab2cdbfae54.png",
       "url": "https://psnprofiles.com/trophies/43506-legacy-of-kain-soul-reaver-2",
@@ -7713,8 +7728,8 @@
         "bronze": 2
       },
       "dlccount": 0,
-      "platinumpct": 7.14,
-      "completepct": 7.14,
+      "platinumpct": 15.15,
+      "completepct": 15.15,
       "timestamp": 1794877200000,
       "psplus": false,
       "tags": [
@@ -7725,7 +7740,7 @@
     },
     {
       "id": "31406",
-      "scrapetime": 1795019637999,
+      "scrapetime": 1796860385827,
       "title": "Freedom Wars Remastered",
       "image": "https://img.psnprofiles.com/game/l/31406/686e1350-1123-4e81-b05e-dc0392a100ab.png",
       "url": "https://psnprofiles.com/trophies/31406-freedom-wars-remastered",
@@ -7745,8 +7760,8 @@
         "bronze": 33
       },
       "dlccount": 0,
-      "platinumpct": 29.88,
-      "completepct": 29.88,
+      "platinumpct": 25.26,
+      "completepct": 25.26,
       "timestamp": 1794877200000,
       "psplus": false,
       "tags": [
@@ -7757,7 +7772,7 @@
     },
     {
       "id": "31415",
-      "scrapetime": 1795019639496,
+      "scrapetime": 1796860396821,
       "title": "Freedom Wars Remastered",
       "image": "https://img.psnprofiles.com/game/l/31415/84878df6-74e4-41b8-a0d8-c48a1977e254.png",
       "url": "https://psnprofiles.com/trophies/31415-freedom-wars-remastered",
@@ -7777,8 +7792,8 @@
         "bronze": 33
       },
       "dlccount": 0,
-      "platinumpct": 18.87,
-      "completepct": 18.87,
+      "platinumpct": 17.24,
+      "completepct": 17.24,
       "timestamp": 1794877200000,
       "psplus": false,
       "tags": [
@@ -7787,8 +7802,5 @@
       ],
       "note": ""
     }
-  ],
-  "removeStartedGames": false,
-  "id": "3961374f-b641-4277-b5f5-82a55f1e8f66",
-  "url": "https://laulibrius.github.io/psnppgl/ps_premium_ps4ps5_eu.json"
+  ]
 }

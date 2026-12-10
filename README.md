@@ -5,22 +5,18 @@ Forum topics:
 - [PSNP+ Addon](https://forum.psnprofiles.com/topic/78709-psnp-v1112-improved-psnp-game-lists-and-more/)  
 - [PSNP+ Game Lists](https://forum.psnprofiles.com/topic/132776-psnp-custom-game-lists/)
 
-> [!TIP]
-> Playstation Timeline [Wiki](https://github.com/Laulibrius/psnppgl/wiki/Playstation-Timeline)
-
-## Lists
-> [!IMPORTANT]
 > EU means Europe but many other countries could use these lists.  
 > Exceptions with versions and/or games not listed: Germany[^3] (DE), Spain (ES), Portugal (PT) (and maybe others...).  
 >
 > Other regions (NA, AS, JP...) have too many differences to make a unique list.  
-> You can use a list, update it and make a pull request (or send it to me) to add it here!
 >
 > Extra/Premium: Since June 2026, games are available on varying dates in some countries (UK, US, Japan). See [blog article](https://blog.playstation.com/2026/06/10/playstation-plus-game-catalog-for-june-final-fantasy-xvi-sonic-x-shadow-generations-kingdom-come-deliverance-and-more/)
 
+## Lists
+
 ### [PS+ Premium PS3 (EU)](ps_premium_ps3_eu.json)
 Original PS3 games only available for streaming  
-`Last Update: 08/03/2026`  
+`Last Update: 10/12/2026`  
 
 <details>
 <summary>Missing games (32)</summary>
@@ -62,7 +58,7 @@ Original PS3 games only available for streaming
 
 ### [PS+ Premium PS4/PS5 (EU)](ps_premium_ps4ps5_eu.json)
 Classic games (original or remastered) on PS4/PS5, available for download and streaming (with a few exceptions)  
-`Last Update: 18/11/2026`  
+`Last Update: 10/12/2026`  
 > :label: PS1, PS2, PSP, PS3, VITA, Original, Remaster, Download Only, Streaming Only, Leaving soon
 
 <details>
@@ -105,7 +101,7 @@ Classic games (original or remastered) on PS4/PS5, available for download and st
 
 ### [PS+ Extra (EU)](ps_extra_eu.json)
 Games in PS+ Extra Catalog  
-`Last Update: 18/11/2026`
+`Last Update: 10/12/2026`
 > :label: Leaving soon, Ubisoft+, Day one
 
 ### [PS+ Essential (EU)](ps_essential_eu.json)
