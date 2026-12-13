@@ -5,6 +5,7 @@ Forum topics:
 - [PSNP+ Addon](https://forum.psnprofiles.com/topic/78709-psnp-v1112-improved-psnp-game-lists-and-more/)  
 - [PSNP+ Game Lists](https://forum.psnprofiles.com/topic/132776-psnp-custom-game-lists/)
 
+> [!IMPORTANT]
 > EU means Europe but many other countries could use these lists.  
 > Exceptions with versions and/or games not listed: Germany[^3] (DE), Spain (ES), Portugal (PT) (and maybe others...).  
 >
