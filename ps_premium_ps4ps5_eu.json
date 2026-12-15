@@ -6,7 +6,7 @@
   "direction": "ascending",
   "removeGames": "never",
   "removeStartedGames": false,
-  "note": "Last update: 10/12/2026",
+  "note": "Last update: 15/12/2026",
   "url": "https://psnppgl.laulibrius.workers.dev/ps_premium_ps4ps5_eu.json",
   "tags": [
     "PS1",
@@ -7799,6 +7799,130 @@
       "tags": [
         "VITA",
         "Remaster"
+      ],
+      "note": ""
+    },
+    {
+      "id": "43928",
+      "scrapetime": 1797355352966,
+      "title": "Ratchet & Clank",
+      "image": "https://img.psnprofiles.com/game/l/43928/5d153ece-0947-4139-aff0-26800bec0ddc.png",
+      "url": "https://psnprofiles.com/trophies/43928-ratchet-clank",
+      "points": 1350,
+      "platforms": {
+        "ps5": false,
+        "ps4": true,
+        "ps3": false,
+        "psvita": false,
+        "psvr": false,
+        "pc": false
+      },
+      "trophies": {
+        "platinum": 1,
+        "gold": 7,
+        "silver": 11,
+        "bronze": 6
+      },
+      "dlccount": 0,
+      "timestamp": 1797355351820,
+      "psplus": false,
+      "tags": [
+        "PS2",
+        "Original"
+      ],
+      "note": ""
+    },
+    {
+      "id": "43938",
+      "scrapetime": 1797355357973,
+      "title": "Ratchet & Clank",
+      "image": "https://img.psnprofiles.com/game/l/43938/c671058a-87c7-4fa5-b50f-270c66ff3e5c.png",
+      "url": "https://psnprofiles.com/trophies/43938-ratchet-clank",
+      "points": 1350,
+      "platforms": {
+        "ps5": true,
+        "ps4": false,
+        "ps3": false,
+        "psvita": false,
+        "psvr": false,
+        "pc": false
+      },
+      "trophies": {
+        "platinum": 1,
+        "gold": 7,
+        "silver": 11,
+        "bronze": 6
+      },
+      "dlccount": 0,
+      "timestamp": 1797355357054,
+      "psplus": false,
+      "tags": [
+        "PS2",
+        "Original"
+      ],
+      "note": ""
+    },
+    {
+      "id": "30409",
+      "scrapetime": 1797355414926,
+      "title": "Tetris Forever",
+      "image": "https://img.psnprofiles.com/game/l/30409/80b6ee57-8acb-46aa-90a5-01cebc44c8c4.png",
+      "url": "https://psnprofiles.com/trophies/30409-tetris-forever",
+      "points": 1260,
+      "platforms": {
+        "ps5": false,
+        "ps4": true,
+        "ps3": false,
+        "psvita": false,
+        "psvr": false,
+        "pc": false
+      },
+      "trophies": {
+        "platinum": 1,
+        "gold": 9,
+        "silver": 4,
+        "bronze": 2
+      },
+      "dlccount": 0,
+      "platinumpct": 40.6,
+      "completepct": 40.6,
+      "timestamp": 1797355409069,
+      "psplus": false,
+      "tags": [
+        "PS2",
+        "Original"
+      ],
+      "note": ""
+    },
+    {
+      "id": "30408",
+      "scrapetime": 1797355411147,
+      "title": "Tetris Forever",
+      "image": "https://img.psnprofiles.com/game/l/30408/bcda8f1c-b46c-4513-add1-8beb976f02ad.png",
+      "url": "https://psnprofiles.com/trophies/30408-tetris-forever",
+      "points": 1260,
+      "platforms": {
+        "ps5": true,
+        "ps4": false,
+        "ps3": false,
+        "psvita": false,
+        "psvr": false,
+        "pc": false
+      },
+      "trophies": {
+        "platinum": 1,
+        "gold": 9,
+        "silver": 4,
+        "bronze": 2
+      },
+      "dlccount": 0,
+      "platinumpct": 20.9,
+      "completepct": 20.9,
+      "timestamp": 1797355411147,
+      "psplus": false,
+      "tags": [
+        "PS2",
+        "Original"
       ],
       "note": ""
     }

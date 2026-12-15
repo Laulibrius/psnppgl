@@ -1,0 +1,80 @@
+{
+    "lists": [
+        {
+            "id": "d8649efb-7565-4462-a2cb-a203571703b4",
+            "name": "PS+ Essential (EU)",
+            "description": "PS+ Essential Monthly games & PS Collection (in Europe)",
+            "url": "https://psnppgl.laulibrius.workers.dev/ps_essential_eu.json",
+            "author": "Laulibrius",
+            "created_at": 1772280000000,
+            "updated_at": 1797356473000,
+            "tags": [
+                "Collection",
+                "VR",
+                "Day one"
+            ],
+            "games": {
+                "total": 981,
+                "unique": 810
+            }
+        },
+        {
+            "id": "f895e4ec-79ea-4b66-8744-59e304fe7f17",
+            "name": "PS+ Extra (EU)",
+            "description": "Games in PS+ Extra Catalog (in Europe)",
+            "url": "https://psnppgl.laulibrius.workers.dev/ps_extra_eu.json",
+            "author": "Laulibrius",
+            "created_at": 1772280000000,
+            "updated_at": 1797356473000,
+            "tags": [
+                "Leaving soon",
+                "Ubisoft+",
+                "Day one",
+                "DLC included"
+            ],
+            "games": {
+                "total": 616,
+                "unique": 459
+            }
+        },
+        {
+            "id": "d81c223c-2a70-4935-8e93-5eb595333718",
+            "name": "PS+ Premium PS4/PS5 (EU)",
+            "description": "Classic games (original or remastered) on PS4/PS5, available for download and/or streaming (in Europe)",
+            "url": "https://psnppgl.laulibrius.workers.dev/ps_premium_ps4ps5_eu.json",
+            "author": "Laulibrius",
+            "created_at": 1772465605741,
+            "updated_at": 1797356473000,
+            "tags": [
+                "PS1",
+                "PS2",
+                "PSP",
+                "PS3",
+                "VITA",
+                "Original",
+                "Remaster",
+                "Download only",
+                "Streaming only",
+                "Leaving soon"
+            ],
+            "games": {
+                "total": 248,
+                "unique": 156
+            }
+        },
+        {
+            "id": "d44d7bed-964d-490f-87f1-104c86a72bf8",
+            "name": "PS+ Premium PS3 (EU)",
+            "description": "Original PS3 games only available for streaming (in Europe)",
+            "url": "https://psnppgl.laulibrius.workers.dev/ps_premium_ps3_eu.json",
+            "author": "Laulibrius",
+            "created_at": 1772618260276,
+            "updated_at": 1797356473000,
+            "tags": [],
+            "games": {
+                "total": 221,
+                "unique": 221
+            }
+        }
+    ]
+}
