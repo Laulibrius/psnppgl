@@ -9,6 +9,7 @@ import githubAlerts from "markdown-it-github-alerts";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const output = path.join(root, "dist");
+
 const require = createRequire(import.meta.url);
 const githubAlertsColorsCss = require.resolve("markdown-it-github-alerts/styles/github-colors-light.css",);
 const githubAlertsBaseCss = require.resolve("markdown-it-github-alerts/styles/github-base.css",);
@@ -24,13 +25,12 @@ fs.mkdirSync(output, { recursive: true });
 const source = fs.readFileSync(path.join(root, "README.md"), "utf8");
 const content = markdown.render(source);
 const page = `<!doctype html>
-<html lang="en-US">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>psnppgl</title>
-  <link rel="stylesheet" href="github.css">
-  <link rel="stylesheet" href="github-alerts.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="container-lg px-3 my-5 markdown-body">
@@ -41,17 +41,16 @@ ${content}
 `;
 
 fs.writeFileSync(path.join(output, "index.html"), page);
-fs.copyFileSync(path.join(root, "github.css"), path.join(output, "github.css"));
-fs.appendFileSync(path.join(output, "github-alerts.css"), fs.readFileSync(githubAlertsColorsCss, "utf8"));
-fs.appendFileSync(path.join(output, "github-alerts.css"), fs.readFileSync(githubAlertsBaseCss, "utf8"));
 
-for (const name of fs.readdirSync(root)) {
-  const sourcePath = path.join(root, name);
-  if (
-    name.startsWith("ps_") &&
-    name.endsWith(".json") &&
-    fs.statSync(sourcePath).isFile()
-  ) {
+const style = path.join(output, "style.css");
+fs.appendFileSync(style, fs.readFileSync(path.join(root, "assets/github.css"), "utf8"));
+fs.appendFileSync(style, fs.readFileSync(githubAlertsColorsCss, "utf8"));
+fs.appendFileSync(style, fs.readFileSync(githubAlertsBaseCss, "utf8"));
+
+const data = path.join(root, "data");
+for (const name of fs.readdirSync(data)) {
+  const sourcePath = path.join(data, name);
+  if (name.endsWith(".json") && fs.statSync(sourcePath).isFile()) {
     fs.copyFileSync(sourcePath, path.join(output, name));
   }
 }
