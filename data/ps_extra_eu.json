@@ -6,7 +6,7 @@
   "direction": "descending",
   "removeGames": "never",
   "removeStartedGames": false,
-  "note": "Last update: 15/12/2026 / Leaving soon: 19/01/2027",
+  "note": "Last update: 17/12/2026 / Leaving soon: 19/01/2027",
   "url": "https://psnppgl.laulibrius.workers.dev/ps_extra_eu.json",
   "tags": [
     "Leaving soon",
@@ -392,7 +392,9 @@
       "completepct": 12.03,
       "timestamp": 1748476800000,
       "psplus": false,
-      "tags": [],
+      "tags": [
+        "DLC included"
+      ],
       "note": ""
     },
     {
@@ -2498,7 +2500,7 @@
     },
     {
       "id": "7212",
-      "scrapetime": 1796839246326,
+      "scrapetime": 1797428795551,
       "title": "Dandara",
       "image": "https://img.psnprofiles.com/game/l/7212/3c9230b0-025c-4fa2-b5c1-aeecedd941c3.png",
       "url": "https://psnprofiles.com/trophies/7212-dandara",
@@ -2520,7 +2522,7 @@
       "region": "EU",
       "dlccount": 1,
       "platinumpct": 6.08,
-      "completepct": 5.09,
+      "completepct": 5.1,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [
@@ -4441,7 +4443,7 @@
     },
     {
       "id": "9063",
-      "scrapetime": 1796839992874,
+      "scrapetime": 1797430063853,
       "title": "For the King",
       "image": "https://img.psnprofiles.com/game/l/9063/716be704-3537-4fcf-a6d2-c883a8bd179d.png",
       "url": "https://psnprofiles.com/trophies/9063-for-the-king",
@@ -4461,8 +4463,8 @@
         "bronze": 46
       },
       "dlccount": 0,
-      "platinumpct": 2.2,
-      "completepct": 2.2,
+      "platinumpct": 2.19,
+      "completepct": 2.19,
       "timestamp": 1655942400000,
       "psplus": false,
       "tags": [],
@@ -8545,7 +8547,7 @@
     },
     {
       "id": "12873",
-      "scrapetime": 1797271311384,
+      "scrapetime": 1797387390206,
       "title": "Resident Evil Village",
       "image": "https://img.psnprofiles.com/game/l/12873/d1b3ecbf-9c83-4e76-8bcb-79e2d1860698.png",
       "url": "https://psnprofiles.com/trophies/12873-resident-evil-village",
@@ -9541,7 +9543,7 @@
     },
     {
       "id": "8794",
-      "scrapetime": 1796844475203,
+      "scrapetime": 1797440418868,
       "title": "Stellaris",
       "image": "https://img.psnprofiles.com/game/l/8794/92bae761-ce43-44e0-80e0-8c24a60764f7.png",
       "url": "https://psnprofiles.com/trophies/8794-stellaris",
@@ -9924,7 +9926,7 @@
     },
     {
       "id": "14460",
-      "scrapetime": 1796844619614,
+      "scrapetime": 1797388021137,
       "title": "Tails Noir",
       "image": "https://img.psnprofiles.com/game/l/14460/74804906-25d3-42a7-ac5f-49cf4586eb18.png",
       "url": "https://psnprofiles.com/trophies/14460-tails-noir",
@@ -9944,8 +9946,8 @@
         "bronze": 9
       },
       "dlccount": 0,
-      "platinumpct": 11.69,
-      "completepct": 11.69,
+      "platinumpct": 11.7,
+      "completepct": 11.7,
       "timestamp": 1695081600000,
       "psplus": false,
       "tags": [
@@ -10633,7 +10635,7 @@
     },
     {
       "id": "38106",
-      "scrapetime": 1797276372829,
+      "scrapetime": 1797441173061,
       "title": "The Long Dark",
       "image": "https://img.psnprofiles.com/game/l/38106/3db83bc6-259c-4f37-9d2e-8654b2d5e46b.png",
       "url": "https://psnprofiles.com/trophies/38106-the-long-dark",
@@ -10653,7 +10655,7 @@
         "bronze": 67
       },
       "dlccount": 5,
-      "platinumpct": 1.15,
+      "platinumpct": 1.14,
       "completepct": 0.19,
       "timestamp": 1655942400000,
       "psplus": false,
@@ -10865,7 +10867,7 @@
     },
     {
       "id": "6622",
-      "scrapetime": 1797276799265,
+      "scrapetime": 1797440879545,
       "title": "theHunter: Call of the Wild",
       "image": "https://img.psnprofiles.com/game/l/6622/3442fda7-aab6-4034-87bc-582da6c88971.png",
       "url": "https://psnprofiles.com/trophies/6622-thehunter-call-of-the-wild",
@@ -11012,7 +11014,7 @@
     },
     {
       "id": "22202",
-      "scrapetime": 1796854042995,
+      "scrapetime": 1797387621584,
       "title": "Tin Hearts",
       "image": "https://img.psnprofiles.com/game/l/22202/c3d29924-7d40-4a68-873b-f192ee6eabc8.png",
       "url": "https://psnprofiles.com/trophies/22202-tin-hearts",
@@ -11032,8 +11034,8 @@
         "bronze": 16
       },
       "dlccount": 0,
-      "platinumpct": 8.22,
-      "completepct": 8.22,
+      "platinumpct": 8.2,
+      "completepct": 8.2,
       "timestamp": 1739836800000,
       "psplus": false,
       "tags": [
@@ -11885,7 +11887,9 @@
       "completepct": 2.56,
       "timestamp": 1761004800000,
       "psplus": false,
-      "tags": [],
+      "tags": [
+        "DLC included"
+      ],
       "note": ""
     },
     {
@@ -12744,7 +12748,8 @@
       "timestamp": 1765843200000,
       "psplus": false,
       "tags": [
-        "Ubisoft+"
+        "Ubisoft+",
+        "DLC included"
       ],
       "note": ""
     },
@@ -12775,7 +12780,8 @@
       "timestamp": 1765843200000,
       "psplus": false,
       "tags": [
-        "Ubisoft+"
+        "Ubisoft+",
+        "DLC included"
       ],
       "note": ""
     },
@@ -12961,7 +12967,8 @@
       "timestamp": 1658188800000,
       "psplus": false,
       "tags": [
-        "Ubisoft+"
+        "Ubisoft+",
+        "DLC included"
       ],
       "note": ""
     },
@@ -14450,7 +14457,7 @@
     },
     {
       "id": "5653",
-      "scrapetime": 1796855316841,
+      "scrapetime": 1797442497410,
       "title": "Werewolves Within",
       "image": "https://img.psnprofiles.com/game/l/5653/ec94394e-e850-416f-9db9-540a7fa46f72.png",
       "url": "https://psnprofiles.com/trophies/5653-werewolves-within",
@@ -14603,7 +14610,7 @@
     },
     {
       "id": "4097",
-      "scrapetime": 1796855371603,
+      "scrapetime": 1797441347325,
       "title": "Tom Clancy's Rainbow Six Siege",
       "image": "https://img.psnprofiles.com/game/l/4097/90de1c57-22e4-46c1-a7ca-f8675c97428c.png",
       "url": "https://psnprofiles.com/trophies/4097-tom-clancys-rainbow-six-siege",
@@ -14623,8 +14630,8 @@
         "bronze": 34
       },
       "dlccount": 0,
-      "platinumpct": 11.6,
-      "completepct": 11.6,
+      "platinumpct": 11.61,
+      "completepct": 11.61,
       "timestamp": 1668470400000,
       "psplus": false,
       "tags": [
@@ -15388,7 +15395,9 @@
       "completepct": 3.11,
       "timestamp": 1773709200000,
       "psplus": false,
-      "tags": [],
+      "tags": [
+        "DLC included"
+      ],
       "note": ""
     },
     {
@@ -15417,7 +15426,9 @@
       "completepct": 1.18,
       "timestamp": 1773709200000,
       "psplus": false,
-      "tags": [],
+      "tags": [
+        "DLC included"
+      ],
       "note": ""
     },
     {
@@ -16100,7 +16111,7 @@
     },
     {
       "id": "34006",
-      "scrapetime": 1796855945722,
+      "scrapetime": 1797428317929,
       "title": "Blades of Fire",
       "image": "https://img.psnprofiles.com/game/l/34006/64f1a00f-6242-4ade-be58-7d833f2e7871.png",
       "url": "https://psnprofiles.com/trophies/34006-blades-of-fire",
@@ -16120,8 +16131,8 @@
         "bronze": 29
       },
       "dlccount": 1,
-      "platinumpct": 6.9,
-      "completepct": 0.86,
+      "platinumpct": 6.88,
+      "completepct": 0.85,
       "timestamp": 1781571600000,
       "psplus": false,
       "tags": [
@@ -16777,7 +16788,7 @@
     },
     {
       "id": "36781",
-      "scrapetime": 1796856201784,
+      "scrapetime": 1797428205220,
       "title": "Ball x Pit",
       "image": "https://img.psnprofiles.com/game/l/36781/c8eb267d-e09d-4117-bd20-42f24171118f.png",
       "url": "https://psnprofiles.com/trophies/36781-ball-x-pit",
@@ -16797,8 +16808,8 @@
         "bronze": 70
       },
       "dlccount": 1,
-      "platinumpct": 45.46,
-      "completepct": 1.06,
+      "platinumpct": 45.44,
+      "completepct": 1.21,
       "timestamp": 1789430400000,
       "psplus": false,
       "tags": [],
